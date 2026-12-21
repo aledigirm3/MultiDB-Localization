@@ -1,0 +1,10 @@
+﻿dataset,stage,measured_calls,mean_output_residual,archived_calls,archived_selection_tokens,estimated_archived_output_tokens
+SPIDERdev1.0,reselect_tables,27,124.70370370370371,1007,4028,129605
+BIRDdev,reselect_tables,20,264.65,1514,7822,408502
+ARCHER,reselect_tables,33,360.6666666666667,485,2232,177155
+SPIDERdev1.0,reselect_r,27,424.4074074074074,1007,22328,449706
+BIRDdev,reselect_r,20,529.85,1512,67220,868353
+ARCHER,reselect_r,33,609.3333333333334,485,17666,313193
+SPIDERdev1.0,reselect_sr,27,611.7777777777778,1007,33098,649158
+BIRDdev,reselect_sr,20,674.25,1512,121371,1140837
+ARCHER,reselect_sr,33,764.3939393939394,485,27208,397939

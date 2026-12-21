@@ -1,0 +1,216 @@
+{
+  "scores": [
+    {
+      "dataset": "SPIDERdev1.0",
+      "arm": "full",
+      "completed": 10,
+      "planned": 10,
+      "correct": 8,
+      "ex_pct": 80.0,
+      "statuses": {
+        "correct": 8,
+        "different_result": 2
+      }
+    },
+    {
+      "dataset": "SPIDERdev1.0",
+      "arm": "r",
+      "completed": 10,
+      "planned": 10,
+      "correct": 7,
+      "ex_pct": 70.0,
+      "statuses": {
+        "different_result": 3,
+        "correct": 7
+      }
+    },
+    {
+      "dataset": "SPIDERdev1.0",
+      "arm": "sr",
+      "completed": 10,
+      "planned": 10,
+      "correct": 8,
+      "ex_pct": 80.0,
+      "statuses": {
+        "different_result": 2,
+        "correct": 8
+      }
+    },
+    {
+      "dataset": "SPIDERdev1.0",
+      "arm": "din",
+      "completed": 10,
+      "planned": 10,
+      "correct": 8,
+      "ex_pct": 80.0,
+      "statuses": {
+        "different_result": 2,
+        "correct": 8
+      }
+    },
+    {
+      "dataset": "BIRDdev",
+      "arm": "full",
+      "completed": 10,
+      "planned": 10,
+      "correct": 6,
+      "ex_pct": 60.0,
+      "statuses": {
+        "correct": 6,
+        "different_result": 4
+      }
+    },
+    {
+      "dataset": "BIRDdev",
+      "arm": "r",
+      "completed": 10,
+      "planned": 10,
+      "correct": 5,
+      "ex_pct": 50.0,
+      "statuses": {
+        "correct": 5,
+        "different_result": 5
+      }
+    },
+    {
+      "dataset": "BIRDdev",
+      "arm": "sr",
+      "completed": 10,
+      "planned": 10,
+      "correct": 6,
+      "ex_pct": 60.0,
+      "statuses": {
+        "correct": 6,
+        "different_result": 4
+      }
+    },
+    {
+      "dataset": "BIRDdev",
+      "arm": "din",
+      "completed": 10,
+      "planned": 10,
+      "correct": 5,
+      "ex_pct": 50.0,
+      "statuses": {
+        "correct": 5,
+        "different_result": 5
+      }
+    },
+    {
+      "dataset": "ARCHER",
+      "arm": "full",
+      "completed": 10,
+      "planned": 10,
+      "correct": 2,
+      "ex_pct": 20.0,
+      "statuses": {
+        "different_result": 7,
+        "sql_error": 1,
+        "correct": 2
+      }
+    },
+    {
+      "dataset": "ARCHER",
+      "arm": "r",
+      "completed": 10,
+      "planned": 10,
+      "correct": 3,
+      "ex_pct": 30.0,
+      "statuses": {
+        "different_result": 7,
+        "correct": 3
+      }
+    },
+    {
+      "dataset": "ARCHER",
+      "arm": "sr",
+      "completed": 10,
+      "planned": 10,
+      "correct": 2,
+      "ex_pct": 20.0,
+      "statuses": {
+        "different_result": 8,
+        "correct": 2
+      }
+    },
+    {
+      "dataset": "ARCHER",
+      "arm": "din",
+      "completed": 10,
+      "planned": 10,
+      "correct": 2,
+      "ex_pct": 20.0,
+      "statuses": {
+        "different_result": 8,
+        "correct": 2
+      }
+    }
+  ],
+  "usage_by_stage": {
+    "link_din": {
+      "inputTokens": 140773,
+      "outputTokens": 12097,
+      "totalTokens": 152870,
+      "calls": 30,
+      "sdk_retries": 0,
+      "stop_end_turn": 30
+    },
+    "sql_din": {
+      "inputTokens": 6196,
+      "outputTokens": 8746,
+      "totalTokens": 14942,
+      "calls": 30,
+      "sdk_retries": 0,
+      "stop_end_turn": 30
+    },
+    "sql_full": {
+      "inputTokens": 17048,
+      "outputTokens": 10323,
+      "totalTokens": 27371,
+      "calls": 30,
+      "sdk_retries": 0,
+      "stop_end_turn": 30
+    },
+    "sql_r": {
+      "inputTokens": 6765,
+      "outputTokens": 10308,
+      "totalTokens": 17073,
+      "calls": 30,
+      "sdk_retries": 0,
+      "stop_end_turn": 30
+    },
+    "sql_sr": {
+      "inputTokens": 7304,
+      "outputTokens": 10609,
+      "totalTokens": 17913,
+      "calls": 30,
+      "sdk_retries": 0,
+      "stop_end_turn": 30
+    },
+    "reselect_r": {
+      "inputTokens": 2682,
+      "outputTokens": 1488,
+      "totalTokens": 4170,
+      "calls": 3,
+      "sdk_retries": 0,
+      "stop_end_turn": 3
+    },
+    "reselect_sr": {
+      "inputTokens": 3165,
+      "outputTokens": 1230,
+      "totalTokens": 4395,
+      "calls": 3,
+      "sdk_retries": 0,
+      "stop_end_turn": 3
+    },
+    "reselect_tables": {
+      "inputTokens": 5195,
+      "outputTokens": 643,
+      "totalTokens": 5838,
+      "calls": 3,
+      "sdk_retries": 0,
+      "stop_end_turn": 3
+    }
+  },
+  "cost_usd": 0.08162636
+}

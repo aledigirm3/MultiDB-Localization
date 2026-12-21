@@ -1,0 +1,234 @@
+{
+  "scores": [
+    {
+      "dataset": "SPIDERdev1.0",
+      "arm": "full",
+      "completed": 1034,
+      "planned": 1034,
+      "correct": 804,
+      "ex_pct": 77.75628626692456,
+      "statuses": {
+        "correct": 804,
+        "different_result": 230
+      }
+    },
+    {
+      "dataset": "SPIDERdev1.0",
+      "arm": "r",
+      "completed": 1034,
+      "planned": 1034,
+      "correct": 803,
+      "ex_pct": 77.65957446808511,
+      "statuses": {
+        "correct": 803,
+        "different_result": 231
+      }
+    },
+    {
+      "dataset": "SPIDERdev1.0",
+      "arm": "sr",
+      "completed": 1034,
+      "planned": 1034,
+      "correct": 801,
+      "ex_pct": 77.4661508704062,
+      "statuses": {
+        "correct": 801,
+        "different_result": 232,
+        "sql_error": 1
+      }
+    },
+    {
+      "dataset": "SPIDERdev1.0",
+      "arm": "din",
+      "completed": 1034,
+      "planned": 1034,
+      "correct": 795,
+      "ex_pct": 76.88588007736944,
+      "statuses": {
+        "correct": 795,
+        "different_result": 237,
+        "sql_error": 2
+      }
+    },
+    {
+      "dataset": "BIRDdev",
+      "arm": "full",
+      "completed": 1534,
+      "planned": 1534,
+      "correct": 502,
+      "ex_pct": 32.72490221642764,
+      "statuses": {
+        "correct": 502,
+        "different_result": 1003,
+        "sql_error": 23,
+        "timeout": 6
+      }
+    },
+    {
+      "dataset": "BIRDdev",
+      "arm": "r",
+      "completed": 1534,
+      "planned": 1534,
+      "correct": 495,
+      "ex_pct": 32.26857887874837,
+      "statuses": {
+        "correct": 495,
+        "different_result": 999,
+        "sql_error": 32,
+        "empty_schema": 2,
+        "timeout": 6
+      }
+    },
+    {
+      "dataset": "BIRDdev",
+      "arm": "sr",
+      "completed": 1534,
+      "planned": 1534,
+      "correct": 491,
+      "ex_pct": 32.00782268578879,
+      "statuses": {
+        "different_result": 1024,
+        "correct": 491,
+        "sql_error": 13,
+        "empty_schema": 2,
+        "timeout": 4
+      }
+    },
+    {
+      "dataset": "BIRDdev",
+      "arm": "din",
+      "completed": 1534,
+      "planned": 1534,
+      "correct": 491,
+      "ex_pct": 32.00782268578879,
+      "statuses": {
+        "correct": 491,
+        "different_result": 1025,
+        "sql_error": 11,
+        "empty_schema": 3,
+        "timeout": 4
+      }
+    },
+    {
+      "dataset": "ARCHER",
+      "arm": "full",
+      "completed": 518,
+      "planned": 518,
+      "correct": 160,
+      "ex_pct": 30.888030888030887,
+      "statuses": {
+        "different_result": 351,
+        "correct": 160,
+        "sql_error": 6,
+        "timeout": 1
+      }
+    },
+    {
+      "dataset": "ARCHER",
+      "arm": "r",
+      "completed": 518,
+      "planned": 518,
+      "correct": 168,
+      "ex_pct": 32.432432432432435,
+      "statuses": {
+        "different_result": 341,
+        "correct": 168,
+        "sql_error": 9
+      }
+    },
+    {
+      "dataset": "ARCHER",
+      "arm": "sr",
+      "completed": 518,
+      "planned": 518,
+      "correct": 166,
+      "ex_pct": 32.04633204633205,
+      "statuses": {
+        "different_result": 347,
+        "correct": 166,
+        "sql_error": 4,
+        "timeout": 1
+      }
+    },
+    {
+      "dataset": "ARCHER",
+      "arm": "din",
+      "completed": 518,
+      "planned": 518,
+      "correct": 155,
+      "ex_pct": 29.922779922779924,
+      "statuses": {
+        "different_result": 356,
+        "sql_error": 7,
+        "correct": 155
+      }
+    }
+  ],
+  "usage_by_stage": {
+    "link_din": {
+      "inputTokens": 14652598,
+      "outputTokens": 1350523,
+      "totalTokens": 16003121,
+      "calls": 3086,
+      "sdk_retries": 0,
+      "stop_end_turn": 3086
+    },
+    "sql_din": {
+      "inputTokens": 643696,
+      "outputTokens": 944610,
+      "totalTokens": 1588306,
+      "calls": 3083,
+      "sdk_retries": 0,
+      "stop_end_turn": 3083
+    },
+    "sql_full": {
+      "inputTokens": 2061239,
+      "outputTokens": 1021994,
+      "totalTokens": 3083233,
+      "calls": 3086,
+      "sdk_retries": 0,
+      "stop_end_turn": 3086
+    },
+    "sql_r": {
+      "inputTokens": 720436,
+      "outputTokens": 979293,
+      "totalTokens": 1699729,
+      "calls": 3084,
+      "sdk_retries": 0,
+      "stop_end_turn": 3084
+    },
+    "sql_sr": {
+      "inputTokens": 830872,
+      "outputTokens": 1006766,
+      "totalTokens": 1837638,
+      "calls": 3084,
+      "sdk_retries": 0,
+      "stop_end_turn": 3084
+    },
+    "reselect_r": {
+      "inputTokens": 74611,
+      "outputTokens": 44405,
+      "totalTokens": 119016,
+      "calls": 80,
+      "sdk_retries": 0,
+      "stop_end_turn": 80
+    },
+    "reselect_sr": {
+      "inputTokens": 87491,
+      "outputTokens": 58764,
+      "totalTokens": 146255,
+      "calls": 80,
+      "sdk_retries": 0,
+      "stop_end_turn": 80
+    },
+    "reselect_tables": {
+      "inputTokens": 129029,
+      "outputTokens": 20871,
+      "totalTokens": 149900,
+      "calls": 80,
+      "sdk_retries": 0,
+      "stop_end_turn": 80
+    }
+  },
+  "cost_usd": 8.12750294
+}

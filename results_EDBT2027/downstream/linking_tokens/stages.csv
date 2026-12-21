@@ -1,0 +1,9 @@
+﻿stage,measured_calls,measured_input_tokens,archived_calls,archived_local_input_tokens,service_overhead_median,service_overhead_min,service_overhead_max,all_calls,estimated_total_input_tokens,measured_output_tokens,archived_selection_tokens,estimated_total_output_tokens
+reselect_tables,80,129029,3006,4907876,71.0,71,71,3086,5250331,20871,14082,736133
+reselect_r,80,74611,3004,2744729,71.0,71,71,3084,3032624,44405,107214,1675657
+reselect_sr,80,87491,3004,3228373,71.0,71,71,3084,3529148,58764,181677,2246698
+link_din,3086,14652598,0,0,,,,3086,14652598,1350523,0,1350523
+sql_full,3086,2061239,0,0,,,,3086,2061239,1021994,0,1021994
+sql_r,3084,720436,0,0,,,,3084,720436,979293,0,979293
+sql_sr,3084,830872,0,0,,,,3084,830872,1006766,0,1006766
+sql_din,3083,643696,0,0,,,,3083,643696,944610,0,944610

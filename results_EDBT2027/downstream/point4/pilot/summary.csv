@@ -1,0 +1,13 @@
+dataset,arm,completed,planned,correct,ex_pct
+SPIDERdev1.0,full,10,10,8,80.0
+SPIDERdev1.0,r,10,10,7,70.0
+SPIDERdev1.0,sr,10,10,8,80.0
+SPIDERdev1.0,din,10,10,8,80.0
+BIRDdev,full,10,10,6,60.0
+BIRDdev,r,10,10,5,50.0
+BIRDdev,sr,10,10,6,60.0
+BIRDdev,din,10,10,5,50.0
+ARCHER,full,10,10,2,20.0
+ARCHER,r,10,10,3,30.0
+ARCHER,sr,10,10,2,20.0
+ARCHER,din,10,10,2,20.0

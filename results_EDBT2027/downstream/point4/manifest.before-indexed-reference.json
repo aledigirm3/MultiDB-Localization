@@ -1,0 +1,31 @@
+{
+  "model": "openai.gpt-oss-120b-1:0",
+  "region": "eu-central-1",
+  "timeout": 30,
+  "max_output_tokens": 4096,
+  "files": {
+    "din_sql_spider_prompt.txt": "9438f76985c3403a3faa3f31a471884b1d82701dfbff7339982c2574fd4bcf06",
+    "run.py": "55ba6571264cef2bb3e076b08d9d9ed17a4e845bf2182964ceb69de8bc0120b1",
+    "schemas.py": "cfa16b71e49524a5bb69261ed7a269ff10175832eab272b78f8cc774b370b857",
+    "execution.py": "702e206bc5bdcb3b9414844a3af0f6991dc151a9845678cdfa79d0cb42415fee",
+    "datasets\\SPIDERdev1.0\\dev.json": "7770d539e4093291a9e7dc383deeb6c09410be566b5542c044b65a291c28eb0e",
+    "datasets\\SPIDERdev1.0\\dev_tables.json": "a4c44ac79e86f8d52fe34aef65dede62dd4be783ddfa26dd3d58c174b6967246",
+    "datasets\\SPIDERdev1.0\\doc.json": "881f4698a24ac94212c08026e1ee5ecedb7eb91a1bcacd436ff0c4a6b05c60ff",
+    "src\\schema_linking\\tables_extraction\\SPIDERdev1_table_descriptions.json": "145314bda7e7d571691f5f193817685a4f16610b184f558087aeb1c9fb2b8720",
+    "results_gpt-oss-120b-R\\ATT_retrieval\\SPIDERdev1_ATT_extractor.json": "7611101d08f1d78d6aebcb8708c4e6ebdbe70e1177e2e172e42398e902cbfee9",
+    "results_gpt-oss-120b-SR\\ATT_retrieval\\SPIDERdev1_ATT_extractor.json": "c2f773f5e358a0f2a4e7aac43a80014dff4ef202326090254221a159cc9180ec",
+    "datasets\\BIRDdev\\dev.json": "507a3aef3ca16fc7a54a0f99fe03f35f7990439932916e84756a398303786032",
+    "datasets\\BIRDdev\\dev_tables.json": "9437dae69a240ecbe7abbc35c903f842b00d896fb1ef505daaf04521a7f577e3",
+    "datasets\\BIRDdev\\doc.json": "39cf42f67ea9ff85138864be6cf17b2c1aea48e3f6633bbd51f8d9cb5e24f98b",
+    "src\\schema_linking\\tables_extraction\\BIRDdev_table_descriptions.json": "067be19fd08b5c75da5100957884e26c7d9717986c69d2d9b7b2b9244c11acdb",
+    "results_gpt-oss-120b-R\\ATT_retrieval\\BIRDdev_ATT_extractor.json": "2bd9d8da30614db93fefcf5be28cb29b25e0143a449f69f45995ba232687204e",
+    "results_gpt-oss-120b-SR\\ATT_retrieval\\BIRDdev_ATT_extractor.json": "4c20410a7175165a2deaeae39219ebdef0add2b9920b64f9c3215e79d870322e",
+    "datasets\\ARCHER\\dev.json": "b59fc7aa9a7a366d9e28a72906bc115e0adb18271fd48bdc47a15204b9925694",
+    "datasets\\ARCHER\\dev_tables.json": "3bd75cc2bc34e6b067990b2b98c5e6828d149cb949588968fb9bb7a66b1b0887",
+    "datasets\\ARCHER\\doc.json": "33ed99a4fa3edfe1554536ff70cc03292cafdf507973c9b26c18ddcff34a5539",
+    "src\\schema_linking\\tables_extraction\\ARCHER_table_descriptions.json": "3e02c932e01ca9e10a27c636b0d3d9470f8158a3706cca5dcca3b3affa80b3dd",
+    "results_gpt-oss-120b-R\\ATT_retrieval\\ARCHER_ATT_extractor.json": "0fd8d2152aeb52b4766937fc42803d56c7ee6a4b7d635a003535f499b48f3cfc",
+    "results_gpt-oss-120b-SR\\ATT_retrieval\\ARCHER_ATT_extractor.json": "f935e893f077103f8cd86cb53b81bce3609e6271096849ccfe8455aedac4b1b5"
+  },
+  "gold_timeout": 180
+}

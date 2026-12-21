@@ -1,0 +1,60 @@
+{
+  "question_id": "ARCHER:00497",
+  "previous_record": {
+    "arms": {
+      "din": {
+        "columns": 0,
+        "correct": false,
+        "discarded_links": [],
+        "schema": "",
+        "sql": "",
+        "status": "link_format_error",
+        "tables": 0
+      },
+      "full": {
+        "columns": 24,
+        "correct": false,
+        "discarded_links": [],
+        "schema": "Table \"city\" (\"ID\" integer, \"Name\" char(35), \"CountryCode\" char(3), \"District\" char(20), \"Population\" integer, PRIMARY KEY (\"ID\"))\nTable \"country\" (\"Code\" char(3), \"Name\" char(52), \"Continent\" text, \"Region\" char(26), \"SurfaceArea\" float(10,2), \"IndepYear\" integer, \"Population\" integer, \"LifeExpectancy\" float(3,1), \"GNP\" float(10,2), \"GNPOld\" float(10,2), \"LocalName\" char(45), \"GovernmentForm\" char(45), \"HeadOfState\" char(60), \"Capital\" integer, \"Code2\" char(2), PRIMARY KEY (\"Code\"))\nTable \"countrylanguage\" (\"CountryCode\" char(3), \"Language\" char(30), \"IsOfficial\" text, \"Percentage\" float(4,1), PRIMARY KEY (\"CountryCode\", \"Language\"))\nForeign key \"city\".\"CountryCode\" = \"country\".\"Code\"\nForeign key \"countrylanguage\".\"CountryCode\" = \"country\".\"Code\"",
+        "sql": "WITH primary_lang AS (\n    SELECT cl.CountryCode, cl.Language\n    FROM countrylanguage cl\n    JOIN (\n        SELECT CountryCode, MAX(Percentage) AS max_perc\n        FROM countrylanguage\n        GROUP BY CountryCode\n    ) mp ON cl.CountryCode = mp.CountryCode AND cl.Percentage = mp.max_perc\n)\nSELECT c.Name,\n       c.Code,\n       (c.GNPOld - c.GNP) AS GNP_decrease\nFROM country c\nLEFT JOIN primary_lang pl ON c.Code = pl.CountryCode\nWHERE pl.Language IS NULL OR pl.Language <> 'Dutch'\nORDER BY GNP_decrease DESC\nLIMIT 1;",
+        "status": "different_result",
+        "tables": 3
+      },
+      "r": {
+        "columns": 8,
+        "correct": false,
+        "discarded_links": [],
+        "schema": "Table \"country\" (\"Code\" char(3), \"Name\" char(52), \"GNP\" float(10,2), \"GNPOld\" float(10,2), PRIMARY KEY (\"Code\"))\nTable \"countrylanguage\" (\"CountryCode\" char(3), \"Language\" char(30), \"IsOfficial\" text, \"Percentage\" float(4,1), PRIMARY KEY (\"CountryCode\", \"Language\"))\nForeign key \"countrylanguage\".\"CountryCode\" = \"country\".\"Code\"",
+        "sql": "WITH dutch_countries AS (\n    SELECT\n        c.Code,\n        c.Name,\n        c.GNP,\n        c.GNPOld,\n        cl_dutch.Percentage AS dutch_pct,\n        (SELECT MAX(cl2.Percentage)\n         FROM countrylanguage cl2\n         WHERE cl2.CountryCode = c.Code) AS max_pct\n    FROM country c\n    JOIN countrylanguage cl_dutch\n        ON cl_dutch.CountryCode = c.Code\n        AND cl_dutch.Language = 'Dutch'\n)\nSELECT Name\nFROM dutch_countries\nWHERE dutch_pct < max_pct\nORDER BY (GNPOld - GNP) DESC\nLIMIT 1;",
+        "status": "different_result",
+        "tables": 2
+      },
+      "sr": {
+        "columns": 9,
+        "correct": false,
+        "discarded_links": [],
+        "schema": "Table \"country\" (\"Code\" char(3), \"Name\" char(52), \"Population\" integer, \"GNP\" float(10,2), \"GNPOld\" float(10,2), PRIMARY KEY (\"Code\"))\nTable \"countrylanguage\" (\"CountryCode\" char(3), \"Language\" char(30), \"IsOfficial\" text, \"Percentage\" float(4,1), PRIMARY KEY (\"CountryCode\", \"Language\"))\nForeign key \"countrylanguage\".\"CountryCode\" = \"country\".\"Code\"",
+        "sql": "WITH max_lang AS (\n    SELECT \"CountryCode\", MAX(\"Percentage\") AS max_pct\n    FROM \"countrylanguage\"\n    GROUP BY \"CountryCode\"\n),\nprimary_lang AS (\n    SELECT cl.\"CountryCode\", cl.\"Language\"\n    FROM \"countrylanguage\" cl\n    JOIN max_lang ml\n      ON cl.\"CountryCode\" = ml.\"CountryCode\"\n     AND cl.\"Percentage\" = ml.max_pct\n),\ndecrease AS (\n    SELECT c.\"Code\", c.\"Name\",\n           (c.\"GNPOld\" - c.\"GNP\") AS \"Decrease\"\n    FROM \"country\" c\n    LEFT JOIN primary_lang pl\n      ON c.\"Code\" = pl.\"CountryCode\"\n    WHERE pl.\"Language\" IS NULL OR pl.\"Language\" <> 'Dutch'\n)\nSELECT \"Name\", \"Code\", \"Decrease\"\nFROM decrease\nORDER BY \"Decrease\" DESC\nLIMIT 1;",
+        "status": "different_result",
+        "tables": 2
+      }
+    },
+    "dataset": "ARCHER",
+    "db_id": "world_1",
+    "din_links": null,
+    "gold_rows": 1,
+    "gold_sql": "SELECT Name FROM country WHERE Code NOT IN ( SELECT CountryCode FROM ( SELECT CountryCode , Language , MAX ( Percentage ) FROM countrylanguage GROUP BY CountryCode ) WHERE Language = \"Dutch\" UNION SELECT Code FROM country WHERE name = \"Aruba\" ) ORDER BY GNPOld - GNP DESC LIMIT 1",
+    "index": 497,
+    "question": "Assuming every person in Aruba speaks Dutch, which country, among those where Dutch is not the primary language, has experienced the most significant decrease in Gross National Product (GNP)?",
+    "recomputed_rs": false
+  },
+  "parsed_links": [
+    "country.Name",
+    "country.GNP",
+    "country.GNPOld",
+    "country.Code = countrylanguage.CountryCode",
+    "countrylanguage.Language",
+    "countrylanguage.IsOfficial",
+    "'Dutch'"
+  ]
+}
