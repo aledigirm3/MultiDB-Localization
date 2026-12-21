@@ -1,0 +1,4 @@
+﻿group,questions,correct,accuracy,within_family_errors,family_errors
+primary_value,34,27,0.7941176470588235,7,0
+secondary_value,20,14,0.7,6,0
+remaining_values,72,62,0.8611111111111112,8,2

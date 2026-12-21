@@ -1,0 +1,94 @@
+{
+  "dataset": "BIRDdev-ambiguous",
+  "source": "datasets/BIRDdev-ambiguous/dev.json",
+  "source_sha256": "b64b03e041d1564d9039d4362efc266fc4888fe4369949f0eb277913d7540230",
+  "generation": {
+    "provider": "bedrock",
+    "model": "openai.gpt-oss-120b-1:0",
+    "generation_prompt_sha256": "1041bc170a310789a92293868a8114dcfc50ab687b0051c7660dd2da60a75219",
+    "review_prompt_sha256": "ca3e905a3c13966dd4a6d772f1137892e26953aaae6d6e8a55c8a602d44afaab",
+    "batch_size": 8
+  },
+  "items": [
+    {
+      "question_id": 16,
+      "db_id": "california_schools_3",
+      "original_question": "How many schools in merged Alameda have number of test takers less than 100?",
+      "paraphrase": "What is the count of schools within the merged Alameda dataset whose number of test takers is less than 100?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Exact same entity, condition, and count output"
+      }
+    },
+    {
+      "question_id": 20,
+      "db_id": "california_schools_3",
+      "original_question": "How many schools in Amador which the Low Grade is 9 and the High Grade is 12?",
+      "paraphrase": "How many schools in Amador have a Low Grade of 9 and a High Grade of 12?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same filters and count output"
+      }
+    },
+    {
+      "question_id": 26,
+      "db_id": "california_schools_3",
+      "original_question": "State the names and full communication address of high schools in Monterey which has more than 800 free or reduced price meals for ages 15-17?",
+      "paraphrase": "Provide the names and full mailing addresses of high schools in Monterey that serve more than 800 free or reduced‑price meals to students aged 15‑17.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical fields and numeric condition"
+      }
+    },
+    {
+      "question_id": 38,
+      "db_id": "california_schools_1",
+      "original_question": "What are the webpages for the Los Angeles County school that has between 2,000 and 3,000 test takers?",
+      "paraphrase": "Which webpages belong to the Los Angeles County school whose test‑taker total lies between 2,000 and 3,000?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same entity, numeric range, and output field"
+      }
+    },
+    {
+      "question_id": 39,
+      "db_id": "california_schools_3",
+      "original_question": "What is the average number of test takers from Fresno schools that opened between 1/1/1980 and 12/31/1980?",
+      "paraphrase": "Calculate the average number of test takers for Fresno schools that opened between 1/1/1980 and 12/31/1980.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same aggregation, entity, and date range"
+      }
+    },
+    {
+      "question_id": 47,
+      "db_id": "california_schools_3",
+      "original_question": "What is the monthly average number of schools that opened in Alameda County under the jurisdiction of the Elementary School District in 1980?",
+      "paraphrase": "Determine the average number of schools opened per month in Alameda County under the Elementary School District during 1980.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same monthly average calculation and filters"
+      }
+    },
+    {
+      "question_id": 48,
+      "db_id": "california_schools_3",
+      "original_question": "What is the ratio of merged Unified School District schools in Orange County to merged Elementary School District schools?",
+      "paraphrase": "Compute the ratio of merged Unified School District schools in Orange County to merged Elementary School District schools.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical ratio definition"
+      }
+    },
+    {
+      "question_id": 55,
+      "db_id": "california_schools_3",
+      "original_question": "Of the schools with a mailing state address in California, what is the ratio of the schools located in the county of Colusa against the school located in the county of Humboldt?",
+      "paraphrase": "Among California schools that have a mailing state address, what is the ratio of schools located in Colusa County to those located in Humboldt County?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same subset and ratio of counties"
+      }
+    }
+  ]
+}

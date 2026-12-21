@@ -1,0 +1,71 @@
+{
+  "dataset": "ARCHER-ambiguous",
+  "questions": 28,
+  "distinct_gold_db_sql_pairs": 14,
+  "candidate_database_ids": [
+    "bike_1_1",
+    "bike_1_2",
+    "bike_1_3",
+    "customers_and_products_contacts_1",
+    "customers_and_products_contacts_2",
+    "customers_and_products_contacts_3",
+    "formula_1_1",
+    "formula_1_2",
+    "formula_1_3",
+    "soccer_1_1",
+    "soccer_1_2",
+    "soccer_1_3",
+    "wine_1_1",
+    "wine_1_2",
+    "wine_1_3",
+    "world_1_1",
+    "world_1_2",
+    "world_1_3"
+  ],
+  "candidate_tables": 108,
+  "inputs": {
+    "questions": {
+      "path": "datasets/ARCHER-ambiguous/dev.json",
+      "sha256": "04f5a87721b41da0e0fd6aaeb1920a41aed423bff647def3dd36de432ef08869"
+    },
+    "paraphrases": {
+      "path": "analysis/edbt2027/paraphrases/ARCHER-ambiguous.json",
+      "sha256": "4af3122a1ccb49adbf35d3347b536459d0ebbe71ed65b2312ab6cad69767a768"
+    },
+    "schemas": {
+      "path": "datasets/ARCHER-ambiguous/dev_tables.json",
+      "sha256": "d609d51eafa00e039e31bcdc6939ac46766707f71911ed3353cf9e0450a8fb26"
+    },
+    "hybrid_predictions": {
+      "path": "results/edbt2027/paraphrase_evaluation_2026-12-02/ARCHER-ambiguous/predictions.json",
+      "sha256": "e1d4cf82e169a2cac48c3b2a5773872b321c410d0a431d03003a3aa8e447aa69"
+    },
+    "jar_archive": {
+      "path": "results_DB_retrieval_JARiterative/DB_retrieval/ARCHER_DB_extractor_ambiguous.json",
+      "sha256": "9d28feb225f234bffcd294b26d3a3f1283ed5bdd71a3ec06eb1026aaa60a412b"
+    },
+    "jar_archive_metadata": {
+      "path": "results_DB_retrieval_JARiterative/DB_retrieval/ARCHER_DB_extractor_ambiguous.metadata.json",
+      "sha256": "cf8ba5b650e376b5509878f07645565f7b9c1051071793dbb8326110dab4d94e"
+    },
+    "jar_archive_decompositions": {
+      "path": "results_DB_retrieval_JARiterative/iterative_jar/ARCHER-ambiguous_decomp.json",
+      "sha256": "f9e921c1e65fbc3d1946acfb3a276a1826692f6bb32edd058a956bd1a8eaa2da"
+    }
+  },
+  "encoder_revision": "abe8c1493371369031bcb1e02acb754cf4e162fa",
+  "ranking": {
+    "K": 1,
+    "candidate_count": 20,
+    "lambda_cov": 2.0,
+    "lambda_coarse": 4.0,
+    "batch_size": 32
+  },
+  "decomposition": {
+    "model": "openai.gpt-oss-120b-1:0",
+    "temperature": 0.0,
+    "max_tokens": 16000,
+    "prompt_sha256": "921ee818137a435729b51a9df7c5efa5372444c0ac3beed66ba02ae082b387c8"
+  },
+  "paired_questions_sha256": "36d1f3105438b153033749e82bd684ae59e9e8368f64d646753c8806850ed74f"
+}

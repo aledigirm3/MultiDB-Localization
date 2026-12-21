@@ -1,0 +1,307 @@
+{
+  "dataset": "SPIDERtrain-ambiguous",
+  "questions": 151,
+  "distinct_gold_db_sql_pairs": 82,
+  "candidate_database_ids": [
+    "activity_1_1",
+    "activity_1_2",
+    "activity_1_3",
+    "allergy_1_1",
+    "allergy_1_2",
+    "allergy_1_3",
+    "apartment_rentals_1",
+    "apartment_rentals_2",
+    "apartment_rentals_3",
+    "baseball_1_1",
+    "baseball_1_2",
+    "baseball_1_3",
+    "behavior_monitoring_1",
+    "behavior_monitoring_2",
+    "behavior_monitoring_3",
+    "bike_1_1",
+    "bike_1_2",
+    "bike_1_3",
+    "college_1_1",
+    "college_1_2",
+    "college_1_3",
+    "college_2_1",
+    "college_2_2",
+    "college_2_3",
+    "college_3_1",
+    "college_3_2",
+    "college_3_3",
+    "company_employee_1",
+    "company_employee_2",
+    "company_employee_3",
+    "company_office_1",
+    "company_office_2",
+    "company_office_3",
+    "cre_Doc_Control_Systems_1",
+    "cre_Doc_Control_Systems_2",
+    "cre_Doc_Control_Systems_3",
+    "cre_Drama_Workshop_Groups_1",
+    "cre_Drama_Workshop_Groups_2",
+    "cre_Drama_Workshop_Groups_3",
+    "customer_deliveries_1",
+    "customer_deliveries_2",
+    "customer_deliveries_3",
+    "customers_and_addresses_1",
+    "customers_and_addresses_2",
+    "customers_and_addresses_3",
+    "customers_campaigns_ecommerce_1",
+    "customers_campaigns_ecommerce_2",
+    "customers_campaigns_ecommerce_3",
+    "department_store_1",
+    "department_store_2",
+    "department_store_3",
+    "flight_4_1",
+    "flight_4_2",
+    "flight_4_3",
+    "formula_1_1",
+    "formula_1_2",
+    "formula_1_3",
+    "hr_1_1",
+    "hr_1_2",
+    "hr_1_3",
+    "insurance_and_eClaims_1",
+    "insurance_and_eClaims_2",
+    "insurance_and_eClaims_3",
+    "insurance_fnol_1",
+    "insurance_fnol_2",
+    "insurance_fnol_3",
+    "insurance_policies_1",
+    "insurance_policies_2",
+    "insurance_policies_3",
+    "local_govt_and_lot_1",
+    "local_govt_and_lot_2",
+    "local_govt_and_lot_3",
+    "local_govt_mdm_1",
+    "local_govt_mdm_2",
+    "local_govt_mdm_3",
+    "match_season_1",
+    "match_season_2",
+    "match_season_3",
+    "mountain_photos_1",
+    "mountain_photos_2",
+    "mountain_photos_3",
+    "news_report_1",
+    "news_report_2",
+    "news_report_3",
+    "products_for_hire_1",
+    "products_for_hire_2",
+    "products_for_hire_3",
+    "products_gen_characteristics_1",
+    "products_gen_characteristics_2",
+    "products_gen_characteristics_3",
+    "program_share_1",
+    "program_share_2",
+    "program_share_3",
+    "protein_institute_1",
+    "protein_institute_2",
+    "protein_institute_3",
+    "store_1_1",
+    "store_1_2",
+    "store_1_3",
+    "tracking_orders_1",
+    "tracking_orders_2",
+    "tracking_orders_3",
+    "train_station_1",
+    "train_station_2",
+    "train_station_3",
+    "wine_1_1",
+    "wine_1_2",
+    "wine_1_3"
+  ],
+  "candidate_tables": 822,
+  "inputs": {
+    "questions": {
+      "path": "datasets/SPIDERtrain-ambiguous/dev.json",
+      "sha256": "5b1dffac776fd03bcc0abc3179bb0c46887f480e94b67e5617f9b609e0994bb4"
+    },
+    "paraphrases": {
+      "path": "results/edbt2027/paraphrases_point2/wordings/SPIDERtrain-ambiguous.json",
+      "sha256": "8852444740142e56426033b46b1a1d64098a3884141005b1672c566fbdfe145f"
+    },
+    "schemas": {
+      "path": "datasets/SPIDERtrain-ambiguous/dev_tables.json",
+      "sha256": "c23a3f56c3bec458c3c19551642e2f853857afd17d905df1a2dccda416acd6ea"
+    },
+    "hybrid_predictions": {
+      "path": "results/edbt2027/paraphrases_point2/hybrid/SPIDERtrain-ambiguous/predictions.json",
+      "sha256": "36dcef15dee3fa84aff557262bf713dc6a22b9ed536ce99b5ff58190ec18da28"
+    },
+    "jar_archive": {
+      "path": "results_DB_retrieval_JARiterative/DB_retrieval/SPIDERtrain_DB_extractor_ambiguous.json",
+      "sha256": "57fdd3951cfc8ed330ebaae850c6846260a471623bce11aed355a1314bb210bb"
+    },
+    "jar_archive_metadata": {
+      "path": "results_DB_retrieval_JARiterative/DB_retrieval/SPIDERtrain_DB_extractor_ambiguous.metadata.json",
+      "sha256": "133c73c110f928d8784e3a0e552812e51f2edd42954956ef07e819678d8815ed"
+    },
+    "jar_archive_decompositions": {
+      "path": "results_DB_retrieval_JARiterative/iterative_jar/SPIDERtrain-ambiguous_decomp.json",
+      "sha256": "ba2777e9e5b94de4ab0936ceffb1b650433e01413546f238ea5232b8b75742c0"
+    }
+  },
+  "encoder_revision": "abe8c1493371369031bcb1e02acb754cf4e162fa",
+  "ranking": {
+    "K": 1,
+    "candidate_count": 20,
+    "lambda_cov": 2.0,
+    "lambda_coarse": 4.0,
+    "batch_size": 32
+  },
+  "decomposition": {
+    "model": "openai.gpt-oss-120b-1:0",
+    "temperature": 0.0,
+    "max_tokens": 16000,
+    "prompt_sha256": "921ee818137a435729b51a9df7c5efa5372444c0ac3beed66ba02ae082b387c8"
+  },
+  "paired_questions_sha256": "e5c79b0e7418b24ee96e1f054b825bbf757ebe00e1db1d24f30e381391c9711a",
+  "metrics": {
+    "full_hybrid": {
+      "questions": 151,
+      "original": {
+        "correct": 115,
+        "accuracy": 0.7615894039735099,
+        "family_correct": 136,
+        "family_accuracy": 0.9006622516556292,
+        "clone_given_family": 0.8455882352941176
+      },
+      "paraphrase": {
+        "correct": 118,
+        "accuracy": 0.7814569536423841,
+        "family_correct": 139,
+        "family_accuracy": 0.9205298013245033,
+        "clone_given_family": 0.8489208633093526
+      },
+      "delta_exact_pp": 1.9867549668874163,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 3,
+      "correct_in_both": 115,
+      "wrong_in_both": 33,
+      "changed_db": 6
+    },
+    "full_hybrid_no_values": {
+      "questions": 151,
+      "original": {
+        "correct": 38,
+        "accuracy": 0.25165562913907286,
+        "family_correct": 116,
+        "family_accuracy": 0.7682119205298014,
+        "clone_given_family": 0.3275862068965517
+      },
+      "paraphrase": {
+        "correct": 39,
+        "accuracy": 0.2582781456953642,
+        "family_correct": 120,
+        "family_accuracy": 0.7947019867549668,
+        "clone_given_family": 0.325
+      },
+      "delta_exact_pp": 0.6622516556291369,
+      "correct_to_wrong": 8,
+      "wrong_to_correct": 9,
+      "correct_in_both": 30,
+      "wrong_in_both": 104,
+      "changed_db": 34
+    },
+    "iterative_jar": {
+      "questions": 151,
+      "original": {
+        "correct": 47,
+        "accuracy": 0.31125827814569534,
+        "family_correct": 121,
+        "family_accuracy": 0.8013245033112583,
+        "clone_given_family": 0.3884297520661157
+      },
+      "paraphrase": {
+        "correct": 36,
+        "accuracy": 0.23841059602649006,
+        "family_correct": 125,
+        "family_accuracy": 0.8278145695364238,
+        "clone_given_family": 0.288
+      },
+      "delta_exact_pp": -7.284768211920528,
+      "correct_to_wrong": 17,
+      "wrong_to_correct": 6,
+      "correct_in_both": 30,
+      "wrong_in_both": 98,
+      "changed_db": 53
+    }
+  },
+  "by_value_wording": {
+    "not_manually_labeled": {
+      "full_hybrid": {
+        "questions": 151,
+        "original": {
+          "correct": 115,
+          "accuracy": 0.7615894039735099,
+          "family_correct": 136,
+          "family_accuracy": 0.9006622516556292,
+          "clone_given_family": 0.8455882352941176
+        },
+        "paraphrase": {
+          "correct": 118,
+          "accuracy": 0.7814569536423841,
+          "family_correct": 139,
+          "family_accuracy": 0.9205298013245033,
+          "clone_given_family": 0.8489208633093526
+        },
+        "delta_exact_pp": 1.9867549668874163,
+        "correct_to_wrong": 0,
+        "wrong_to_correct": 3,
+        "correct_in_both": 115,
+        "wrong_in_both": 33,
+        "changed_db": 6
+      },
+      "full_hybrid_no_values": {
+        "questions": 151,
+        "original": {
+          "correct": 38,
+          "accuracy": 0.25165562913907286,
+          "family_correct": 116,
+          "family_accuracy": 0.7682119205298014,
+          "clone_given_family": 0.3275862068965517
+        },
+        "paraphrase": {
+          "correct": 39,
+          "accuracy": 0.2582781456953642,
+          "family_correct": 120,
+          "family_accuracy": 0.7947019867549668,
+          "clone_given_family": 0.325
+        },
+        "delta_exact_pp": 0.6622516556291369,
+        "correct_to_wrong": 8,
+        "wrong_to_correct": 9,
+        "correct_in_both": 30,
+        "wrong_in_both": 104,
+        "changed_db": 34
+      },
+      "iterative_jar": {
+        "questions": 151,
+        "original": {
+          "correct": 47,
+          "accuracy": 0.31125827814569534,
+          "family_correct": 121,
+          "family_accuracy": 0.8013245033112583,
+          "clone_given_family": 0.3884297520661157
+        },
+        "paraphrase": {
+          "correct": 36,
+          "accuracy": 0.23841059602649006,
+          "family_correct": 125,
+          "family_accuracy": 0.8278145695364238,
+          "clone_given_family": 0.288
+        },
+        "delta_exact_pp": -7.284768211920528,
+        "correct_to_wrong": 17,
+        "wrong_to_correct": 6,
+        "correct_in_both": 30,
+        "wrong_in_both": 98,
+        "changed_db": 53
+      }
+    }
+  },
+  "jar_archive_correct_original": 47,
+  "jar_fresh_original_archive_agreement": 151
+}

@@ -1,0 +1,1372 @@
+[
+  {
+    "question_id": 0,
+    "db_id": "bike_1_3",
+    "wording": "original",
+    "question": "The government plans to build four more stations in the third most populous city in California. How many stations will there be in total?",
+    "DB_result": "bike_1_3",
+    "selected_table": "station",
+    "selected_table_id": "bike_1_3#sep#station",
+    "coarse_DB_result": "bike_1_3",
+    "candidate_DBs": [
+      "bike_1_3",
+      "bike_1_2",
+      "bike_1_1",
+      "customers_and_products_contacts_3",
+      "world_1_3",
+      "customers_and_products_contacts_2",
+      "world_1_1",
+      "world_1_2",
+      "customers_and_products_contacts_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.4561906158924103,
+      "coverage": 1.5787566900253296,
+      "utility": 4.9822758436203
+    }
+  },
+  {
+    "question_id": 0,
+    "db_id": "bike_1_3",
+    "wording": "paraphrase",
+    "question": "Once the government's four planned new stations are built in California's third-largest city by population, how many stations will the city have altogether?",
+    "DB_result": "bike_1_3",
+    "selected_table": "station",
+    "selected_table_id": "bike_1_3#sep#station",
+    "coarse_DB_result": "bike_1_3",
+    "candidate_DBs": [
+      "bike_1_3",
+      "bike_1_2",
+      "bike_1_1",
+      "world_1_3",
+      "world_1_1",
+      "world_1_2",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_1",
+      "wine_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.4695422351360321,
+      "coverage": 2.4275026321411133,
+      "utility": 6.733174204826355
+    }
+  },
+  {
+    "question_id": 1,
+    "db_id": "bike_1_3",
+    "wording": "original",
+    "question": "If we add four more, what will the total number of stations be in California's 3rd most populous city.",
+    "DB_result": "bike_1_3",
+    "selected_table": "station",
+    "selected_table_id": "bike_1_3#sep#station",
+    "coarse_DB_result": "bike_1_3",
+    "candidate_DBs": [
+      "bike_1_3",
+      "world_1_3",
+      "bike_1_1",
+      "bike_1_2",
+      "world_1_1",
+      "world_1_2",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_1",
+      "wine_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.45771899819374084,
+      "coverage": 1.79892897605896,
+      "utility": 5.428733944892883
+    }
+  },
+  {
+    "question_id": 1,
+    "db_id": "bike_1_3",
+    "wording": "paraphrase",
+    "question": "Add four stations to the current count for the city ranked third by population in California. What is the new total?",
+    "DB_result": "world_1_3",
+    "selected_table": "city",
+    "selected_table_id": "world_1_3#sep#city",
+    "coarse_DB_result": "bike_1_3",
+    "candidate_DBs": [
+      "bike_1_3",
+      "bike_1_2",
+      "bike_1_1",
+      "world_1_3",
+      "world_1_1",
+      "world_1_2",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_1",
+      "wine_1_3",
+      "wine_1_2",
+      "wine_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.44563838839530945,
+      "coverage": 2.8808529376983643,
+      "utility": 7.544259428977966
+    }
+  },
+  {
+    "question_id": 2,
+    "db_id": "bike_1_1",
+    "wording": "original",
+    "question": "What percentage of stations in San Francisco have more than 25 docks?",
+    "DB_result": "bike_1_1",
+    "selected_table": "station",
+    "selected_table_id": "bike_1_1#sep#station",
+    "coarse_DB_result": "bike_1_2",
+    "candidate_DBs": [
+      "bike_1_2",
+      "bike_1_3",
+      "bike_1_1",
+      "world_1_3",
+      "world_1_1",
+      "world_1_2",
+      "wine_1_3",
+      "wine_1_2",
+      "wine_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.4558543562889099,
+      "coverage": 1.8833608627319336,
+      "utility": 5.590139150619507
+    }
+  },
+  {
+    "question_id": 2,
+    "db_id": "bike_1_1",
+    "wording": "paraphrase",
+    "question": "In the California city known as the City by the Bay, what share of all stations have over 25 docks, expressed as a percentage?",
+    "DB_result": "bike_1_1",
+    "selected_table": "station",
+    "selected_table_id": "bike_1_1#sep#station",
+    "coarse_DB_result": "bike_1_1",
+    "candidate_DBs": [
+      "bike_1_1",
+      "bike_1_3",
+      "bike_1_2",
+      "wine_1_3",
+      "world_1_1",
+      "world_1_3",
+      "wine_1_1",
+      "wine_1_2",
+      "world_1_2",
+      "customers_and_products_contacts_3",
+      "formula_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.4858893156051636,
+      "coverage": 1.921203851699829,
+      "utility": 5.7859649658203125
+    }
+  },
+  {
+    "question_id": 3,
+    "db_id": "bike_1_1",
+    "wording": "original",
+    "question": "How many stations, as a percentage of total stations, have more than 25 docks in San Francisco.",
+    "DB_result": "bike_1_1",
+    "selected_table": "station",
+    "selected_table_id": "bike_1_1#sep#station",
+    "coarse_DB_result": "bike_1_2",
+    "candidate_DBs": [
+      "bike_1_2",
+      "bike_1_3",
+      "bike_1_1",
+      "world_1_1",
+      "world_1_3",
+      "world_1_2",
+      "customers_and_products_contacts_3",
+      "wine_1_3",
+      "wine_1_2",
+      "wine_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.491159588098526,
+      "coverage": 1.9709115028381348,
+      "utility": 5.9064613580703735
+    }
+  },
+  {
+    "question_id": 3,
+    "db_id": "bike_1_1",
+    "wording": "paraphrase",
+    "question": "Express the number of stations with more than 25 docks as a percentage of all stations in the California city nicknamed the City by the Bay.",
+    "DB_result": "bike_1_1",
+    "selected_table": "station",
+    "selected_table_id": "bike_1_1#sep#station",
+    "coarse_DB_result": "bike_1_1",
+    "candidate_DBs": [
+      "bike_1_1",
+      "bike_1_2",
+      "bike_1_3",
+      "world_1_3",
+      "world_1_1",
+      "world_1_2",
+      "wine_1_3",
+      "wine_1_2",
+      "wine_1_1",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.5067740082740784,
+      "coverage": 2.581831693649292,
+      "utility": 7.1907594203948975
+    }
+  },
+  {
+    "question_id": 4,
+    "db_id": "customers_and_products_contacts_3",
+    "wording": "original",
+    "question": "If the unit price of all Gucci products is 600, how much has Sterling spent so far?",
+    "DB_result": "customers_and_products_contacts_1",
+    "selected_table": "Products",
+    "selected_table_id": "customers_and_products_contacts_1#sep#Products",
+    "coarse_DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "wine_1_1",
+      "wine_1_3",
+      "wine_1_2",
+      "world_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.37542349100112915,
+      "coverage": 2.3307278156280518,
+      "utility": 6.16314959526062
+    }
+  },
+  {
+    "question_id": 4,
+    "db_id": "customers_and_products_contacts_3",
+    "wording": "paraphrase",
+    "question": "Suppose each product sold under the Gucci label costs 600 per unit. What is the total amount Sterling has spent to date?",
+    "DB_result": "customers_and_products_contacts_1",
+    "selected_table": "Products",
+    "selected_table_id": "customers_and_products_contacts_1#sep#Products",
+    "coarse_DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_2",
+      "wine_1_1",
+      "wine_1_3",
+      "wine_1_2",
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.38728731870651245,
+      "coverage": 2.5540192127227783,
+      "utility": 6.6571877002716064
+    }
+  },
+  {
+    "question_id": 5,
+    "db_id": "customers_and_products_contacts_3",
+    "wording": "original",
+    "question": "Calculate Sterling's total spend to date if all Gucci products cost 600 each.",
+    "DB_result": "customers_and_products_contacts_1",
+    "selected_table": "Products",
+    "selected_table_id": "customers_and_products_contacts_1#sep#Products",
+    "coarse_DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_2",
+      "wine_1_3",
+      "wine_1_1",
+      "wine_1_2",
+      "world_1_3",
+      "formula_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.37040185928344727,
+      "coverage": 2.2143075466156006,
+      "utility": 5.91022253036499
+    }
+  },
+  {
+    "question_id": 5,
+    "db_id": "customers_and_products_contacts_3",
+    "wording": "paraphrase",
+    "question": "How much has Sterling spent in total up to now if every item from Gucci is priced at 600 per unit?",
+    "DB_result": "customers_and_products_contacts_1",
+    "selected_table": "Order_Items",
+    "selected_table_id": "customers_and_products_contacts_1#sep#Order_Items",
+    "coarse_DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "wine_1_1",
+      "wine_1_3",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_2",
+      "wine_1_2",
+      "world_1_1",
+      "world_1_3",
+      "world_1_2",
+      "formula_1_3",
+      "formula_1_1",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.29235169291496277,
+      "coverage": 2.4888734817504883,
+      "utility": 6.147153735160828
+    }
+  },
+  {
+    "question_id": 6,
+    "db_id": "customers_and_products_contacts_2",
+    "wording": "original",
+    "question": "List the highest price, lowest price, and variance of Apple products.",
+    "DB_result": "customers_and_products_contacts_2",
+    "selected_table": "Products",
+    "selected_table_id": "customers_and_products_contacts_2#sep#Products",
+    "coarse_DB_result": "customers_and_products_contacts_2",
+    "candidate_DBs": [
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_3",
+      "wine_1_1",
+      "wine_1_2",
+      "wine_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.4932648539543152,
+      "coverage": 1.6091687679290771,
+      "utility": 5.191396951675415
+    }
+  },
+  {
+    "question_id": 6,
+    "db_id": "customers_and_products_contacts_2",
+    "wording": "paraphrase",
+    "question": "For products made by the company behind the iPhone, what are the maximum price, the minimum price, and the price variance?",
+    "DB_result": "customers_and_products_contacts_1",
+    "selected_table": "Products",
+    "selected_table_id": "customers_and_products_contacts_1#sep#Products",
+    "coarse_DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "wine_1_2",
+      "wine_1_1",
+      "wine_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.4868893325328827,
+      "coverage": 1.199937343597412,
+      "utility": 4.347432017326355
+    }
+  },
+  {
+    "question_id": 7,
+    "db_id": "customers_and_products_contacts_2",
+    "wording": "original",
+    "question": "Considering only Apple products tell me the highest and lowest prices and also the variance across the Apple range.",
+    "DB_result": "customers_and_products_contacts_1",
+    "selected_table": "Products",
+    "selected_table_id": "customers_and_products_contacts_1#sep#Products",
+    "coarse_DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "wine_1_2",
+      "wine_1_1",
+      "wine_1_3",
+      "bike_1_3",
+      "bike_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.49782595038414,
+      "coverage": 3.074361562728882,
+      "utility": 8.140026926994324
+    }
+  },
+  {
+    "question_id": 7,
+    "db_id": "customers_and_products_contacts_2",
+    "wording": "paraphrase",
+    "question": "Restrict the results to the product range of the company that makes the iPhone and report the two price extremes and the variance in prices.",
+    "DB_result": "customers_and_products_contacts_2",
+    "selected_table": "Products",
+    "selected_table_id": "customers_and_products_contacts_2#sep#Products",
+    "coarse_DB_result": "customers_and_products_contacts_2",
+    "candidate_DBs": [
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_3",
+      "bike_1_2",
+      "bike_1_1",
+      "bike_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.48738881945610046,
+      "coverage": 3.0401501655578613,
+      "utility": 8.029855608940125
+    }
+  },
+  {
+    "question_id": 8,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "What is the average lap time over the three sessions for the top ranked driver in the 2009 Australian Grand Prix qualifying?",
+    "DB_result": "formula_1_1",
+    "selected_table": "lapTimes",
+    "selected_table_id": "formula_1_1#sep#lapTimes",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2",
+      "soccer_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.6137974858283997,
+      "coverage": 2.3543059825897217,
+      "utility": 7.163801908493042
+    }
+  },
+  {
+    "question_id": 8,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "Among drivers qualifying for the 2009 Formula One race in Australia, take the highest-ranked driver and find their mean lap time across all three sessions.",
+    "DB_result": "formula_1_1",
+    "selected_table": "lapTimes",
+    "selected_table_id": "formula_1_1#sep#lapTimes",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.6454295516014099,
+      "coverage": 2.6661460399627686,
+      "utility": 7.914010286331177
+    }
+  },
+  {
+    "question_id": 9,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "For the Australian Grand Prix qualifier in 2009, give me the lap time average from the three sessions of the top ranked driver.",
+    "DB_result": "formula_1_1",
+    "selected_table": "lapTimes",
+    "selected_table_id": "formula_1_1#sep#lapTimes",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_2",
+      "formula_1_3",
+      "bike_1_3",
+      "bike_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.6268513202667236,
+      "coverage": 2.0746729373931885,
+      "utility": 6.6567511558532715
+    }
+  },
+  {
+    "question_id": 9,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "For the driver ranked first in qualifying for Australia's 2009 Formula One race, how long was their average lap across the three qualifying sessions?",
+    "DB_result": "formula_1_1",
+    "selected_table": "lapTimes",
+    "selected_table_id": "formula_1_1#sep#lapTimes",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.6229754090309143,
+      "coverage": 2.0888824462890625,
+      "utility": 6.669666528701782
+    }
+  },
+  {
+    "question_id": 10,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "What is the average lap time over the three sessions for the top ranked driver in the 2009 Australian Grand Prix qualifying, assuming his lap time obtained in q1 was 1:26.026 instead?",
+    "DB_result": "formula_1_1",
+    "selected_table": "qualifying",
+    "selected_table_id": "formula_1_1#sep#qualifying",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.5279746651649475,
+      "coverage": 2.4831180572509766,
+      "utility": 7.078134775161743
+    }
+  },
+  {
+    "question_id": 10,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "If the best-ranked driver in qualifying for the 2009 Formula One race in Australia had set a first-session time of 1:26.026, what would that driver's mean lap time be across the three sessions?",
+    "DB_result": "formula_1_1",
+    "selected_table": "lapTimes",
+    "selected_table_id": "formula_1_1#sep#lapTimes",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.6578428149223328,
+      "coverage": 3.035651445388794,
+      "utility": 8.702674150466919
+    }
+  },
+  {
+    "question_id": 11,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "Assuming the top ranked driver of the 2009 Australian Grand Prix qualifier recorded a score of 1:26:026 in the first round then what would their average lap time over all three qualifiers be?",
+    "DB_result": "formula_1_3",
+    "selected_table": "races",
+    "selected_table_id": "formula_1_3#sep#races",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2",
+      "soccer_1_3",
+      "soccer_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.3873087167739868,
+      "coverage": 2.813699245452881,
+      "utility": 7.176633358001709
+    }
+  },
+  {
+    "question_id": 11,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "Treat 1:26.026 as the opening qualifying lap time of the top-ranked driver for Australia's 2009 Formula One race. What is that driver's average time over the three rounds?",
+    "DB_result": "formula_1_3",
+    "selected_table": "races",
+    "selected_table_id": "formula_1_3#sep#races",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.45992904901504517,
+      "coverage": 3.810145854949951,
+      "utility": 9.460007905960083
+    }
+  },
+  {
+    "question_id": 12,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What are the first name and last name of the fastest and slowest driver in the first round of the 2006 British Grand Prix qualifying race? What is the difference between their lap time?",
+    "DB_result": "formula_1_1",
+    "selected_table": "races",
+    "selected_table_id": "formula_1_1#sep#races",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.4672105610370636,
+      "coverage": 5.337800979614258,
+      "utility": 12.54444420337677
+    }
+  },
+  {
+    "question_id": 12,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "In the opening qualifying round of the 2006 Formula One race in Britain, who set the quickest lap and who set the slowest? Give both drivers' first and last names and the difference in their lap times.",
+    "DB_result": "formula_1_1",
+    "selected_table": "lapTimes",
+    "selected_table_id": "formula_1_1#sep#lapTimes",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.625012993812561,
+      "coverage": 3.344791889190674,
+      "utility": 9.189635753631592
+    }
+  },
+  {
+    "question_id": 13,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "For the British Grand Prix in 2006, which racer was the fastest and which racer was the slowest? Provide their first name, last name, and the difference in lap time between them?",
+    "DB_result": "formula_1_1",
+    "selected_table": "races",
+    "selected_table_id": "formula_1_1#sep#races",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2",
+      "bike_1_1",
+      "bike_1_2",
+      "bike_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.49166059494018555,
+      "coverage": 2.966588258743286,
+      "utility": 7.8998188972473145
+    }
+  },
+  {
+    "question_id": 13,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Identify the quickest and slowest drivers at Britain's 2006 Formula One race by first and last name, and report the gap between their lap times.",
+    "DB_result": "formula_1_1",
+    "selected_table": "races",
+    "selected_table_id": "formula_1_1#sep#races",
+    "coarse_DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.4703524112701416,
+      "coverage": 3.6556665897369385,
+      "utility": 9.192742824554443
+    }
+  },
+  {
+    "question_id": 14,
+    "db_id": "formula_1_2",
+    "wording": "original",
+    "question": "Among the drivers who have the same nationality as the famous football player Cristiano Ronaldo, how many times is the number of players that participated in the 2006 United States Grand Prix greater than that of players who did not?",
+    "DB_result": "soccer_1_1",
+    "selected_table": "Player",
+    "selected_table_id": "soccer_1_1#sep#Player",
+    "coarse_DB_result": "soccer_1_1",
+    "candidate_DBs": [
+      "soccer_1_1",
+      "soccer_1_3",
+      "soccer_1_2",
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.45451128482818604,
+      "coverage": 3.265286684036255,
+      "utility": 8.348618507385254
+    }
+  },
+  {
+    "question_id": 14,
+    "db_id": "formula_1_2",
+    "wording": "paraphrase",
+    "question": "Among drivers with Cristiano Ronaldo's nationality, how many times as many took part in the 2006 Formula One race in the US as did not participate?",
+    "DB_result": "formula_1_3",
+    "selected_table": "drivers",
+    "selected_table_id": "formula_1_3#sep#drivers",
+    "coarse_DB_result": "formula_1_3",
+    "candidate_DBs": [
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1",
+      "soccer_1_1",
+      "soccer_1_2",
+      "soccer_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.4374181628227234,
+      "coverage": 2.7968907356262207,
+      "utility": 7.343454122543335
+    }
+  },
+  {
+    "question_id": 15,
+    "db_id": "formula_1_2",
+    "wording": "original",
+    "question": "Among those professional drivers who share a nationality with Cristiano Ronaldo, what is the ratio between participating drivers to non-participating drivers for the 2006 Grand Prix in the United States?",
+    "DB_result": "formula_1_3",
+    "selected_table": "drivers",
+    "selected_table_id": "formula_1_3#sep#drivers",
+    "coarse_DB_result": "formula_1_3",
+    "candidate_DBs": [
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1",
+      "soccer_1_1",
+      "soccer_1_2",
+      "soccer_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.4404885768890381,
+      "coverage": 2.9192042350769043,
+      "utility": 7.600362777709961
+    }
+  },
+  {
+    "question_id": 15,
+    "db_id": "formula_1_2",
+    "wording": "paraphrase",
+    "question": "For professional drivers of the same nationality as Cristiano Ronaldo, what is the ratio of those who participated in the 2006 Formula One race held in the US to those who did not?",
+    "DB_result": "formula_1_3",
+    "selected_table": "drivers",
+    "selected_table_id": "formula_1_3#sep#drivers",
+    "coarse_DB_result": "formula_1_3",
+    "candidate_DBs": [
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1",
+      "soccer_1_1",
+      "soccer_1_2",
+      "soccer_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.44265180826187134,
+      "coverage": 3.533902406692505,
+      "utility": 8.838412046432495
+    }
+  },
+  {
+    "question_id": 16,
+    "db_id": "soccer_1_1",
+    "wording": "original",
+    "question": "Among the players with medium attack rating, what is the ratio between the highest and lowest scores which measure the quality of physical strength?",
+    "DB_result": "soccer_1_3",
+    "selected_table": "Player_Attributes",
+    "selected_table_id": "soccer_1_3#sep#Player_Attributes",
+    "coarse_DB_result": "soccer_1_3",
+    "candidate_DBs": [
+      "soccer_1_3",
+      "soccer_1_2",
+      "soccer_1_1",
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.5283315777778625,
+      "coverage": 1.348733901977539,
+      "utility": 4.810794115066528
+    }
+  },
+  {
+    "question_id": 16,
+    "db_id": "soccer_1_1",
+    "wording": "paraphrase",
+    "question": "For players whose attack rating falls in the middle category, what is the maximum physical-strength score divided by the minimum?",
+    "DB_result": "soccer_1_3",
+    "selected_table": "Player_Attributes",
+    "selected_table_id": "soccer_1_3#sep#Player_Attributes",
+    "coarse_DB_result": "soccer_1_3",
+    "candidate_DBs": [
+      "soccer_1_3",
+      "soccer_1_2",
+      "soccer_1_1",
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1",
+      "bike_1_3",
+      "bike_1_2",
+      "bike_1_1",
+      "wine_1_2",
+      "wine_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.5000044703483582,
+      "coverage": 1.3502748012542725,
+      "utility": 4.7005674839019775
+    }
+  },
+  {
+    "question_id": 17,
+    "db_id": "soccer_1_1",
+    "wording": "original",
+    "question": "Find me the ratio of highest to lowest scores as measured by quality of physical strength out of only the players with a medium attack rating.",
+    "DB_result": "soccer_1_3",
+    "selected_table": "Player_Attributes",
+    "selected_table_id": "soccer_1_3#sep#Player_Attributes",
+    "coarse_DB_result": "soccer_1_3",
+    "candidate_DBs": [
+      "soccer_1_3",
+      "soccer_1_2",
+      "soccer_1_1",
+      "formula_1_2",
+      "formula_1_3",
+      "formula_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.49797675013542175,
+      "coverage": 1.4106042385101318,
+      "utility": 4.813115477561951
+    }
+  },
+  {
+    "question_id": 17,
+    "db_id": "soccer_1_1",
+    "wording": "paraphrase",
+    "question": "Among players in the midrange attack-rating category, divide the highest physical-strength score by the lowest. What ratio do you get?",
+    "DB_result": "soccer_1_3",
+    "selected_table": "Player_Attributes",
+    "selected_table_id": "soccer_1_3#sep#Player_Attributes",
+    "coarse_DB_result": "soccer_1_3",
+    "candidate_DBs": [
+      "soccer_1_3",
+      "soccer_1_2",
+      "soccer_1_1",
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.4774952232837677,
+      "coverage": 1.4462047815322876,
+      "utility": 4.802390456199646
+    }
+  },
+  {
+    "question_id": 18,
+    "db_id": "world_1_2",
+    "wording": "original",
+    "question": "Among the countries that became independent after 1979, which country has the highest growth rate in GNP if all countries in Oceania have an increase in curretn GNP of 1,000,000?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "soccer_1_3",
+      "soccer_1_1",
+      "soccer_1_2",
+      "formula_1_3",
+      "formula_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.49587997794151306,
+      "coverage": 3.1371219158172607,
+      "utility": 8.257763743400574
+    }
+  },
+  {
+    "question_id": 18,
+    "db_id": "world_1_2",
+    "wording": "paraphrase",
+    "question": "Suppose the current GNP rises by 1,000,000 in every country in the region that includes Australia, New Zealand, and Fiji. Among countries that gained independence after 1979, which country then has the greatest GNP growth rate?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "soccer_1_1",
+      "soccer_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "formula_1_3",
+      "soccer_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.5253463983535767,
+      "coverage": 3.1498663425445557,
+      "utility": 8.401118278503418
+    }
+  },
+  {
+    "question_id": 19,
+    "db_id": "world_1_2",
+    "wording": "original",
+    "question": "Assuming all countries in Oceania have an increase of 1,000,000 in their current GNP, which country among those that gained independence after 1979 has the highest gross national product growth rate?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "formula_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "customers_and_products_contacts_3",
+      "soccer_1_3",
+      "customers_and_products_contacts_1",
+      "soccer_1_1",
+      "customers_and_products_contacts_2",
+      "soccer_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.5179109573364258,
+      "coverage": 3.1870081424713135,
+      "utility": 8.44566011428833
+    }
+  },
+  {
+    "question_id": 19,
+    "db_id": "world_1_2",
+    "wording": "paraphrase",
+    "question": "Add 1,000,000 to the current gross national product of every country in the region containing Australia, New Zealand, and Fiji. Which country that gained independence after 1979 has the largest GNP growth rate under that assumption?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "formula_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "soccer_1_1",
+      "soccer_1_3",
+      "soccer_1_2",
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.5506253838539124,
+      "coverage": 3.1498661041259766,
+      "utility": 8.502233743667603
+    }
+  },
+  {
+    "question_id": 20,
+    "db_id": "world_1_2",
+    "wording": "original",
+    "question": "Among the countries where Arabic is not the official language, which country has the largest growth rate of GNP if the old GNP of all countries in South America increased by 9999.0?",
+    "DB_result": "world_1_1",
+    "selected_table": "country",
+    "selected_table_id": "world_1_1#sep#country",
+    "coarse_DB_result": "world_1_3",
+    "candidate_DBs": [
+      "world_1_3",
+      "world_1_1",
+      "world_1_2",
+      "soccer_1_2",
+      "soccer_1_1",
+      "soccer_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.5068408250808716,
+      "coverage": 3.148311138153076,
+      "utility": 8.323985576629639
+    }
+  },
+  {
+    "question_id": 20,
+    "db_id": "world_1_2",
+    "wording": "paraphrase",
+    "question": "Suppose the previous GNP increases by 9,999.0 in each country on the continent containing Brazil, Argentina, and Peru. Of the countries where Arabic is not official, which would then have the highest GNP growth rate?",
+    "DB_result": "world_1_1",
+    "selected_table": "country",
+    "selected_table_id": "world_1_1#sep#country",
+    "coarse_DB_result": "world_1_1",
+    "candidate_DBs": [
+      "world_1_1",
+      "world_1_2",
+      "world_1_3",
+      "soccer_1_3",
+      "soccer_1_2",
+      "soccer_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.5352761745452881,
+      "coverage": 3.235772132873535,
+      "utility": 8.612648963928223
+    }
+  },
+  {
+    "question_id": 21,
+    "db_id": "world_1_2",
+    "wording": "original",
+    "question": "If all South American countries have an increase of 9999.0 in their previous GNP, which country, among those with non-Arabic official languages, has the highest Gross National Product growth rate?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "soccer_1_3",
+      "soccer_1_2",
+      "soccer_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.5266475081443787,
+      "coverage": 4.125964164733887,
+      "utility": 10.358518362045288
+    }
+  },
+  {
+    "question_id": 21,
+    "db_id": "world_1_2",
+    "wording": "paraphrase",
+    "question": "Raise the past gross national product of all countries on the continent that includes Brazil, Argentina, and Peru by 9,999.0. Which country whose official language is other than Arabic would have the greatest GNP growth rate?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "soccer_1_3",
+      "soccer_1_1",
+      "soccer_1_2",
+      "formula_1_3",
+      "formula_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.5763573050498962,
+      "coverage": 2.9956626892089844,
+      "utility": 8.296754598617554
+    }
+  },
+  {
+    "question_id": 22,
+    "db_id": "world_1_2",
+    "wording": "original",
+    "question": "List name, the past and current gross national product of each country in Asia, and estimate the future gross national product if the growth rate remains unchanged.",
+    "DB_result": "world_1_1",
+    "selected_table": "country",
+    "selected_table_id": "world_1_1#sep#country",
+    "coarse_DB_result": "world_1_1",
+    "candidate_DBs": [
+      "world_1_1",
+      "world_1_2",
+      "world_1_3",
+      "formula_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_3",
+      "customers_and_products_contacts_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.5281342267990112,
+      "coverage": 4.407193183898926,
+      "utility": 10.926923274993896
+    }
+  },
+  {
+    "question_id": 22,
+    "db_id": "world_1_2",
+    "wording": "paraphrase",
+    "question": "For every country on the continent containing China, India, and Japan, report its name and its earlier and current GNP. Project its future GNP at the same growth rate.",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "soccer_1_1",
+      "formula_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "soccer_1_3",
+      "soccer_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.6410030126571655,
+      "coverage": 4.958030700683594,
+      "utility": 12.48007345199585
+    }
+  },
+  {
+    "question_id": 23,
+    "db_id": "world_1_2",
+    "wording": "original",
+    "question": "For each country in Asia, provide a list of their name, the past and current GNP, and estimate their future Gross National Product assuming a constant growth rate.",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "formula_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "soccer_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.6070703864097595,
+      "coverage": 5.2322773933410645,
+      "utility": 12.892836332321167
+    }
+  },
+  {
+    "question_id": 23,
+    "db_id": "world_1_2",
+    "wording": "paraphrase",
+    "question": "For each country on the continent that includes China, India, and Japan, give its name, previous gross national product, and current gross national product. Estimate the future figure assuming its growth rate stays constant.",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "formula_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "soccer_1_1",
+      "soccer_1_3",
+      "soccer_1_2",
+      "customers_and_products_contacts_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.593469500541687,
+      "coverage": 5.204732418060303,
+      "utility": 12.783342838287354
+    }
+  },
+  {
+    "question_id": 24,
+    "db_id": "world_1_2",
+    "wording": "original",
+    "question": "If the current gross national product of a country with Chinese as its main language is 1000000.0, list name, the past and current gross national product of each country in Asia, and estimate the future gross national product if the growth rate remains unchanged.",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_1",
+    "candidate_DBs": [
+      "world_1_1",
+      "world_1_3",
+      "world_1_2",
+      "formula_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.5099353194236755,
+      "coverage": 5.043571472167969,
+      "utility": 12.12688422203064
+    }
+  },
+  {
+    "question_id": 24,
+    "db_id": "world_1_2",
+    "wording": "paraphrase",
+    "question": "Suppose a country whose main language is Chinese has a current GNP of 1,000,000.0. For every country on the continent containing China, India, and Japan, give its name, past and current GNP, and an estimate of its future GNP at an unchanged growth rate.",
+    "DB_result": "world_1_1",
+    "selected_table": "country",
+    "selected_table_id": "world_1_1#sep#country",
+    "coarse_DB_result": "world_1_1",
+    "candidate_DBs": [
+      "world_1_1",
+      "world_1_2",
+      "world_1_3",
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1",
+      "soccer_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.5794175863265991,
+      "coverage": 5.710962772369385,
+      "utility": 13.739595890045166
+    }
+  },
+  {
+    "question_id": 25,
+    "db_id": "world_1_2",
+    "wording": "original",
+    "question": "Assuming that the country with Chinese as its primary language has a current GNP of 1000000.0, provide a list of their name, the past and current GNP for each Asian country, and estimate their future Gross National Product assuming a constant growth rate.",
+    "DB_result": "world_1_1",
+    "selected_table": "country",
+    "selected_table_id": "world_1_1#sep#country",
+    "coarse_DB_result": "world_1_1",
+    "candidate_DBs": [
+      "world_1_1",
+      "world_1_3",
+      "world_1_2",
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1",
+      "customers_and_products_contacts_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.5396097898483276,
+      "coverage": 5.81109619140625,
+      "utility": 13.78063154220581
+    }
+  },
+  {
+    "question_id": 25,
+    "db_id": "world_1_2",
+    "wording": "paraphrase",
+    "question": "Assume the country with Chinese as its primary language now has a GNP of 1,000,000.0. For each country on the continent that includes China, India, and Japan, report its name and previous and current GNP, and forecast its future GNP at the same growth rate.",
+    "DB_result": "world_1_1",
+    "selected_table": "country",
+    "selected_table_id": "world_1_1#sep#country",
+    "coarse_DB_result": "world_1_1",
+    "candidate_DBs": [
+      "world_1_1",
+      "world_1_2",
+      "world_1_3",
+      "formula_1_3",
+      "formula_1_2",
+      "formula_1_1",
+      "soccer_1_1",
+      "soccer_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.5699023008346558,
+      "coverage": 6.390088081359863,
+      "utility": 15.05978536605835
+    }
+  },
+  {
+    "question_id": 26,
+    "db_id": "world_1_1",
+    "wording": "original",
+    "question": "The annual population growth rate in the UK is 0.4%. If the population of countries with a life expectancy greater than 75 in Europe is 103000, what is the population size in the UK one year later?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "formula_1_1",
+      "formula_1_2",
+      "formula_1_3",
+      "soccer_1_1",
+      "soccer_1_3",
+      "soccer_1_2",
+      "bike_1_3",
+      "bike_1_2",
+      "bike_1_1"
+    ],
+    "jar_scores": {
+      "coarse": 0.47870147228240967,
+      "coverage": 3.4961929321289062,
+      "utility": 8.907191753387451
+    }
+  },
+  {
+    "question_id": 26,
+    "db_id": "world_1_1",
+    "wording": "paraphrase",
+    "question": "Given 0.4% annual population growth in the United Kingdom and a population of 103,000 for countries on the continent containing France, Germany, and Poland with life expectancy above 75, what is the United Kingdom's population after one year?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "formula_1_1",
+      "soccer_1_1",
+      "formula_1_2",
+      "formula_1_3",
+      "soccer_1_3",
+      "soccer_1_2",
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.49110642075538635,
+      "coverage": 4.1312150955200195,
+      "utility": 10.226855874061584
+    }
+  },
+  {
+    "question_id": 27,
+    "db_id": "world_1_1",
+    "wording": "original",
+    "question": "What will be the population size of the UK after one year, given that the UK has an annual population growth rate of 0.4% and all European countries with a life expectancy greater than 75 have a population of 103000?",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "soccer_1_1",
+      "formula_1_1",
+      "soccer_1_2",
+      "soccer_1_3",
+      "formula_1_2",
+      "formula_1_3"
+    ],
+    "jar_scores": {
+      "coarse": 0.47550153732299805,
+      "coverage": 3.3688879013061523,
+      "utility": 8.639781951904297
+    }
+  },
+  {
+    "question_id": 27,
+    "db_id": "world_1_1",
+    "wording": "paraphrase",
+    "question": "Project the United Kingdom's population one year ahead at 0.4% annual growth, assuming each country on the continent that includes France, Germany, and Poland with life expectancy above 75 has 103,000 inhabitants.",
+    "DB_result": "world_1_2",
+    "selected_table": "country",
+    "selected_table_id": "world_1_2#sep#country",
+    "coarse_DB_result": "world_1_2",
+    "candidate_DBs": [
+      "world_1_2",
+      "world_1_1",
+      "world_1_3",
+      "formula_1_1",
+      "formula_1_3",
+      "formula_1_2",
+      "soccer_1_1",
+      "soccer_1_3",
+      "soccer_1_2"
+    ],
+    "jar_scores": {
+      "coarse": 0.5169901847839355,
+      "coverage": 4.273193359375,
+      "utility": 10.614347457885742
+    }
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "method": "iterative-jar-first-seed-to-db",
+  "upstream_commit": "b90504969c2c4f5056142dc98e183974c60c646c",
+  "dataset_dir": "C:\\Users\\aless\\dev\\NLQ-Tables\\results\\edbt2027\\paraphrase_jar_2026-12-02\\ARCHER-ambiguous",
+  "encoder": {
+    "model": "facebook/contriever-msmarco",
+    "revision": "abe8c1493371369031bcb1e02acb754cf4e162fa",
+    "pooling": "masked_mean",
+    "max_length": 512,
+    "torch": "2.6.0+cu118",
+    "transformers": "4.50.3"
+  },
+  "device": "cuda",
+  "batch_size": 32,
+  "K": 1,
+  "candidate_count": 20,
+  "lambda_cov": 2.0,
+  "lambda_coarse": 4.0,
+  "questions": 56,
+  "tables": 108,
+  "questions_sha256": "36d1f3105438b153033749e82bd684ae59e9e8368f64d646753c8806850ed74f",
+  "tables_sha256": "577e0f1cc6f9b9bfe1f54fe812152e2d981d5c68cf19dfcc2471bd5c3eafd310",
+  "decompositions_sha256": "b564172c6699ad34d10bc054232acd0d3a502b03a19541b8109f97532e9e3617",
+  "decomposition_provider": "bedrock",
+  "decomposition_model": "openai.gpt-oss-120b-1:0",
+  "preparation_seconds": 9.608749900000475,
+  "ranking_seconds": 0.27182799999900453,
+  "includes_single_table_queries": true,
+  "labeled_questions": 56,
+  "db_accuracy": 0.44642857142857145,
+  "coarse_db_accuracy": 0.44642857142857145,
+  "candidate_db_hit_rate": 1.0
+}

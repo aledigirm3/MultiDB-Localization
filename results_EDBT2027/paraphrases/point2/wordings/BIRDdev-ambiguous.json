@@ -1,0 +1,1274 @@
+{
+  "dataset": "BIRDdev-ambiguous",
+  "source": "datasets/BIRDdev-ambiguous/dev.json",
+  "source_sha256": "b64b03e041d1564d9039d4362efc266fc4888fe4369949f0eb277913d7540230",
+  "generation": {
+    "provider": "bedrock",
+    "model": "openai.gpt-oss-120b-1:0",
+    "generation_prompt_sha256": "cb7a1012a72e5eab4e3139ce9f5c2906623df78e87c103dbedaac66ab565f760",
+    "review_prompt_sha256": "dbdff84b273582ff52b57c6b0142691edc833891d5bd0ba9dee6f67c4960962e",
+    "batch_size": 8
+  },
+  "items": [
+    {
+      "question_id": 16,
+      "db_id": "california_schools_3",
+      "original_question": "How many schools in merged Alameda have number of test takers less than 100?",
+      "paraphrase": "What is the count of schools in merged Alameda whose number of test takers is less than 100?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Exact same entity, condition, and count output"
+      }
+    },
+    {
+      "question_id": 20,
+      "db_id": "california_schools_3",
+      "original_question": "How many schools in Amador which the Low Grade is 9 and the High Grade is 12?",
+      "paraphrase": "How many schools located in Amador have a Low Grade of 9 and a High Grade of 12?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same schools in Amador with Low Grade=9 and High Grade=12, count"
+      }
+    },
+    {
+      "question_id": 26,
+      "db_id": "california_schools_3",
+      "original_question": "State the names and full communication address of high schools in Monterey which has more than 800 free or reduced price meals for ages 15-17?",
+      "paraphrase": "Provide the names and full communication address of high schools in Monterey that have more than 800 free or reduced price meals for ages 15-17.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical high‑school filter and output fields"
+      }
+    },
+    {
+      "question_id": 38,
+      "db_id": "california_schools_1",
+      "original_question": "What are the webpages for the Los Angeles County school that has between 2,000 and 3,000 test takers?",
+      "paraphrase": "List the webpages of the Los Angeles County school whose number of test takers falls between 2,000 and 3,000.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same singular Los Angeles County school and webpage field with identical test‑taker range"
+      }
+    },
+    {
+      "question_id": 39,
+      "db_id": "california_schools_3",
+      "original_question": "What is the average number of test takers from Fresno schools that opened between 1/1/1980 and 12/31/1980?",
+      "paraphrase": "What is the average number of test takers for Fresno schools that opened between 1/1/1980 and 12/31/1980?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same Fresno schools opened in 1980 and average test‑takers calculation"
+      }
+    },
+    {
+      "question_id": 47,
+      "db_id": "california_schools_3",
+      "original_question": "What is the monthly average number of schools that opened in Alameda County under the jurisdiction of the Elementary School District in 1980?",
+      "paraphrase": "Determine the monthly average number of schools that opened in Alameda County under the jurisdiction of the Elementary School District in 1980.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same monthly average of schools opened in 1980 under Elementary School District jurisdiction"
+      }
+    },
+    {
+      "question_id": 48,
+      "db_id": "california_schools_3",
+      "original_question": "What is the ratio of merged Unified School District schools in Orange County to merged Elementary School District schools?",
+      "paraphrase": "What ratio compares the number of merged Unified School District schools in Orange County to the number of merged Elementary School District schools?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same ratio of merged Unified SD schools in Orange County to merged Elementary SD schools"
+      }
+    },
+    {
+      "question_id": 55,
+      "db_id": "california_schools_3",
+      "original_question": "Of the schools with a mailing state address in California, what is the ratio of the schools located in the county of Colusa against the school located in the county of Humboldt?",
+      "paraphrase": "Among schools with a mailing state address in California, what is the ratio of the number of schools in Colusa County to the single school in Humboldt County?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same filtered set (California mailing address) and ratio of Colusa schools to the single Humboldt school"
+      }
+    },
+    {
+      "question_id": 60,
+      "db_id": "california_schools_3",
+      "original_question": "What are the websites for all the partially virtual chartered schools located in San Joaquin?",
+      "paraphrase": "List the website URLs of every chartered school in San Joaquin that is partially virtual.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same entity (partially virtual chartered schools in San Joaquin) and same output field (website URLs)."
+      }
+    },
+    {
+      "question_id": 62,
+      "db_id": "california_schools_1",
+      "original_question": "What is the total number of non-chartered schools in the county of Los Angeles with a percent (%) of eligible free meals for grades 1 through 12 that is less than 0.18%?",
+      "paraphrase": "How many non‑chartered schools in Los Angeles County have a percent (%) of eligible free meals for grades 1 through 12 that is less than 0.18%?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "All constraints (non‑chartered, Los Angeles County, percent of eligible free meals for grades 1‑12 < 0.18%) and the count aggregation are unchanged."
+      }
+    },
+    {
+      "question_id": 65,
+      "db_id": "california_schools_3",
+      "original_question": "What is the ratio in percentage of Santa Clara County schools that are locally funded compared to all other types of charter school funding?",
+      "paraphrase": "What percentage ratio do locally funded schools in Santa Clara County represent relative to schools funded by any other charter funding type?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical numerator (locally funded schools) and denominator (all other charter funding types) in Santa Clara County, expressed as a percentage ratio."
+      }
+    },
+    {
+      "question_id": 66,
+      "db_id": "california_schools_3",
+      "original_question": "Between 1/1/2000 to 12/31/2005, how many directly funded schools opened in the county of Stanislaus?",
+      "paraphrase": "How many directly funded schools were opened in Stanislaus County during the period from 1/1/2000 to 12/31/2005?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same count of directly funded schools opened in Stanislaus County within the given date range."
+      }
+    },
+    {
+      "question_id": 70,
+      "db_id": "california_schools_3",
+      "original_question": "How many active and closed District Community Day Schools are there in the county of Alpine?",
+      "paraphrase": "What is the count of District Community Day Schools, both active and closed, in Alpine County?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same entity (District Community Day Schools) with statuses active and closed in Alpine County; total count requested."
+      }
+    },
+    {
+      "question_id": 76,
+      "db_id": "california_schools_3",
+      "original_question": "What is the city location of the high school level school with Lunch Provision 2 whose lowest grade is 9 and the highest grade is 12 in the county of Merced?",
+      "paraphrase": "In the county of Merced, which city hosts the high‑school‑level school with Lunch Provision 2 whose lowest grade is 9 and highest grade is 12?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical filters (high‑school level, Lunch Provision 2, lowest grade 9, highest grade 12, Merced County) and the same output field (city) are preserved."
+      }
+    },
+    {
+      "question_id": 77,
+      "db_id": "california_schools_1",
+      "original_question": "Which schools served a grade span of Kindergarten to 9th grade in the county of Los Angeles and what is its Percent (%) Eligible FRPM (Ages 5-17)?",
+      "paraphrase": "Identify the schools in Los Angeles County that cover grades Kindergarten through 9th, and provide each school's Percent (%) Eligible FRPM (Ages 5‑17).",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same selection criteria (K‑9 grade span in Los Angeles County) and same output field (Percent Eligible FRPM)."
+      }
+    },
+    {
+      "question_id": 79,
+      "db_id": "california_schools_2",
+      "original_question": "Between San Diego and Santa Barbara, which county offers the most number of schools that does not offer physical building? Indicate the amount.",
+      "paraphrase": "Comparing San Diego County and Santa Barbara County, which one has the higher count of schools without a physical building, and what is that number?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same comparison of San Diego vs. Santa Barbara counties for schools lacking a physical building, returning the higher count and its value."
+      }
+    },
+    {
+      "question_id": 87,
+      "db_id": "california_schools_3",
+      "original_question": "What are the valid e-mail addresses of the administrator of the school located in the San Bernardino county, City of San Bernardino City Unified that opened between 1/1/2009 to 12/31/2010 whose school types are public Intermediate/Middle Schools and Unified Schools?",
+      "paraphrase": "List the valid e‑mail addresses of the administrator of the school that is located in San Bernardino County, within the City of San Bernardino City Unified, opened between 1/1/2009 and 12/31/2010, and whose school type is either public Intermediate/Middle School or Unified School.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "All location, date, school type, and output fields are preserved; no qualifiers moved or narrowed."
+      }
+    },
+    {
+      "question_id": 89,
+      "db_id": "financial_3",
+      "original_question": "How many accounts who choose issuance after transaction are staying in East Bohemia region?",
+      "paraphrase": "What is the count of accounts that choose issuance after a transaction and are situated in the East Bohemia region?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same count of accounts with issuance after transaction in East Bohemia."
+      }
+    },
+    {
+      "question_id": 90,
+      "db_id": "financial_2",
+      "original_question": "How many accounts who have region in Prague are eligible for loans?",
+      "paraphrase": "How many accounts that have the region set to Prague are eligible for loans?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical filters (region Prague, loan eligibility) and count output."
+      }
+    },
+    {
+      "question_id": 93,
+      "db_id": "financial_1",
+      "original_question": "How many male customers who are living in North Bohemia have average salary greater than 8000?",
+      "paraphrase": "How many male customers living in North Bohemia have an average salary greater than 8000?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same gender, region, salary threshold, and count aggregation."
+      }
+    },
+    {
+      "question_id": 114,
+      "db_id": "financial_2",
+      "original_question": "For the first client who opened his/her account in Prague, what is his/her account ID?",
+      "paraphrase": "What is the account ID of the first client who opened an account in Prague?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the account ID of the earliest account opened in Prague."
+      }
+    },
+    {
+      "question_id": 115,
+      "db_id": "financial_2",
+      "original_question": "For the branch which located in the south Bohemia with biggest number of inhabitants, what is the percentage of the male clients?",
+      "paraphrase": "What percentage of the clients are male at the branch in South Bohemia that has the largest number of inhabitants?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same branch selection (South Bohemia, max inhabitants) and percentage of male clients."
+      }
+    },
+    {
+      "question_id": 120,
+      "db_id": "financial_3",
+      "original_question": "From Year 1995 to 2000, who are the accounts holders from 'east Bohemia'. State the account ID the frequency of statement issuance.",
+      "paraphrase": "Between the years 1995 and 2000, identify the account holders from East Bohemia and provide each one's account ID along with the frequency of statement issuance.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical time span, region filter, and required fields (account ID, statement issuance frequency)."
+      }
+    },
+    {
+      "question_id": 147,
+      "db_id": "financial_2",
+      "original_question": "How many female clients' accounts are in the region of South Bohemia?",
+      "paraphrase": "What is the number of accounts belonging to female clients that are located in the South Bohemia region?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same count of accounts for female clients in South Bohemia."
+      }
+    },
+    {
+      "question_id": 150,
+      "db_id": "financial_1",
+      "original_question": "How many accounts in North Bohemia has made a transaction with the partner's bank being AB?",
+      "paraphrase": "What is the count of accounts located in North Bohemia that have executed a transaction where the partner bank is AB?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "All constraints (accounts, North Bohemia, transaction with partner bank AB, count) are unchanged."
+      }
+    },
+    {
+      "question_id": 180,
+      "db_id": "financial_3",
+      "original_question": "Please provide a list of clients who were born between 1983 and 1987 and whose account branch is in East Bohemia, along with their IDs.",
+      "paraphrase": "Which clients born between 1983 and 1987 have an account branch in East Bohemia, and what are their IDs?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Birth year range, East Bohemia branch, client IDs, and list output are preserved."
+      }
+    },
+    {
+      "question_id": 185,
+      "db_id": "financial_2",
+      "original_question": "What proportion of customers who have accounts at the Prague branch are female?",
+      "paraphrase": "What proportion of customers with accounts at the Prague branch are female?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Proportion of female customers among those with Prague‑branch accounts is unchanged."
+      }
+    },
+    {
+      "question_id": 190,
+      "db_id": "financial_3",
+      "original_question": "How many clients who were born in 1920 stay in east Bohemia?",
+      "paraphrase": "How many clients born in 1920 reside in East Bohemia?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Birth year 1920 and residence in East Bohemia remain the same; only wording changed."
+      }
+    },
+    {
+      "question_id": 353,
+      "db_id": "card_games_2",
+      "original_question": "List all the sets available in Italian translation. State the total number of cards per set.",
+      "paraphrase": "What are all the sets that are available in Italian translation, and what is the total number of cards for each set?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Requests the same set list (Italian translation) and total cards per set; no condition altered."
+      }
+    },
+    {
+      "question_id": 400,
+      "db_id": "card_games_1",
+      "original_question": "Lists the set code of all cards translated into Spanish.",
+      "paraphrase": "What are the set codes of all cards that have been translated into Spanish?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Exactly the same request for set codes of cards translated into Spanish."
+      }
+    },
+    {
+      "question_id": 405,
+      "db_id": "card_games_1",
+      "original_question": "How many Brazilian Portuguese translated sets are inside the Commander block?",
+      "paraphrase": "How many sets translated into Brazilian Portuguese are contained within the Commander block?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Count of sets translated into Brazilian Portuguese within the Commander block is identical."
+      }
+    },
+    {
+      "question_id": 430,
+      "db_id": "card_games_2",
+      "original_question": "Please list top two sets of cards with their IDs that have Italian-language cards and are located in the Shadowmoor block in alphabetical order.",
+      "paraphrase": "Which two sets, identified by their IDs, are the top ones that contain Italian-language cards and belong to the Shadowmoor block, when listed alphabetically?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the two top sets (by ID) that have Italian‑language cards and belong to the Shadowmoor block, ordered alphabetically; no qualifiers moved or narrowed."
+      }
+    },
+    {
+      "question_id": 431,
+      "db_id": "card_games_3",
+      "original_question": "Which set is not available outside of the United States and has foil cards with Japanese writing on them? Please include the set ID in your response.",
+      "paraphrase": "Which set is unavailable outside the United States, has foil cards with Japanese writing, and what is its set ID?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same constraints on availability and foil Japanese writing, and request for set ID"
+      }
+    },
+    {
+      "question_id": 432,
+      "db_id": "card_games_1",
+      "original_question": "Which Russian set of cards contains the most cards overall?",
+      "paraphrase": "Which Russian card set contains the greatest total number of cards?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical query for Russian set with the highest total card count"
+      }
+    },
+    {
+      "question_id": 434,
+      "db_id": "card_games_3",
+      "original_question": "How many sets are available just in Japanese and not in Magic: The Gathering Online?",
+      "paraphrase": "How many sets are released only in Japanese and are not present in Magic: The Gathering Online?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same conditions: only Japanese language and not in MTGO, counting sets"
+      }
+    },
+    {
+      "question_id": 462,
+      "db_id": "card_games_2",
+      "original_question": "What's the Italian name of the set of cards with \"Ancestor's Chosen\" is in?",
+      "paraphrase": "What is the Italian name of the set that includes the card \"Ancestor's Chosen\"?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the Italian name of the set containing \"Ancestor's Chosen\""
+      }
+    },
+    {
+      "question_id": 465,
+      "db_id": "card_games_1",
+      "original_question": "For the set of cards with \"Ancestor's Chosen\" in it, is there a Korean version of it?",
+      "paraphrase": "Does the set that includes \"Ancestor's Chosen\" have a Korean-language version?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask whether the set containing \"Ancestor's Chosen\" has a Korean version"
+      }
+    },
+    {
+      "question_id": 468,
+      "db_id": "card_games_1",
+      "original_question": "What is the Simplified Chinese translation of the name of the set \"Eighth Edition\"?",
+      "paraphrase": "What is the Simplified Chinese translation of the set name \"Eighth Edition\"?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical request for Simplified Chinese translation of \"Eighth Edition\""
+      }
+    },
+    {
+      "question_id": 472,
+      "db_id": "card_games_2",
+      "original_question": "Among the sets in the block \"Ice Age\", how many of them have an Italian translation?",
+      "paraphrase": "How many sets in the \"Ice Age\" block have an Italian translation?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same count of Ice Age block sets that have an Italian translation"
+      }
+    },
+    {
+      "question_id": 474,
+      "db_id": "card_games_2",
+      "original_question": "Among the sets of cards that have an Italian translation, how many of them have a base set number of under 100?",
+      "paraphrase": "Among the sets that have an Italian translation, how many have a base set number under 100?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same filter: sets with Italian translation and base set number < 100, then count"
+      }
+    },
+    {
+      "question_id": 498,
+      "db_id": "card_games_1",
+      "original_question": "What's the French name of the set of cards with \"Tendo Ice Bridge\" is in?",
+      "paraphrase": "Provide the French title of the card set in which \"Tendo Ice Bridge\" appears.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the French name of the set containing the card \"Tendo Ice Bridge\"."
+      }
+    },
+    {
+      "question_id": 500,
+      "db_id": "card_games_3",
+      "original_question": "Tell the Japanese name of the set which card \"Fellwar Stone\" is in it.",
+      "paraphrase": "What is the Japanese name of the set that contains the card \"Fellwar Stone\"?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the Japanese name of the set that contains the card \"Fellwar Stone\"."
+      }
+    },
+    {
+      "question_id": 505,
+      "db_id": "card_games_1",
+      "original_question": "Show the Simplified Chinese translation of the name of the set \"Mirrodin\"?",
+      "paraphrase": "What is the Simplified Chinese translation of the name of the set \"Mirrodin\"?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the Simplified Chinese translation of the set name \"Mirrodin\"."
+      }
+    },
+    {
+      "question_id": 506,
+      "db_id": "card_games_3",
+      "original_question": "For all the set of cards that has Japanese translation, what is the percentage of them are only available in non-foil?",
+      "paraphrase": "Among all card sets that have a Japanese translation, what percentage are available only in non‑foil?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both compute the percentage of sets that have a Japanese translation and are only available in non‑foil."
+      }
+    },
+    {
+      "question_id": 507,
+      "db_id": "card_games_1",
+      "original_question": "For all the set of cards that has Brazil Portuguese translation, what is the percentage of them are only available online?",
+      "paraphrase": "For every card set that includes a Brazil Portuguese translation, what percentage are available solely online?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both compute the percentage of sets with a Brazil Portuguese translation that are only available online."
+      }
+    },
+    {
+      "question_id": 529,
+      "db_id": "card_games_1",
+      "original_question": "Find and list the names of sets which doesn't have Japanese translation but have Korean translation.",
+      "paraphrase": "List the names of sets that do not have a Japanese translation but do have a Korean translation.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both list set names that lack a Japanese translation but have a Korean translation."
+      }
+    },
+    {
+      "question_id": 560,
+      "db_id": "codebase_community_2",
+      "original_question": "Give the number of \"Revival\" badges.",
+      "paraphrase": "How many badges named \"Revival\" exist?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both count the number of badges named \"Revival\"."
+      }
+    },
+    {
+      "question_id": 580,
+      "db_id": "codebase_community_2",
+      "original_question": "Name 10 users with the badge name 'Necromancer.'",
+      "paraphrase": "Name 10 users who possess the badge titled 'Necromancer'.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request 10 users who possess the badge titled \"Necromancer\"."
+      }
+    },
+    {
+      "question_id": 591,
+      "db_id": "codebase_community_3",
+      "original_question": "How many users are awarded with supporter badge during year 2011?",
+      "paraphrase": "What is the count of users who received the supporter badge in the year 2011?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same count of users awarded supporter badge in 2011"
+      }
+    },
+    {
+      "question_id": 597,
+      "db_id": "codebase_community_1",
+      "original_question": "How many users from India have the teacher badges?",
+      "paraphrase": "What number of users from India possess the teacher badge?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same count of Indian users with teacher badge"
+      }
+    },
+    {
+      "question_id": 598,
+      "db_id": "codebase_community_2",
+      "original_question": "What is the percentage difference of student badges given during 2010 and 2011?",
+      "paraphrase": "By what percentage do the numbers of student badges awarded in 2010 differ from those awarded in 2011?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both compute percentage difference between 2010 and 2011 student‑badge counts"
+      }
+    },
+    {
+      "question_id": 605,
+      "db_id": "codebase_community_2",
+      "original_question": "How many users obtained the \"Announcer\" badge?",
+      "paraphrase": "What is the total number of users who obtained the \"Announcer\" badge?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same total count of users who obtained Announcer badge"
+      }
+    },
+    {
+      "question_id": 614,
+      "db_id": "codebase_community_1",
+      "original_question": "Among the users who obtained the \"Teacher\" badge, calculate their percentage of users",
+      "paraphrase": "What percentage of all users have earned the \"Teacher\" badge?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for percentage of all users that have the Teacher badge"
+      }
+    },
+    {
+      "question_id": 615,
+      "db_id": "codebase_community_2",
+      "original_question": "Among the users who obtained the \"Organizer\" badges, calculate the percentage of users who are teenagers.",
+      "paraphrase": "What percentage of the users who received the \"Organizer\" badge are teenagers?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both calculate percentage of Organizer‑badge holders who are teenagers"
+      }
+    },
+    {
+      "question_id": 619,
+      "db_id": "codebase_community_3",
+      "original_question": "How many adults who obtained the badge Supporter?",
+      "paraphrase": "How many adult users have earned the Supporter badge?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both count adult users with the Supporter badge"
+      }
+    },
+    {
+      "question_id": 623,
+      "db_id": "codebase_community_3",
+      "original_question": "How many elders obtained the \"Supporter\" badge?",
+      "paraphrase": "How many elder users obtained the \"Supporter\" badge?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both count elder users with the Supporter badge"
+      }
+    },
+    {
+      "question_id": 638,
+      "db_id": "codebase_community_2",
+      "original_question": "List all the name of users that obtained the Organizer Badges.",
+      "paraphrase": "Provide the names of every user who has earned an Organizer Badge.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same entity (users) and same badge type (Organizer Badge); wording change only."
+      }
+    },
+    {
+      "question_id": 641,
+      "db_id": "codebase_community_2",
+      "original_question": "How many users received commentator badges in 2014?",
+      "paraphrase": "What is the count of users who were awarded commentator badges during 2014?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical count of users, same badge (commentator) and same year (2014)."
+      }
+    },
+    {
+      "question_id": 650,
+      "db_id": "codebase_community_2",
+      "original_question": "Describe the last accessed date and location of the users who received the outliers badge.",
+      "paraphrase": "Give the most recent access date and the location for each user that obtained the outliers badge.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request each user's most recent access date and location for users with the outliers badge."
+      }
+    },
+    {
+      "question_id": 671,
+      "db_id": "codebase_community_2",
+      "original_question": "What is the display name of the user who acquired the first Autobiographer badge?",
+      "paraphrase": "Which user's display name corresponds to the individual who earned the earliest Autobiographer badge?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the display name of the user who earned the earliest (first) Autobiographer badge."
+      }
+    },
+    {
+      "question_id": 695,
+      "db_id": "codebase_community_2",
+      "original_question": "How many users were awarded with 'Citizen Patrol' badge?",
+      "paraphrase": "What number of users have been granted the 'Citizen Patrol' badge?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both count users awarded the 'Citizen Patrol' badge; no change in conditions."
+      }
+    },
+    {
+      "question_id": 854,
+      "db_id": "formula_1_1",
+      "original_question": "What is the coordinates location of the circuits for Australian grand prix?",
+      "paraphrase": "Give the location coordinates for every circuit that hosts the Australian Grand Prix.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both sentences request the location coordinates of all circuits that host the Australian Grand Prix; no qualifiers are added, removed, or altered."
+      }
+    },
+    {
+      "question_id": 857,
+      "db_id": "formula_1_3",
+      "original_question": "Give the coordinate position for Abu Dhabi Grand Prix.",
+      "paraphrase": "What are the coordinates of the Abu Dhabi Grand Prix circuit?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the coordinates of the Abu Dhabi Grand Prix circuit; wording is synonymous."
+      }
+    },
+    {
+      "question_id": 862,
+      "db_id": "formula_1_3",
+      "original_question": "For the Bahrain Grand Prix in 2007, how many drivers not finished the game?",
+      "paraphrase": "In the 2007 Bahrain Grand Prix, how many drivers failed to finish the race?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the number of drivers who did not finish the 2007 Bahrain Grand Prix; phrasing differs but meaning is identical."
+      }
+    },
+    {
+      "question_id": 868,
+      "db_id": "formula_1_3",
+      "original_question": "Where is Malaysian Grand Prix held? Give the location coordinates.",
+      "paraphrase": "What are the coordinates of the venue where the Malaysian Grand Prix takes place?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same request for venue coordinates of Malaysian Grand Prix"
+      }
+    },
+    {
+      "question_id": 874,
+      "db_id": "formula_1_3",
+      "original_question": "Who finished second in the San Marino Grand Prix in 2006?",
+      "paraphrase": "Which driver secured the runner‑up position at the 2006 San Marino Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the driver who finished second in the 2006 San Marino Grand Prix"
+      }
+    },
+    {
+      "question_id": 882,
+      "db_id": "formula_1_3",
+      "original_question": "Which year was the first Singapore Grand Prix?",
+      "paraphrase": "In what year did the inaugural Singapore Grand Prix occur?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the year of the inaugural Singapore Grand Prix"
+      }
+    },
+    {
+      "question_id": 888,
+      "db_id": "formula_1_3",
+      "original_question": "In which country was the first European Grand Prix hosted? Name the circuit and location.",
+      "paraphrase": "Which country hosted the first European Grand Prix, and what are the circuit name and its location?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the country, circuit name, and location of the first European Grand Prix"
+      }
+    },
+    {
+      "question_id": 889,
+      "db_id": "formula_1_3",
+      "original_question": "When was the last f1 season whereby Brands Hatch hosted the British Grand Prix?",
+      "paraphrase": "During which F1 season did Brands Hatch most recently host the British Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the most recent season when Brands Hatch hosted the British Grand Prix"
+      }
+    },
+    {
+      "question_id": 890,
+      "db_id": "formula_1_3",
+      "original_question": "How many seasons has Silverstone Circuit hosted the United Kindom grand prix?",
+      "paraphrase": "How many seasons has Silverstone Circuit served as the host for the United Kindom Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the count of seasons Silverstone hosted the United Kingdom Grand Prix"
+      }
+    },
+    {
+      "question_id": 891,
+      "db_id": "formula_1_3",
+      "original_question": "Name all drivers in the 2010 Singapore Grand Prix order by their position stands.",
+      "paraphrase": "Can you list every driver who participated in the 2010 Singapore Grand Prix, sorted according to their finishing positions?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request a list of drivers in the 2010 Singapore Grand Prix ordered by finishing position"
+      }
+    },
+    {
+      "question_id": 893,
+      "db_id": "formula_1_3",
+      "original_question": "Name the top 3 drivers and the points they scored in the 2017 Chinese Grand Prix.",
+      "paraphrase": "Provide the names of the top 3 drivers and the points each of them scored in the 2017 Chinese Grand Prix.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "The rewrite only rephrases the request; it retains the same entity (drivers), same category (top 3), same predicates (points scored), same event (2017 Chinese Grand Prix), and identical output fields."
+      }
+    },
+    {
+      "question_id": 895,
+      "db_id": "formula_1_3",
+      "original_question": "What is the average lap time for Lewis Hamilton in the 2009 Malaysian Grand Prix?",
+      "paraphrase": "Calculate the mean lap time achieved by Lewis Hamilton during the 2009 Malaysian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same driver, race, and average lap time metric."
+      }
+    },
+    {
+      "question_id": 909,
+      "db_id": "formula_1_3",
+      "original_question": "Among all European Grand Prix races, what is the percentage of the races were hosted in Germany?",
+      "paraphrase": "What proportion, expressed as a percentage, of all European Grand Prix races were held in Germany?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical percentage of European Grand Prix races hosted in Germany."
+      }
+    },
+    {
+      "question_id": 919,
+      "db_id": "formula_1_3",
+      "original_question": "Which circuit did the 2009 Spanish Grand Prix use?",
+      "paraphrase": "Identify the circuit that hosted the 2009 Spanish Grand Prix.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the circuit used for the 2009 Spanish Grand Prix."
+      }
+    },
+    {
+      "question_id": 922,
+      "db_id": "formula_1_3",
+      "original_question": "What time did the the 2010's Formula_1 race took place on the Abu Dhabi Circuit?",
+      "paraphrase": "At what time did the 2010 Formula_1 race on the Abu Dhabi Circuit take place?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the time of the 2010 Formula 1 race at Abu Dhabi Circuit."
+      }
+    },
+    {
+      "question_id": 925,
+      "db_id": "formula_1_3",
+      "original_question": "Please give the link of the website that shows more information about the circuits the Spanish Grand Prix used in 2009.",
+      "paraphrase": "Provide the URL of the website that contains additional details about the circuits used for the 2009 Spanish Grand Prix.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the URL of a site with more details about the 2009 Spanish Grand Prix circuits."
+      }
+    },
+    {
+      "question_id": 928,
+      "db_id": "formula_1_3",
+      "original_question": "Which driver ranked the first in the Canadian Grand Prix in 2007? Please give his reference name.",
+      "paraphrase": "Who was the driver that finished first in the 2007 Canadian Grand Prix, and what is his reference name?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the driver who finished first in the 2007 Canadian Grand Prix and his reference name."
+      }
+    },
+    {
+      "question_id": 931,
+      "db_id": "formula_1_3",
+      "original_question": "What was the fastest lap speed among all drivers in the 2009 Spanish Grand Prix?",
+      "paraphrase": "What was the highest lap speed recorded by any driver during the 2009 Spanish Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both query the maximum lap speed recorded by any driver in the 2009 Spanish Grand Prix."
+      }
+    },
+    {
+      "question_id": 933,
+      "db_id": "formula_1_3",
+      "original_question": "What was Lewis Hamilton's final rank in the 2008 Chinese Grand Prix?",
+      "paraphrase": "What finishing position did Lewis Hamilton achieve in the 2008 Chinese Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for Lewis Hamilton's finishing position in the 2008 Chinese Grand Prix."
+      }
+    },
+    {
+      "question_id": 934,
+      "db_id": "formula_1_1",
+      "original_question": "Which driver was in the no. 4 grid formation when starting the race in 1989's Australian Grand Prix? Please give his forename and surname.",
+      "paraphrase": "Provide the forename and surname of the driver who started from the no. 4 grid position in the 1989 Australian Grand Prix.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same driver, grid position, year, and output fields; only wording changed."
+      }
+    },
+    {
+      "question_id": 935,
+      "db_id": "formula_1_1",
+      "original_question": "How many drivers managed to finish the race in the 2008 Australian Grand Prix?",
+      "paraphrase": "What is the total number of drivers who completed the 2008 Australian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the total count of drivers who finished the 2008 Australian Grand Prix."
+      }
+    },
+    {
+      "question_id": 936,
+      "db_id": "formula_1_1",
+      "original_question": "Which was the fastest lap for Lewis Hamilton in the 2008 Australian Grand Prix?",
+      "paraphrase": "What was Lewis Hamilton's quickest lap time during the 2008 Australian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical request for Lewis Hamilton's fastest lap time in the 2008 Australian Grand Prix."
+      }
+    },
+    {
+      "question_id": 937,
+      "db_id": "formula_1_3",
+      "original_question": "What's the finish time for the driver who ranked second in 2008's AustChineseralian Grand Prix?",
+      "paraphrase": "What was the finishing time recorded by the driver who placed second in the 2008 Australian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the finishing time of the driver who placed second in the 2008 Australian Grand Prix."
+      }
+    },
+    {
+      "question_id": 938,
+      "db_id": "formula_1_1",
+      "original_question": "Who was the champion of 2008's Australian Grand Prix and where can I know more about him?",
+      "paraphrase": "Identify the winner of the 2008 Australian Grand Prix and indicate where additional information about him can be found.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the winner of the 2008 Australian Grand Prix and where to find more information about him."
+      }
+    },
+    {
+      "question_id": 939,
+      "db_id": "formula_1_1",
+      "original_question": "How many drivers from the UN participated in the 2008 Australian Grand Prix?",
+      "paraphrase": "What is the count of drivers representing the UN who took part in the 2008 Australian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both count drivers representing the UN who participated in the 2008 Australian Grand Prix."
+      }
+    },
+    {
+      "question_id": 940,
+      "db_id": "formula_1_3",
+      "original_question": "Among the drivers that finished the race in the 2008 Chinese Grand Prix, how many of them have participated in Formula_1 races?",
+      "paraphrase": "How many of the drivers who completed the 2008 Chinese Grand Prix have also taken part in Formula_1 races?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both count, among finishers of the 2008 Chinese Grand Prix, those who have also taken part in Formula 1 races."
+      }
+    },
+    {
+      "question_id": 943,
+      "db_id": "formula_1_1",
+      "original_question": "What is the rate of drivers completing all the laps in the 2008 Australian Grand Prix?",
+      "paraphrase": "What rate of drivers completed every lap in the 2008 Australian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "The rewrite asks for the same rate of drivers who completed every lap in the 2008 Australian Grand Prix; no qualifiers were added, removed, or altered."
+      }
+    },
+    {
+      "question_id": 944,
+      "db_id": "formula_1_1",
+      "original_question": "How much faster in percentage is the champion than the driver who finished the race last in the 2008 Australian Grand Prix?",
+      "paraphrase": "By what percentage does the champion’s speed exceed that of the driver who finished last in the 2008 Australian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same entities, percentage speed comparison, same calculation."
+      }
+    },
+    {
+      "question_id": 960,
+      "db_id": "formula_1_3",
+      "original_question": "What is the average of fastest lap speed in the 2009 Spanish Grand Prix race?",
+      "paraphrase": "What is the average fastest lap speed recorded during the 2009 Spanish Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the average of fastest lap speeds for the 2009 Spanish Grand Prix."
+      }
+    },
+    {
+      "question_id": 985,
+      "db_id": "formula_1_3",
+      "original_question": "Among the drivers who participated in the French Grand Prix, who has the slowest time in the 3rd lap.",
+      "paraphrase": "Which driver, among those who participated in the French Grand Prix, posted the slowest time on the 3rd lap?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical request for the driver with the slowest 3rd‑lap time among French GP participants."
+      }
+    },
+    {
+      "question_id": 987,
+      "db_id": "formula_1_3",
+      "original_question": "What is the average fastest lap time of the top 10 drivers in the 2006 United States Grand Prix?",
+      "paraphrase": "What is the average of the fastest lap times achieved by the top 10 drivers in the 2006 United States Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both compute the average fastest‑lap time of the top‑10 drivers in the 2006 US Grand Prix."
+      }
+    },
+    {
+      "question_id": 989,
+      "db_id": "formula_1_3",
+      "original_question": "Who is the champion of the Canadian Grand Prix in 2008? Indicate his finish time.",
+      "paraphrase": "Who is the champion of the 2008 Canadian Grand Prix, and what was his finishing time?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same champion identification and request for his finishing time for the 2008 Canadian GP."
+      }
+    },
+    {
+      "question_id": 990,
+      "db_id": "formula_1_3",
+      "original_question": "What is the constructor reference name of the champion in the 2009 Singapore Grand Prix? Please give its website.",
+      "paraphrase": "What is the constructor reference name of the champion in the 2009 Singapore Grand Prix, and what is the constructor’s website?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the constructor reference name of the champion in the 2009 Singapore GP and its website."
+      }
+    },
+    {
+      "question_id": 994,
+      "db_id": "formula_1_3",
+      "original_question": "Which constructor scored most points from Monaco Grand Prix between 1980 and 2010? List the score, name and nationality of this team.",
+      "paraphrase": "Which constructor scored the most points in the Monaco Grand Prix between 1980 and 2010, and what are that team’s point total, name, and nationality?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the constructor with the highest total points at Monaco GP (1980‑2010) and its points, name, nationality."
+      }
+    },
+    {
+      "question_id": 995,
+      "db_id": "formula_1_3",
+      "original_question": "What is the average score of Lewis Hamilton among all the Turkish Grand Prix?",
+      "paraphrase": "What is Lewis Hamilton’s average score across all Turkish Grand Prix events?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for Lewis Hamilton’s average score across all Turkish Grand Prix events."
+      }
+    },
+    {
+      "question_id": 1003,
+      "db_id": "formula_1_3",
+      "original_question": "How many accidents did the driver who had the highest number accidents in the Canadian Grand Prix have?",
+      "paraphrase": "What is the total number of accidents recorded for the driver who had the highest number of accidents in the Canadian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the number of accidents of the driver with the highest accident count in the Canadian Grand Prix."
+      }
+    },
+    {
+      "question_id": 1008,
+      "db_id": "formula_1_1",
+      "original_question": "During which lap did Lewis Hamilton take a pit stop during the 2011 Australian Grand Prix?",
+      "paraphrase": "On which lap did Lewis Hamilton make a pit stop in the 2011 Australian Grand Prix?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the lap number of Lewis Hamilton's pit stop in the 2011 Australian Grand Prix."
+      }
+    },
+    {
+      "question_id": 1009,
+      "db_id": "formula_1_1",
+      "original_question": "Please list the time each driver spent at the pit stop during the 2011 Australian Grand Prix.",
+      "paraphrase": "Provide the pit‑stop time for each driver in the 2011 Australian Grand Prix.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for each driver’s pit‑stop time in the 2011 Australian Grand Prix."
+      }
+    },
+    {
+      "question_id": 1013,
+      "db_id": "formula_1_2",
+      "original_question": "What is the lap record for the Austrian Grand Prix Circuit?",
+      "paraphrase": "What is the recorded lap record on the Austrian Grand Prix Circuit?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both query the lap record (time) for the Austrian Grand Prix Circuit."
+      }
+    },
+    {
+      "question_id": 1015,
+      "db_id": "formula_1_2",
+      "original_question": "In which Formula_1 race was the lap record for the Austrian Grand Prix Circuit set?",
+      "paraphrase": "During which Formula_1 race was the lap record for the Austrian Grand Prix Circuit set?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask which Formula 1 race the Austrian Grand Prix Circuit lap record was set in."
+      }
+    },
+    {
+      "question_id": 1016,
+      "db_id": "formula_1_2",
+      "original_question": "In the race a driver set the lap record for the Austrian Grand Prix Circuit, how long did he spent at the pit stop at that same race?",
+      "paraphrase": "In the race where a driver set the Austrian Grand Prix Circuit lap record, how long was that driver’s pit‑stop duration?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the pit‑stop duration of the driver who set the Austrian Grand Prix Circuit lap record in that race."
+      }
+    },
+    {
+      "question_id": 1053,
+      "db_id": "european_football_2_2",
+      "original_question": "List the football teams that has a chance creation passing class of Risky. Inidcate its short name only.",
+      "paraphrase": "Give the short names of football teams whose chance creation passing class is Risky.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request short names of football teams whose chance‑creation passing class is Risky."
+      }
+    },
+    {
+      "question_id": 1130,
+      "db_id": "european_football_2_3",
+      "original_question": "What are the short name of team who played safe while creating chance of passing?",
+      "paraphrase": "What are the short names of teams that had a safe chance creation passing class?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request short names of teams with a safe chance‑creation passing class."
+      }
+    },
+    {
+      "question_id": 1178,
+      "db_id": "thrombosis_prediction_2",
+      "original_question": "What was the gender of the first AORTITIS diagnosed patient?",
+      "paraphrase": "Identify the gender of the earliest patient diagnosed with AORTITIS?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same entity (patient), same condition (diagnosed with AORTITIS), same ordering (first/earliest) and same requested attribute (gender)."
+      }
+    },
+    {
+      "question_id": 1309,
+      "db_id": "thrombosis_prediction_1",
+      "original_question": "Please list a patient's platelet level if it is within the normal range and if he or she is diagnosed with MCTD.",
+      "paraphrase": "Provide the platelet level for any patient whose count is within the normal range and who has an MCTD diagnosis?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical constraints: platelet level within normal range AND diagnosis of MCTD, returning the platelet level."
+      }
+    },
+    {
+      "question_id": 1331,
+      "db_id": "student_club_3",
+      "original_question": "What is the amount of the funds that the Vice President received?",
+      "paraphrase": "How much money did the Vice President receive?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "The rewrite asks for the same amount received by the same entity (Vice President) using a synonymous term for 'funds' without altering any constraints."
+      }
+    },
+    {
+      "question_id": 1333,
+      "db_id": "student_club_1",
+      "original_question": "What city and state did the President of the Student_Club grow up?",
+      "paraphrase": "In which city and state was the President of the Student_Club raised?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same subject (President of Student_Club) and same attributes (city and state of upbringing) with synonymous wording."
+      }
+    },
+    {
+      "question_id": 1354,
+      "db_id": "student_club_3",
+      "original_question": "State the major name for the Vice President of the club.",
+      "paraphrase": "Give the name of the major associated with the club's Vice President?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the name of the major associated with the club's Vice President; no change in entities or predicates."
+      }
+    },
+    {
+      "question_id": 1356,
+      "db_id": "student_club_1",
+      "original_question": "Which department was the President of the club in?",
+      "paraphrase": "Identify the department to which the club's President belongs?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both request the department of the club's President; wording is synonymous."
+      }
+    },
+    {
+      "question_id": 1370,
+      "db_id": "student_club_3",
+      "original_question": "List all the expenses incurred by the vice president.",
+      "paraphrase": "Enumerate every expense that the Vice President incurred?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both list every expense incurred by the Vice President; no alteration of scope or aggregation."
+      }
+    },
+    {
+      "question_id": 1377,
+      "db_id": "student_club_1",
+      "original_question": "How many student have the position of president?",
+      "paraphrase": "What is the count of students holding the president position?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Both ask for the count of students holding the president position; wording is equivalent."
+      }
+    },
+    {
+      "question_id": 1393,
+      "db_id": "student_club_1",
+      "original_question": "Provide the full name and email address of the Student_Club's Secretary.",
+      "paraphrase": "What are the full name and email address of the Secretary of the Student_Club?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Simple rephrasing; same entity (Secretary of Student_Club) and same fields (full name, email)."
+      }
+    },
+    {
+      "question_id": 1420,
+      "db_id": "student_club_3",
+      "original_question": "State the name of major that Vice President has joined.",
+      "paraphrase": "Which major has the Vice President joined?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical constraint; asks for the Vice President's major."
+      }
+    },
+    {
+      "question_id": 1421,
+      "db_id": "student_club_2",
+      "original_question": "Calculate the percentage of members who are major Business in the list?",
+      "paraphrase": "What percentage of the members have Business as their major?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same numerator and denominator implied; asks for percentage of members whose major is Business."
+      }
+    },
+    {
+      "question_id": 1424,
+      "db_id": "student_club_2",
+      "original_question": "Among the members, how many of them have an extra large t-shirt size?",
+      "paraphrase": "How many members have an extra large t‑shirt size?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same condition (extra large t‑shirt size) and same count of members."
+      }
+    },
+    {
+      "question_id": 1426,
+      "db_id": "student_club_2",
+      "original_question": "List the last name of members with a major in environmental engineering and include its department and college name.",
+      "paraphrase": "For members whose major is environmental engineering, list their last names together with the department and college names.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same filter (major = environmental engineering) and same output fields (last name, department, college)."
+      }
+    },
+    {
+      "question_id": 1428,
+      "db_id": "student_club_2",
+      "original_question": "List the city and state of members enrolled under electrical and computer engineering department.",
+      "paraphrase": "What are the city and state of members enrolled in the electrical and computer engineering department?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same filter (enrolled in electrical and computer engineering department) and same output (city, state)."
+      }
+    },
+    {
+      "question_id": 1429,
+      "db_id": "student_club_3",
+      "original_question": "What is the name of the social event that was attended by the vice president of the Student_Club located at 900 E. Washington St.?",
+      "paraphrase": "Which social event was attended by the vice president of the Student_Club located at 900 E. Washington St.?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same entity (vice president of Student_Club at given address) and same requested attribute (name of social event)."
+      }
+    },
+    {
+      "question_id": 1431,
+      "db_id": "student_club_2",
+      "original_question": "List the last name of the members of the club that attended the women's soccer event.",
+      "paraphrase": "Provide the last names of club members who attended the women's soccer event.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same filter (members who attended women's soccer event) and same output (last name)."
+      }
+    },
+    {
+      "question_id": 1432,
+      "db_id": "student_club_2",
+      "original_question": "Among the members with t-shirt size of medium, what is the percentage of the amount 50 received by the Student_Club?",
+      "paraphrase": "Considering only members whose t‑shirt size is medium, what percentage does the amount 50 represent for the Student_Club?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same filter (t‑shirt size medium) and same percentage calculation of amount 50 for Student_Club."
+      }
+    },
+    {
+      "question_id": 1441,
+      "db_id": "student_club_2",
+      "original_question": "How many members have education major in the College of Education & Human Services?",
+      "paraphrase": "What is the number of members whose major is education in the College of Education & Human Services?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical count of members with education major in the specified college."
+      }
+    },
+    {
+      "question_id": 1466,
+      "db_id": "student_club_1",
+      "original_question": "Write the full name of the club member with the position of 'Secretary' and list which college the club member belongs to.",
+      "paraphrase": "What is the full name of the club member who holds the position 'Secretary', and which college does that member belong to?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same request for full name and college of the member holding the Secretary position."
+      }
+    },
+    {
+      "question_id": 1470,
+      "db_id": "debit_card_specializing_1",
+      "original_question": "How many gas stations in CZE has Premium gas?",
+      "paraphrase": "What is the count of gas stations in CZE that provide Premium gas?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same count of gas stations in CZE offering Premium gas."
+      }
+    },
+    {
+      "question_id": 1484,
+      "db_id": "debit_card_specializing_3",
+      "original_question": "How many more \"discount\" gas stations does the Czech Republic have compared to Slovakia?",
+      "paraphrase": "By how many does the number of \"discount\" gas stations in the Czech Republic exceed the number in Slovakia?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same difference calculation between Czech Republic and Slovakia for discount gas stations."
+      }
+    },
+    {
+      "question_id": 1491,
+      "db_id": "debit_card_specializing_2",
+      "original_question": "Which country has more \"value for money\" gas stations? Please give a total number of \"value for money\" gas stations in each country.",
+      "paraphrase": "Which country has a higher total of \"value for money\" gas stations, and what are the exact counts of such stations for each country?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same comparison of total value‑for‑money stations per country and request for both totals."
+      }
+    }
+  ]
+}

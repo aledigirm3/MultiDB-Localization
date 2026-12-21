@@ -1,0 +1,94 @@
+{
+  "SPIDERdev1.0-ambiguous": {
+    "wordings_sha256": "70aa7f990458e5780db77f6f022dea981f197b85975aef561a3c6ecfb4c06ed2",
+    "audit_inputs_sha256": {
+      "datasets\\SPIDERdev1.0-ambiguous\\dev.json": "b8c2a510595e73aeb56015ee0759726c5bde2708843b98d50d07ef1f6a1a9563",
+      "datasets\\SPIDERdev1.0-ambiguous\\doc.json": "a8521412e89c212e0ebf2ad1986ac49e0f69e13de8b0e7fe64682c61c09f52ae",
+      "datasets\\SPIDERdev1.0-ambiguous\\ambiguity_metadata.json": "1f12b4b76257b4ae0306392c3063e2b87445528b38c5ee0d08672f78492ec4c8",
+      "results_DB_retrieval_JARiterative\\DB_retrieval\\SPIDERdev1_DB_extractor_ambiguous.json": "fbc1f476cad63513db1aee95c7e9b905cc78f03c0fc6c43e4401436a962fd715",
+      "results\\edbt2027\\paraphrase_jar_2026-12-02\\SPIDERdev1.0-ambiguous\\paired_predictions.json": "20f77ad4d350400b0d85ec550ca85a9acb25c7dc245e11382b76a24a40018431",
+      "results\\edbt2027\\paraphrase_jar_2026-12-02\\SPIDERdev1.0-ambiguous\\archive_replay.json": "fbc1f476cad63513db1aee95c7e9b905cc78f03c0fc6c43e4401436a962fd715"
+    },
+    "original_iterative_jar_disagreements_in_paired_run": []
+  },
+  "ARCHER-ambiguous": {
+    "wordings_sha256": "4af3122a1ccb49adbf35d3347b536459d0ebbe71ed65b2312ab6cad69767a768",
+    "audit_inputs_sha256": {
+      "datasets\\ARCHER-ambiguous\\dev.json": "04f5a87721b41da0e0fd6aaeb1920a41aed423bff647def3dd36de432ef08869",
+      "datasets\\ARCHER-ambiguous\\doc.json": "a3a29bf178acc1b1f188f59d79982cacfd936ae6d1fbe88edbbadae1a2db9f60",
+      "datasets\\ARCHER-ambiguous\\ambiguity_metadata.json": "f576bb03a1634637d818b736591a88da5507523dbc4b83fad4b8f81ce4ce0e1d",
+      "results_DB_retrieval_JARiterative\\DB_retrieval\\ARCHER_DB_extractor_ambiguous.json": "9d28feb225f234bffcd294b26d3a3f1283ed5bdd71a3ec06eb1026aaa60a412b",
+      "results\\edbt2027\\paraphrase_jar_2026-12-02\\ARCHER-ambiguous\\paired_predictions.json": "500ff62bdf81625dd1c5d0570de687ccf7dd00e351f3aed70d7ddc91cf6a838b",
+      "results\\edbt2027\\paraphrase_jar_2026-12-02\\ARCHER-ambiguous\\archive_replay.json": "9d28feb225f234bffcd294b26d3a3f1283ed5bdd71a3ec06eb1026aaa60a412b"
+    },
+    "original_iterative_jar_disagreements_in_paired_run": [
+      {
+        "question_id": 11,
+        "gold_db": "formula_1_1",
+        "original": "Assuming the top ranked driver of the 2009 Australian Grand Prix qualifier recorded a score of 1:26:026 in the first round then what would their average lap time over all three qualifiers be?",
+        "iterative_jar_original": "formula_1_3",
+        "iterative_jar_archive_original": "formula_1_1",
+        "iterative_jar_original_concepts": [
+          "driver:rank",
+          "event:name",
+          "event:year",
+          "qualifier:round",
+          "qualifier:score",
+          "lap time:average"
+        ]
+      },
+      {
+        "question_id": 14,
+        "gold_db": "formula_1_2",
+        "original": "Among the drivers who have the same nationality as the famous football player Cristiano Ronaldo, how many times is the number of players that participated in the 2006 United States Grand Prix greater than that of players who did not?",
+        "iterative_jar_original": "soccer_1_1",
+        "iterative_jar_archive_original": "formula_1_3",
+        "iterative_jar_original_concepts": [
+          "drivers:nationality",
+          "football player:nationality",
+          "players:event participation",
+          "event:2006 United States Grand Prix",
+          "players:participation status",
+          "players:count",
+          "comparison:ratio"
+        ]
+      }
+    ]
+  },
+  "BIRDdev-ambiguous": {
+    "wordings_sha256": "7ca2cdbfe1484a5fce201a278dbcf791123150904a492d7de2007abb35e71b92",
+    "audit_inputs_sha256": {
+      "datasets\\BIRDdev-ambiguous\\dev.json": "b64b03e041d1564d9039d4362efc266fc4888fe4369949f0eb277913d7540230",
+      "datasets\\BIRDdev-ambiguous\\doc.json": "bbfc37a2cc2b8c2696e6baec582638735fc87cb45fa3a78721a3820639617fa0",
+      "datasets\\BIRDdev-ambiguous\\ambiguity_metadata.json": "4d583cb1e06b13917f025c711aa90f1f33bcc3f8d9f5d6d125ffe6cfa0e2ffb0",
+      "results_DB_retrieval_JARiterative\\DB_retrieval\\BIRDdev_DB_extractor_ambiguous.json": "2ebc5d58b312e71cd0c64856d2e251400b41a9f2e917ce3c65cd7705ceb9e840",
+      "results\\edbt2027\\paraphrases_point2\\jar\\BIRDdev-ambiguous\\paired_predictions.json": "df3e954bfecd9fb9938f3b6910c57cf701eea822dd552c06decaac31088586de",
+      "results\\edbt2027\\paraphrases_point2\\archive_replays\\BIRDdev-ambiguous.json": "2ebc5d58b312e71cd0c64856d2e251400b41a9f2e917ce3c65cd7705ceb9e840"
+    },
+    "original_iterative_jar_disagreements_in_paired_run": []
+  },
+  "SPIDERtrain-ambiguous": {
+    "wordings_sha256": "8852444740142e56426033b46b1a1d64098a3884141005b1672c566fbdfe145f",
+    "audit_inputs_sha256": {
+      "datasets\\SPIDERtrain-ambiguous\\dev.json": "5b1dffac776fd03bcc0abc3179bb0c46887f480e94b67e5617f9b609e0994bb4",
+      "datasets\\SPIDERtrain-ambiguous\\doc.json": "a5de57adbcb707b1f5a9d89981f8ee226ef09a728e9fae166e76339de7c4ae89",
+      "datasets\\SPIDERtrain-ambiguous\\ambiguity_metadata.json": "da8a9f12f3ead617ea87df2957e7f85b98292005ac4222b75ca4b244a9ccab0d",
+      "results_DB_retrieval_JARiterative\\DB_retrieval\\SPIDERtrain_DB_extractor_ambiguous.json": "57fdd3951cfc8ed330ebaae850c6846260a471623bce11aed355a1314bb210bb",
+      "results\\edbt2027\\paraphrases_point2\\jar\\SPIDERtrain-ambiguous\\paired_predictions.json": "b5356eb1192de51d089111bc6aed6d44e82efff87680965964e83ee1e617c7a5",
+      "results\\edbt2027\\paraphrases_point2\\archive_replays\\SPIDERtrain-ambiguous.json": "57fdd3951cfc8ed330ebaae850c6846260a471623bce11aed355a1314bb210bb"
+    },
+    "original_iterative_jar_disagreements_in_paired_run": []
+  },
+  "BEAVER-ambiguous": {
+    "wordings_sha256": "6f081fad3a3ddae6a7f6cbf90f7e2c43958d285865775be1ee0ed4846e70b49f",
+    "audit_inputs_sha256": {
+      "datasets\\BEAVER-ambiguous\\dev.json": "e62f1d85c5beef051d15d344b1bae038f054dbf41c8e0aaafd50ae6ad8bae039",
+      "datasets\\BEAVER-ambiguous\\doc.json": "15fa11560009e5b505c85f825319e27d9b46df996c31d6352f9d94ff0baa24bf",
+      "datasets\\BEAVER-ambiguous\\ambiguity_metadata.json": "d7de009243ec5f4e337105d423f4066a03fee41a2a93b8b055332300eab6162f",
+      "results_DB_retrieval_JARiterative\\DB_retrieval\\BEAVER_DB_extractor_ambiguous.json": "59f985228e51b49c44f9eb18a4a060c146e8f6085c5b465a63acb777c98df49d",
+      "results\\edbt2027\\paraphrases_point2\\jar\\BEAVER-ambiguous\\paired_predictions.json": "f3dbda7f07811392dbe9b43eabdfab82dea07ccb21ef326af56f570f4524cd26",
+      "results\\edbt2027\\paraphrases_point2\\archive_replays\\BEAVER-ambiguous.json": "db74ba6167077c4d34b5f6becd01f6815365d30990bf90cc0509fb83d3f342ab"
+    },
+    "original_iterative_jar_disagreements_in_paired_run": []
+  }
+}

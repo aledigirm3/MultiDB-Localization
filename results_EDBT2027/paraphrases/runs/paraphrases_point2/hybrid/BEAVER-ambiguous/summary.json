@@ -1,0 +1,167 @@
+{
+  "dataset": "BEAVER-ambiguous",
+  "inputs": {
+    "questions": {
+      "path": "datasets/BEAVER-ambiguous/dev.json",
+      "sha256": "e62f1d85c5beef051d15d344b1bae038f054dbf41c8e0aaafd50ae6ad8bae039"
+    },
+    "table_documents": {
+      "path": "datasets/BEAVER-ambiguous/doc.json",
+      "sha256": "15fa11560009e5b505c85f825319e27d9b46df996c31d6352f9d94ff0baa24bf"
+    },
+    "database_descriptions": {
+      "path": "src/DB_retrieval/DB_descriptions/BEAVER_DB_descriptions_ambiguous.json",
+      "sha256": "d62b626743423a9b011b46e9b96cea00135c6b0cd7e9af4e0185a523208991ad"
+    },
+    "paraphrases": {
+      "path": "results/edbt2027/paraphrases_point2/wordings/BEAVER-ambiguous.json",
+      "sha256": "6f081fad3a3ddae6a7f6cbf90f7e2c43958d285865775be1ee0ed4846e70b49f"
+    },
+    "full_hybrid": {
+      "path": "results_DB_retrieval_ablation/BEAVER-ambiguous/full_hybrid.json",
+      "sha256": "c700f6a4713d9a2502164abe8edbcfd1a5522f653b893a271138b3d5754b2a28"
+    },
+    "full_hybrid_no_values": {
+      "path": "results_DB_retrieval_ablation/BEAVER-ambiguous/full_hybrid_no_values.json",
+      "sha256": "94af965a7330776d4235408a16239cb61662c4622a5994aa978a43e813cff8f9"
+    }
+  },
+  "embedding_model": "BAAI/bge-large-en-v1.5",
+  "embedding_device": "cuda",
+  "weights": {
+    "description": 0.25,
+    "dense_table": 0.5,
+    "bm25": 0.25
+  },
+  "questions": 499,
+  "distinct_gold_db_sql_pairs": 495,
+  "candidate_database_ids": [
+    "dw_1",
+    "dw_2",
+    "dw_3",
+    "neutron_1",
+    "neutron_2",
+    "neutron_3",
+    "nova_1",
+    "nova_2",
+    "nova_3"
+  ],
+  "candidate_tables": 1143,
+  "matched_archived_predictions": {
+    "full_hybrid": 499,
+    "full_hybrid_no_values": 499
+  },
+  "archive_agreement": {
+    "full_hybrid": {
+      "raw": 499,
+      "after_identical_clone_ties": 499
+    },
+    "full_hybrid_no_values": {
+      "raw": 499,
+      "after_identical_clone_ties": 499
+    }
+  },
+  "identical_clone_ties": "lexicographic ID within exact same-family inputs",
+  "metrics": {
+    "full_hybrid": {
+      "questions": 499,
+      "original": {
+        "correct": 380,
+        "accuracy": 0.7615230460921844,
+        "family_correct": 499,
+        "family_accuracy": 1.0,
+        "clone_given_family": 0.7615230460921844
+      },
+      "paraphrase": {
+        "correct": 382,
+        "accuracy": 0.7655310621242485,
+        "family_correct": 498,
+        "family_accuracy": 0.9979959919839679,
+        "clone_given_family": 0.7670682730923695
+      },
+      "delta_exact_pp": 0.4008016032064132,
+      "correct_to_wrong": 33,
+      "wrong_to_correct": 35,
+      "correct_in_both": 347,
+      "wrong_in_both": 84,
+      "changed_db": 74
+    },
+    "full_hybrid_no_values": {
+      "questions": 499,
+      "original": {
+        "correct": 161,
+        "accuracy": 0.3226452905811623,
+        "family_correct": 499,
+        "family_accuracy": 1.0,
+        "clone_given_family": 0.3226452905811623
+      },
+      "paraphrase": {
+        "correct": 134,
+        "accuracy": 0.2685370741482966,
+        "family_correct": 498,
+        "family_accuracy": 0.9979959919839679,
+        "clone_given_family": 0.26907630522088355
+      },
+      "delta_exact_pp": -5.410821643286573,
+      "correct_to_wrong": 48,
+      "wrong_to_correct": 21,
+      "correct_in_both": 113,
+      "wrong_in_both": 317,
+      "changed_db": 92
+    }
+  },
+  "full_minus_no_values_pp": {
+    "original": 43.8877755511022,
+    "paraphrase": 49.69939879759519
+  },
+  "by_value_wording": {
+    "not_manually_labeled": {
+      "full_hybrid": {
+        "questions": 499,
+        "original": {
+          "correct": 380,
+          "accuracy": 0.7615230460921844,
+          "family_correct": 499,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.7615230460921844
+        },
+        "paraphrase": {
+          "correct": 382,
+          "accuracy": 0.7655310621242485,
+          "family_correct": 498,
+          "family_accuracy": 0.9979959919839679,
+          "clone_given_family": 0.7670682730923695
+        },
+        "delta_exact_pp": 0.4008016032064132,
+        "correct_to_wrong": 33,
+        "wrong_to_correct": 35,
+        "correct_in_both": 347,
+        "wrong_in_both": 84,
+        "changed_db": 74
+      },
+      "full_hybrid_no_values": {
+        "questions": 499,
+        "original": {
+          "correct": 161,
+          "accuracy": 0.3226452905811623,
+          "family_correct": 499,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.3226452905811623
+        },
+        "paraphrase": {
+          "correct": 134,
+          "accuracy": 0.2685370741482966,
+          "family_correct": 498,
+          "family_accuracy": 0.9979959919839679,
+          "clone_given_family": 0.26907630522088355
+        },
+        "delta_exact_pp": -5.410821643286573,
+        "correct_to_wrong": 48,
+        "wrong_to_correct": 21,
+        "correct_in_both": 113,
+        "wrong_in_both": 317,
+        "changed_db": 92
+      }
+    }
+  }
+}

@@ -1,0 +1,1514 @@
+[
+  {
+    "question_id": 16,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "How many schools in merged Alameda have number of test takers less than 100?"
+  },
+  {
+    "question_id": 16,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "What is the count of schools in merged Alameda whose number of test takers is less than 100?"
+  },
+  {
+    "question_id": 20,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "How many schools in Amador which the Low Grade is 9 and the High Grade is 12?"
+  },
+  {
+    "question_id": 20,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "How many schools located in Amador have a Low Grade of 9 and a High Grade of 12?"
+  },
+  {
+    "question_id": 26,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "State the names and full communication address of high schools in Monterey which has more than 800 free or reduced price meals for ages 15-17?"
+  },
+  {
+    "question_id": 26,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "Provide the names and full communication address of high schools in Monterey that have more than 800 free or reduced price meals for ages 15-17."
+  },
+  {
+    "question_id": 38,
+    "db_id": "california_schools_1",
+    "wording": "original",
+    "question": "What are the webpages for the Los Angeles County school that has between 2,000 and 3,000 test takers?"
+  },
+  {
+    "question_id": 38,
+    "db_id": "california_schools_1",
+    "wording": "paraphrase",
+    "question": "List the webpages of the Los Angeles County school whose number of test takers falls between 2,000 and 3,000."
+  },
+  {
+    "question_id": 39,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "What is the average number of test takers from Fresno schools that opened between 1/1/1980 and 12/31/1980?"
+  },
+  {
+    "question_id": 39,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "What is the average number of test takers for Fresno schools that opened between 1/1/1980 and 12/31/1980?"
+  },
+  {
+    "question_id": 47,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "What is the monthly average number of schools that opened in Alameda County under the jurisdiction of the Elementary School District in 1980?"
+  },
+  {
+    "question_id": 47,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "Determine the monthly average number of schools that opened in Alameda County under the jurisdiction of the Elementary School District in 1980."
+  },
+  {
+    "question_id": 48,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "What is the ratio of merged Unified School District schools in Orange County to merged Elementary School District schools?"
+  },
+  {
+    "question_id": 48,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "What ratio compares the number of merged Unified School District schools in Orange County to the number of merged Elementary School District schools?"
+  },
+  {
+    "question_id": 55,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "Of the schools with a mailing state address in California, what is the ratio of the schools located in the county of Colusa against the school located in the county of Humboldt?"
+  },
+  {
+    "question_id": 55,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "Among schools with a mailing state address in California, what is the ratio of the number of schools in Colusa County to the single school in Humboldt County?"
+  },
+  {
+    "question_id": 60,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "What are the websites for all the partially virtual chartered schools located in San Joaquin?"
+  },
+  {
+    "question_id": 60,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "List the website URLs of every chartered school in San Joaquin that is partially virtual."
+  },
+  {
+    "question_id": 62,
+    "db_id": "california_schools_1",
+    "wording": "original",
+    "question": "What is the total number of non-chartered schools in the county of Los Angeles with a percent (%) of eligible free meals for grades 1 through 12 that is less than 0.18%?"
+  },
+  {
+    "question_id": 62,
+    "db_id": "california_schools_1",
+    "wording": "paraphrase",
+    "question": "How many non‑chartered schools in Los Angeles County have a percent (%) of eligible free meals for grades 1 through 12 that is less than 0.18%?"
+  },
+  {
+    "question_id": 65,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "What is the ratio in percentage of Santa Clara County schools that are locally funded compared to all other types of charter school funding?"
+  },
+  {
+    "question_id": 65,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "What percentage ratio do locally funded schools in Santa Clara County represent relative to schools funded by any other charter funding type?"
+  },
+  {
+    "question_id": 66,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "Between 1/1/2000 to 12/31/2005, how many directly funded schools opened in the county of Stanislaus?"
+  },
+  {
+    "question_id": 66,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "How many directly funded schools were opened in Stanislaus County during the period from 1/1/2000 to 12/31/2005?"
+  },
+  {
+    "question_id": 70,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "How many active and closed District Community Day Schools are there in the county of Alpine?"
+  },
+  {
+    "question_id": 70,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "What is the count of District Community Day Schools, both active and closed, in Alpine County?"
+  },
+  {
+    "question_id": 76,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "What is the city location of the high school level school with Lunch Provision 2 whose lowest grade is 9 and the highest grade is 12 in the county of Merced?"
+  },
+  {
+    "question_id": 76,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "In the county of Merced, which city hosts the high‑school‑level school with Lunch Provision 2 whose lowest grade is 9 and highest grade is 12?"
+  },
+  {
+    "question_id": 77,
+    "db_id": "california_schools_1",
+    "wording": "original",
+    "question": "Which schools served a grade span of Kindergarten to 9th grade in the county of Los Angeles and what is its Percent (%) Eligible FRPM (Ages 5-17)?"
+  },
+  {
+    "question_id": 77,
+    "db_id": "california_schools_1",
+    "wording": "paraphrase",
+    "question": "Identify the schools in Los Angeles County that cover grades Kindergarten through 9th, and provide each school's Percent (%) Eligible FRPM (Ages 5‑17)."
+  },
+  {
+    "question_id": 79,
+    "db_id": "california_schools_2",
+    "wording": "original",
+    "question": "Between San Diego and Santa Barbara, which county offers the most number of schools that does not offer physical building? Indicate the amount."
+  },
+  {
+    "question_id": 79,
+    "db_id": "california_schools_2",
+    "wording": "paraphrase",
+    "question": "Comparing San Diego County and Santa Barbara County, which one has the higher count of schools without a physical building, and what is that number?"
+  },
+  {
+    "question_id": 87,
+    "db_id": "california_schools_3",
+    "wording": "original",
+    "question": "What are the valid e-mail addresses of the administrator of the school located in the San Bernardino county, City of San Bernardino City Unified that opened between 1/1/2009 to 12/31/2010 whose school types are public Intermediate/Middle Schools and Unified Schools?"
+  },
+  {
+    "question_id": 87,
+    "db_id": "california_schools_3",
+    "wording": "paraphrase",
+    "question": "List the valid e‑mail addresses of the administrator of the school that is located in San Bernardino County, within the City of San Bernardino City Unified, opened between 1/1/2009 and 12/31/2010, and whose school type is either public Intermediate/Middle School or Unified School."
+  },
+  {
+    "question_id": 89,
+    "db_id": "financial_3",
+    "wording": "original",
+    "question": "How many accounts who choose issuance after transaction are staying in East Bohemia region?"
+  },
+  {
+    "question_id": 89,
+    "db_id": "financial_3",
+    "wording": "paraphrase",
+    "question": "What is the count of accounts that choose issuance after a transaction and are situated in the East Bohemia region?"
+  },
+  {
+    "question_id": 90,
+    "db_id": "financial_2",
+    "wording": "original",
+    "question": "How many accounts who have region in Prague are eligible for loans?"
+  },
+  {
+    "question_id": 90,
+    "db_id": "financial_2",
+    "wording": "paraphrase",
+    "question": "How many accounts that have the region set to Prague are eligible for loans?"
+  },
+  {
+    "question_id": 93,
+    "db_id": "financial_1",
+    "wording": "original",
+    "question": "How many male customers who are living in North Bohemia have average salary greater than 8000?"
+  },
+  {
+    "question_id": 93,
+    "db_id": "financial_1",
+    "wording": "paraphrase",
+    "question": "How many male customers living in North Bohemia have an average salary greater than 8000?"
+  },
+  {
+    "question_id": 114,
+    "db_id": "financial_2",
+    "wording": "original",
+    "question": "For the first client who opened his/her account in Prague, what is his/her account ID?"
+  },
+  {
+    "question_id": 114,
+    "db_id": "financial_2",
+    "wording": "paraphrase",
+    "question": "What is the account ID of the first client who opened an account in Prague?"
+  },
+  {
+    "question_id": 115,
+    "db_id": "financial_2",
+    "wording": "original",
+    "question": "For the branch which located in the south Bohemia with biggest number of inhabitants, what is the percentage of the male clients?"
+  },
+  {
+    "question_id": 115,
+    "db_id": "financial_2",
+    "wording": "paraphrase",
+    "question": "What percentage of the clients are male at the branch in South Bohemia that has the largest number of inhabitants?"
+  },
+  {
+    "question_id": 120,
+    "db_id": "financial_3",
+    "wording": "original",
+    "question": "From Year 1995 to 2000, who are the accounts holders from 'east Bohemia'. State the account ID the frequency of statement issuance."
+  },
+  {
+    "question_id": 120,
+    "db_id": "financial_3",
+    "wording": "paraphrase",
+    "question": "Between the years 1995 and 2000, identify the account holders from East Bohemia and provide each one's account ID along with the frequency of statement issuance."
+  },
+  {
+    "question_id": 147,
+    "db_id": "financial_2",
+    "wording": "original",
+    "question": "How many female clients' accounts are in the region of South Bohemia?"
+  },
+  {
+    "question_id": 147,
+    "db_id": "financial_2",
+    "wording": "paraphrase",
+    "question": "What is the number of accounts belonging to female clients that are located in the South Bohemia region?"
+  },
+  {
+    "question_id": 150,
+    "db_id": "financial_1",
+    "wording": "original",
+    "question": "How many accounts in North Bohemia has made a transaction with the partner's bank being AB?"
+  },
+  {
+    "question_id": 150,
+    "db_id": "financial_1",
+    "wording": "paraphrase",
+    "question": "What is the count of accounts located in North Bohemia that have executed a transaction where the partner bank is AB?"
+  },
+  {
+    "question_id": 180,
+    "db_id": "financial_3",
+    "wording": "original",
+    "question": "Please provide a list of clients who were born between 1983 and 1987 and whose account branch is in East Bohemia, along with their IDs."
+  },
+  {
+    "question_id": 180,
+    "db_id": "financial_3",
+    "wording": "paraphrase",
+    "question": "Which clients born between 1983 and 1987 have an account branch in East Bohemia, and what are their IDs?"
+  },
+  {
+    "question_id": 185,
+    "db_id": "financial_2",
+    "wording": "original",
+    "question": "What proportion of customers who have accounts at the Prague branch are female?"
+  },
+  {
+    "question_id": 185,
+    "db_id": "financial_2",
+    "wording": "paraphrase",
+    "question": "What proportion of customers with accounts at the Prague branch are female?"
+  },
+  {
+    "question_id": 190,
+    "db_id": "financial_3",
+    "wording": "original",
+    "question": "How many clients who were born in 1920 stay in east Bohemia?"
+  },
+  {
+    "question_id": 190,
+    "db_id": "financial_3",
+    "wording": "paraphrase",
+    "question": "How many clients born in 1920 reside in East Bohemia?"
+  },
+  {
+    "question_id": 353,
+    "db_id": "card_games_2",
+    "wording": "original",
+    "question": "List all the sets available in Italian translation. State the total number of cards per set."
+  },
+  {
+    "question_id": 353,
+    "db_id": "card_games_2",
+    "wording": "paraphrase",
+    "question": "What are all the sets that are available in Italian translation, and what is the total number of cards for each set?"
+  },
+  {
+    "question_id": 400,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "Lists the set code of all cards translated into Spanish."
+  },
+  {
+    "question_id": 400,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "What are the set codes of all cards that have been translated into Spanish?"
+  },
+  {
+    "question_id": 405,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "How many Brazilian Portuguese translated sets are inside the Commander block?"
+  },
+  {
+    "question_id": 405,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "How many sets translated into Brazilian Portuguese are contained within the Commander block?"
+  },
+  {
+    "question_id": 430,
+    "db_id": "card_games_2",
+    "wording": "original",
+    "question": "Please list top two sets of cards with their IDs that have Italian-language cards and are located in the Shadowmoor block in alphabetical order."
+  },
+  {
+    "question_id": 430,
+    "db_id": "card_games_2",
+    "wording": "paraphrase",
+    "question": "Which two sets, identified by their IDs, are the top ones that contain Italian-language cards and belong to the Shadowmoor block, when listed alphabetically?"
+  },
+  {
+    "question_id": 431,
+    "db_id": "card_games_3",
+    "wording": "original",
+    "question": "Which set is not available outside of the United States and has foil cards with Japanese writing on them? Please include the set ID in your response."
+  },
+  {
+    "question_id": 431,
+    "db_id": "card_games_3",
+    "wording": "paraphrase",
+    "question": "Which set is unavailable outside the United States, has foil cards with Japanese writing, and what is its set ID?"
+  },
+  {
+    "question_id": 432,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "Which Russian set of cards contains the most cards overall?"
+  },
+  {
+    "question_id": 432,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "Which Russian card set contains the greatest total number of cards?"
+  },
+  {
+    "question_id": 434,
+    "db_id": "card_games_3",
+    "wording": "original",
+    "question": "How many sets are available just in Japanese and not in Magic: The Gathering Online?"
+  },
+  {
+    "question_id": 434,
+    "db_id": "card_games_3",
+    "wording": "paraphrase",
+    "question": "How many sets are released only in Japanese and are not present in Magic: The Gathering Online?"
+  },
+  {
+    "question_id": 462,
+    "db_id": "card_games_2",
+    "wording": "original",
+    "question": "What's the Italian name of the set of cards with \"Ancestor's Chosen\" is in?"
+  },
+  {
+    "question_id": 462,
+    "db_id": "card_games_2",
+    "wording": "paraphrase",
+    "question": "What is the Italian name of the set that includes the card \"Ancestor's Chosen\"?"
+  },
+  {
+    "question_id": 465,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "For the set of cards with \"Ancestor's Chosen\" in it, is there a Korean version of it?"
+  },
+  {
+    "question_id": 465,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "Does the set that includes \"Ancestor's Chosen\" have a Korean-language version?"
+  },
+  {
+    "question_id": 468,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "What is the Simplified Chinese translation of the name of the set \"Eighth Edition\"?"
+  },
+  {
+    "question_id": 468,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "What is the Simplified Chinese translation of the set name \"Eighth Edition\"?"
+  },
+  {
+    "question_id": 472,
+    "db_id": "card_games_2",
+    "wording": "original",
+    "question": "Among the sets in the block \"Ice Age\", how many of them have an Italian translation?"
+  },
+  {
+    "question_id": 472,
+    "db_id": "card_games_2",
+    "wording": "paraphrase",
+    "question": "How many sets in the \"Ice Age\" block have an Italian translation?"
+  },
+  {
+    "question_id": 474,
+    "db_id": "card_games_2",
+    "wording": "original",
+    "question": "Among the sets of cards that have an Italian translation, how many of them have a base set number of under 100?"
+  },
+  {
+    "question_id": 474,
+    "db_id": "card_games_2",
+    "wording": "paraphrase",
+    "question": "Among the sets that have an Italian translation, how many have a base set number under 100?"
+  },
+  {
+    "question_id": 498,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "What's the French name of the set of cards with \"Tendo Ice Bridge\" is in?"
+  },
+  {
+    "question_id": 498,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "Provide the French title of the card set in which \"Tendo Ice Bridge\" appears."
+  },
+  {
+    "question_id": 500,
+    "db_id": "card_games_3",
+    "wording": "original",
+    "question": "Tell the Japanese name of the set which card \"Fellwar Stone\" is in it."
+  },
+  {
+    "question_id": 500,
+    "db_id": "card_games_3",
+    "wording": "paraphrase",
+    "question": "What is the Japanese name of the set that contains the card \"Fellwar Stone\"?"
+  },
+  {
+    "question_id": 505,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "Show the Simplified Chinese translation of the name of the set \"Mirrodin\"?"
+  },
+  {
+    "question_id": 505,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "What is the Simplified Chinese translation of the name of the set \"Mirrodin\"?"
+  },
+  {
+    "question_id": 506,
+    "db_id": "card_games_3",
+    "wording": "original",
+    "question": "For all the set of cards that has Japanese translation, what is the percentage of them are only available in non-foil?"
+  },
+  {
+    "question_id": 506,
+    "db_id": "card_games_3",
+    "wording": "paraphrase",
+    "question": "Among all card sets that have a Japanese translation, what percentage are available only in non‑foil?"
+  },
+  {
+    "question_id": 507,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "For all the set of cards that has Brazil Portuguese translation, what is the percentage of them are only available online?"
+  },
+  {
+    "question_id": 507,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "For every card set that includes a Brazil Portuguese translation, what percentage are available solely online?"
+  },
+  {
+    "question_id": 529,
+    "db_id": "card_games_1",
+    "wording": "original",
+    "question": "Find and list the names of sets which doesn't have Japanese translation but have Korean translation."
+  },
+  {
+    "question_id": 529,
+    "db_id": "card_games_1",
+    "wording": "paraphrase",
+    "question": "List the names of sets that do not have a Japanese translation but do have a Korean translation."
+  },
+  {
+    "question_id": 560,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "Give the number of \"Revival\" badges."
+  },
+  {
+    "question_id": 560,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "How many badges named \"Revival\" exist?"
+  },
+  {
+    "question_id": 580,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "Name 10 users with the badge name 'Necromancer.'"
+  },
+  {
+    "question_id": 580,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "Name 10 users who possess the badge titled 'Necromancer'."
+  },
+  {
+    "question_id": 591,
+    "db_id": "codebase_community_3",
+    "wording": "original",
+    "question": "How many users are awarded with supporter badge during year 2011?"
+  },
+  {
+    "question_id": 591,
+    "db_id": "codebase_community_3",
+    "wording": "paraphrase",
+    "question": "What is the count of users who received the supporter badge in the year 2011?"
+  },
+  {
+    "question_id": 597,
+    "db_id": "codebase_community_1",
+    "wording": "original",
+    "question": "How many users from India have the teacher badges?"
+  },
+  {
+    "question_id": 597,
+    "db_id": "codebase_community_1",
+    "wording": "paraphrase",
+    "question": "What number of users from India possess the teacher badge?"
+  },
+  {
+    "question_id": 598,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "What is the percentage difference of student badges given during 2010 and 2011?"
+  },
+  {
+    "question_id": 598,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "By what percentage do the numbers of student badges awarded in 2010 differ from those awarded in 2011?"
+  },
+  {
+    "question_id": 605,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "How many users obtained the \"Announcer\" badge?"
+  },
+  {
+    "question_id": 605,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "What is the total number of users who obtained the \"Announcer\" badge?"
+  },
+  {
+    "question_id": 614,
+    "db_id": "codebase_community_1",
+    "wording": "original",
+    "question": "Among the users who obtained the \"Teacher\" badge, calculate their percentage of users"
+  },
+  {
+    "question_id": 614,
+    "db_id": "codebase_community_1",
+    "wording": "paraphrase",
+    "question": "What percentage of all users have earned the \"Teacher\" badge?"
+  },
+  {
+    "question_id": 615,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "Among the users who obtained the \"Organizer\" badges, calculate the percentage of users who are teenagers."
+  },
+  {
+    "question_id": 615,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "What percentage of the users who received the \"Organizer\" badge are teenagers?"
+  },
+  {
+    "question_id": 619,
+    "db_id": "codebase_community_3",
+    "wording": "original",
+    "question": "How many adults who obtained the badge Supporter?"
+  },
+  {
+    "question_id": 619,
+    "db_id": "codebase_community_3",
+    "wording": "paraphrase",
+    "question": "How many adult users have earned the Supporter badge?"
+  },
+  {
+    "question_id": 623,
+    "db_id": "codebase_community_3",
+    "wording": "original",
+    "question": "How many elders obtained the \"Supporter\" badge?"
+  },
+  {
+    "question_id": 623,
+    "db_id": "codebase_community_3",
+    "wording": "paraphrase",
+    "question": "How many elder users obtained the \"Supporter\" badge?"
+  },
+  {
+    "question_id": 638,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "List all the name of users that obtained the Organizer Badges."
+  },
+  {
+    "question_id": 638,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "Provide the names of every user who has earned an Organizer Badge."
+  },
+  {
+    "question_id": 641,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "How many users received commentator badges in 2014?"
+  },
+  {
+    "question_id": 641,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "What is the count of users who were awarded commentator badges during 2014?"
+  },
+  {
+    "question_id": 650,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "Describe the last accessed date and location of the users who received the outliers badge."
+  },
+  {
+    "question_id": 650,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "Give the most recent access date and the location for each user that obtained the outliers badge."
+  },
+  {
+    "question_id": 671,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "What is the display name of the user who acquired the first Autobiographer badge?"
+  },
+  {
+    "question_id": 671,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "Which user's display name corresponds to the individual who earned the earliest Autobiographer badge?"
+  },
+  {
+    "question_id": 695,
+    "db_id": "codebase_community_2",
+    "wording": "original",
+    "question": "How many users were awarded with 'Citizen Patrol' badge?"
+  },
+  {
+    "question_id": 695,
+    "db_id": "codebase_community_2",
+    "wording": "paraphrase",
+    "question": "What number of users have been granted the 'Citizen Patrol' badge?"
+  },
+  {
+    "question_id": 854,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "What is the coordinates location of the circuits for Australian grand prix?"
+  },
+  {
+    "question_id": 854,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "Give the location coordinates for every circuit that hosts the Australian Grand Prix."
+  },
+  {
+    "question_id": 857,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Give the coordinate position for Abu Dhabi Grand Prix."
+  },
+  {
+    "question_id": 857,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What are the coordinates of the Abu Dhabi Grand Prix circuit?"
+  },
+  {
+    "question_id": 862,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "For the Bahrain Grand Prix in 2007, how many drivers not finished the game?"
+  },
+  {
+    "question_id": 862,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "In the 2007 Bahrain Grand Prix, how many drivers failed to finish the race?"
+  },
+  {
+    "question_id": 868,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Where is Malaysian Grand Prix held? Give the location coordinates."
+  },
+  {
+    "question_id": 868,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What are the coordinates of the venue where the Malaysian Grand Prix takes place?"
+  },
+  {
+    "question_id": 874,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Who finished second in the San Marino Grand Prix in 2006?"
+  },
+  {
+    "question_id": 874,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Which driver secured the runner‑up position at the 2006 San Marino Grand Prix?"
+  },
+  {
+    "question_id": 882,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Which year was the first Singapore Grand Prix?"
+  },
+  {
+    "question_id": 882,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "In what year did the inaugural Singapore Grand Prix occur?"
+  },
+  {
+    "question_id": 888,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "In which country was the first European Grand Prix hosted? Name the circuit and location."
+  },
+  {
+    "question_id": 888,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Which country hosted the first European Grand Prix, and what are the circuit name and its location?"
+  },
+  {
+    "question_id": 889,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "When was the last f1 season whereby Brands Hatch hosted the British Grand Prix?"
+  },
+  {
+    "question_id": 889,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "During which F1 season did Brands Hatch most recently host the British Grand Prix?"
+  },
+  {
+    "question_id": 890,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "How many seasons has Silverstone Circuit hosted the United Kindom grand prix?"
+  },
+  {
+    "question_id": 890,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "How many seasons has Silverstone Circuit served as the host for the United Kindom Grand Prix?"
+  },
+  {
+    "question_id": 891,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Name all drivers in the 2010 Singapore Grand Prix order by their position stands."
+  },
+  {
+    "question_id": 891,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Can you list every driver who participated in the 2010 Singapore Grand Prix, sorted according to their finishing positions?"
+  },
+  {
+    "question_id": 893,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Name the top 3 drivers and the points they scored in the 2017 Chinese Grand Prix."
+  },
+  {
+    "question_id": 893,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Provide the names of the top 3 drivers and the points each of them scored in the 2017 Chinese Grand Prix."
+  },
+  {
+    "question_id": 895,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What is the average lap time for Lewis Hamilton in the 2009 Malaysian Grand Prix?"
+  },
+  {
+    "question_id": 895,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Calculate the mean lap time achieved by Lewis Hamilton during the 2009 Malaysian Grand Prix?"
+  },
+  {
+    "question_id": 909,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Among all European Grand Prix races, what is the percentage of the races were hosted in Germany?"
+  },
+  {
+    "question_id": 909,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What proportion, expressed as a percentage, of all European Grand Prix races were held in Germany?"
+  },
+  {
+    "question_id": 919,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Which circuit did the 2009 Spanish Grand Prix use?"
+  },
+  {
+    "question_id": 919,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Identify the circuit that hosted the 2009 Spanish Grand Prix."
+  },
+  {
+    "question_id": 922,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What time did the the 2010's Formula_1 race took place on the Abu Dhabi Circuit?"
+  },
+  {
+    "question_id": 922,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "At what time did the 2010 Formula_1 race on the Abu Dhabi Circuit take place?"
+  },
+  {
+    "question_id": 925,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Please give the link of the website that shows more information about the circuits the Spanish Grand Prix used in 2009."
+  },
+  {
+    "question_id": 925,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Provide the URL of the website that contains additional details about the circuits used for the 2009 Spanish Grand Prix."
+  },
+  {
+    "question_id": 928,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Which driver ranked the first in the Canadian Grand Prix in 2007? Please give his reference name."
+  },
+  {
+    "question_id": 928,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Who was the driver that finished first in the 2007 Canadian Grand Prix, and what is his reference name?"
+  },
+  {
+    "question_id": 931,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What was the fastest lap speed among all drivers in the 2009 Spanish Grand Prix?"
+  },
+  {
+    "question_id": 931,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What was the highest lap speed recorded by any driver during the 2009 Spanish Grand Prix?"
+  },
+  {
+    "question_id": 933,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What was Lewis Hamilton's final rank in the 2008 Chinese Grand Prix?"
+  },
+  {
+    "question_id": 933,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What finishing position did Lewis Hamilton achieve in the 2008 Chinese Grand Prix?"
+  },
+  {
+    "question_id": 934,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "Which driver was in the no. 4 grid formation when starting the race in 1989's Australian Grand Prix? Please give his forename and surname."
+  },
+  {
+    "question_id": 934,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "Provide the forename and surname of the driver who started from the no. 4 grid position in the 1989 Australian Grand Prix."
+  },
+  {
+    "question_id": 935,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "How many drivers managed to finish the race in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 935,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "What is the total number of drivers who completed the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 936,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "Which was the fastest lap for Lewis Hamilton in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 936,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "What was Lewis Hamilton's quickest lap time during the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 937,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What's the finish time for the driver who ranked second in 2008's AustChineseralian Grand Prix?"
+  },
+  {
+    "question_id": 937,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What was the finishing time recorded by the driver who placed second in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 938,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "Who was the champion of 2008's Australian Grand Prix and where can I know more about him?"
+  },
+  {
+    "question_id": 938,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "Identify the winner of the 2008 Australian Grand Prix and indicate where additional information about him can be found."
+  },
+  {
+    "question_id": 939,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "How many drivers from the UN participated in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 939,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "What is the count of drivers representing the UN who took part in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 940,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Among the drivers that finished the race in the 2008 Chinese Grand Prix, how many of them have participated in Formula_1 races?"
+  },
+  {
+    "question_id": 940,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "How many of the drivers who completed the 2008 Chinese Grand Prix have also taken part in Formula_1 races?"
+  },
+  {
+    "question_id": 943,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "What is the rate of drivers completing all the laps in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 943,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "What rate of drivers completed every lap in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 944,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "How much faster in percentage is the champion than the driver who finished the race last in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 944,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "By what percentage does the champion’s speed exceed that of the driver who finished last in the 2008 Australian Grand Prix?"
+  },
+  {
+    "question_id": 960,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What is the average of fastest lap speed in the 2009 Spanish Grand Prix race?"
+  },
+  {
+    "question_id": 960,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What is the average fastest lap speed recorded during the 2009 Spanish Grand Prix?"
+  },
+  {
+    "question_id": 985,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Among the drivers who participated in the French Grand Prix, who has the slowest time in the 3rd lap."
+  },
+  {
+    "question_id": 985,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Which driver, among those who participated in the French Grand Prix, posted the slowest time on the 3rd lap?"
+  },
+  {
+    "question_id": 987,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What is the average fastest lap time of the top 10 drivers in the 2006 United States Grand Prix?"
+  },
+  {
+    "question_id": 987,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What is the average of the fastest lap times achieved by the top 10 drivers in the 2006 United States Grand Prix?"
+  },
+  {
+    "question_id": 989,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Who is the champion of the Canadian Grand Prix in 2008? Indicate his finish time."
+  },
+  {
+    "question_id": 989,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Who is the champion of the 2008 Canadian Grand Prix, and what was his finishing time?"
+  },
+  {
+    "question_id": 990,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What is the constructor reference name of the champion in the 2009 Singapore Grand Prix? Please give its website."
+  },
+  {
+    "question_id": 990,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What is the constructor reference name of the champion in the 2009 Singapore Grand Prix, and what is the constructor’s website?"
+  },
+  {
+    "question_id": 994,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "Which constructor scored most points from Monaco Grand Prix between 1980 and 2010? List the score, name and nationality of this team."
+  },
+  {
+    "question_id": 994,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "Which constructor scored the most points in the Monaco Grand Prix between 1980 and 2010, and what are that team’s point total, name, and nationality?"
+  },
+  {
+    "question_id": 995,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "What is the average score of Lewis Hamilton among all the Turkish Grand Prix?"
+  },
+  {
+    "question_id": 995,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What is Lewis Hamilton’s average score across all Turkish Grand Prix events?"
+  },
+  {
+    "question_id": 1003,
+    "db_id": "formula_1_3",
+    "wording": "original",
+    "question": "How many accidents did the driver who had the highest number accidents in the Canadian Grand Prix have?"
+  },
+  {
+    "question_id": 1003,
+    "db_id": "formula_1_3",
+    "wording": "paraphrase",
+    "question": "What is the total number of accidents recorded for the driver who had the highest number of accidents in the Canadian Grand Prix?"
+  },
+  {
+    "question_id": 1008,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "During which lap did Lewis Hamilton take a pit stop during the 2011 Australian Grand Prix?"
+  },
+  {
+    "question_id": 1008,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "On which lap did Lewis Hamilton make a pit stop in the 2011 Australian Grand Prix?"
+  },
+  {
+    "question_id": 1009,
+    "db_id": "formula_1_1",
+    "wording": "original",
+    "question": "Please list the time each driver spent at the pit stop during the 2011 Australian Grand Prix."
+  },
+  {
+    "question_id": 1009,
+    "db_id": "formula_1_1",
+    "wording": "paraphrase",
+    "question": "Provide the pit‑stop time for each driver in the 2011 Australian Grand Prix."
+  },
+  {
+    "question_id": 1013,
+    "db_id": "formula_1_2",
+    "wording": "original",
+    "question": "What is the lap record for the Austrian Grand Prix Circuit?"
+  },
+  {
+    "question_id": 1013,
+    "db_id": "formula_1_2",
+    "wording": "paraphrase",
+    "question": "What is the recorded lap record on the Austrian Grand Prix Circuit?"
+  },
+  {
+    "question_id": 1015,
+    "db_id": "formula_1_2",
+    "wording": "original",
+    "question": "In which Formula_1 race was the lap record for the Austrian Grand Prix Circuit set?"
+  },
+  {
+    "question_id": 1015,
+    "db_id": "formula_1_2",
+    "wording": "paraphrase",
+    "question": "During which Formula_1 race was the lap record for the Austrian Grand Prix Circuit set?"
+  },
+  {
+    "question_id": 1016,
+    "db_id": "formula_1_2",
+    "wording": "original",
+    "question": "In the race a driver set the lap record for the Austrian Grand Prix Circuit, how long did he spent at the pit stop at that same race?"
+  },
+  {
+    "question_id": 1016,
+    "db_id": "formula_1_2",
+    "wording": "paraphrase",
+    "question": "In the race where a driver set the Austrian Grand Prix Circuit lap record, how long was that driver’s pit‑stop duration?"
+  },
+  {
+    "question_id": 1053,
+    "db_id": "european_football_2_2",
+    "wording": "original",
+    "question": "List the football teams that has a chance creation passing class of Risky. Inidcate its short name only."
+  },
+  {
+    "question_id": 1053,
+    "db_id": "european_football_2_2",
+    "wording": "paraphrase",
+    "question": "Give the short names of football teams whose chance creation passing class is Risky."
+  },
+  {
+    "question_id": 1130,
+    "db_id": "european_football_2_3",
+    "wording": "original",
+    "question": "What are the short name of team who played safe while creating chance of passing?"
+  },
+  {
+    "question_id": 1130,
+    "db_id": "european_football_2_3",
+    "wording": "paraphrase",
+    "question": "What are the short names of teams that had a safe chance creation passing class?"
+  },
+  {
+    "question_id": 1178,
+    "db_id": "thrombosis_prediction_2",
+    "wording": "original",
+    "question": "What was the gender of the first AORTITIS diagnosed patient?"
+  },
+  {
+    "question_id": 1178,
+    "db_id": "thrombosis_prediction_2",
+    "wording": "paraphrase",
+    "question": "Identify the gender of the earliest patient diagnosed with AORTITIS?"
+  },
+  {
+    "question_id": 1309,
+    "db_id": "thrombosis_prediction_1",
+    "wording": "original",
+    "question": "Please list a patient's platelet level if it is within the normal range and if he or she is diagnosed with MCTD."
+  },
+  {
+    "question_id": 1309,
+    "db_id": "thrombosis_prediction_1",
+    "wording": "paraphrase",
+    "question": "Provide the platelet level for any patient whose count is within the normal range and who has an MCTD diagnosis?"
+  },
+  {
+    "question_id": 1331,
+    "db_id": "student_club_3",
+    "wording": "original",
+    "question": "What is the amount of the funds that the Vice President received?"
+  },
+  {
+    "question_id": 1331,
+    "db_id": "student_club_3",
+    "wording": "paraphrase",
+    "question": "How much money did the Vice President receive?"
+  },
+  {
+    "question_id": 1333,
+    "db_id": "student_club_1",
+    "wording": "original",
+    "question": "What city and state did the President of the Student_Club grow up?"
+  },
+  {
+    "question_id": 1333,
+    "db_id": "student_club_1",
+    "wording": "paraphrase",
+    "question": "In which city and state was the President of the Student_Club raised?"
+  },
+  {
+    "question_id": 1354,
+    "db_id": "student_club_3",
+    "wording": "original",
+    "question": "State the major name for the Vice President of the club."
+  },
+  {
+    "question_id": 1354,
+    "db_id": "student_club_3",
+    "wording": "paraphrase",
+    "question": "Give the name of the major associated with the club's Vice President?"
+  },
+  {
+    "question_id": 1356,
+    "db_id": "student_club_1",
+    "wording": "original",
+    "question": "Which department was the President of the club in?"
+  },
+  {
+    "question_id": 1356,
+    "db_id": "student_club_1",
+    "wording": "paraphrase",
+    "question": "Identify the department to which the club's President belongs?"
+  },
+  {
+    "question_id": 1370,
+    "db_id": "student_club_3",
+    "wording": "original",
+    "question": "List all the expenses incurred by the vice president."
+  },
+  {
+    "question_id": 1370,
+    "db_id": "student_club_3",
+    "wording": "paraphrase",
+    "question": "Enumerate every expense that the Vice President incurred?"
+  },
+  {
+    "question_id": 1377,
+    "db_id": "student_club_1",
+    "wording": "original",
+    "question": "How many student have the position of president?"
+  },
+  {
+    "question_id": 1377,
+    "db_id": "student_club_1",
+    "wording": "paraphrase",
+    "question": "What is the count of students holding the president position?"
+  },
+  {
+    "question_id": 1393,
+    "db_id": "student_club_1",
+    "wording": "original",
+    "question": "Provide the full name and email address of the Student_Club's Secretary."
+  },
+  {
+    "question_id": 1393,
+    "db_id": "student_club_1",
+    "wording": "paraphrase",
+    "question": "What are the full name and email address of the Secretary of the Student_Club?"
+  },
+  {
+    "question_id": 1420,
+    "db_id": "student_club_3",
+    "wording": "original",
+    "question": "State the name of major that Vice President has joined."
+  },
+  {
+    "question_id": 1420,
+    "db_id": "student_club_3",
+    "wording": "paraphrase",
+    "question": "Which major has the Vice President joined?"
+  },
+  {
+    "question_id": 1421,
+    "db_id": "student_club_2",
+    "wording": "original",
+    "question": "Calculate the percentage of members who are major Business in the list?"
+  },
+  {
+    "question_id": 1421,
+    "db_id": "student_club_2",
+    "wording": "paraphrase",
+    "question": "What percentage of the members have Business as their major?"
+  },
+  {
+    "question_id": 1424,
+    "db_id": "student_club_2",
+    "wording": "original",
+    "question": "Among the members, how many of them have an extra large t-shirt size?"
+  },
+  {
+    "question_id": 1424,
+    "db_id": "student_club_2",
+    "wording": "paraphrase",
+    "question": "How many members have an extra large t‑shirt size?"
+  },
+  {
+    "question_id": 1426,
+    "db_id": "student_club_2",
+    "wording": "original",
+    "question": "List the last name of members with a major in environmental engineering and include its department and college name."
+  },
+  {
+    "question_id": 1426,
+    "db_id": "student_club_2",
+    "wording": "paraphrase",
+    "question": "For members whose major is environmental engineering, list their last names together with the department and college names."
+  },
+  {
+    "question_id": 1428,
+    "db_id": "student_club_2",
+    "wording": "original",
+    "question": "List the city and state of members enrolled under electrical and computer engineering department."
+  },
+  {
+    "question_id": 1428,
+    "db_id": "student_club_2",
+    "wording": "paraphrase",
+    "question": "What are the city and state of members enrolled in the electrical and computer engineering department?"
+  },
+  {
+    "question_id": 1429,
+    "db_id": "student_club_3",
+    "wording": "original",
+    "question": "What is the name of the social event that was attended by the vice president of the Student_Club located at 900 E. Washington St.?"
+  },
+  {
+    "question_id": 1429,
+    "db_id": "student_club_3",
+    "wording": "paraphrase",
+    "question": "Which social event was attended by the vice president of the Student_Club located at 900 E. Washington St.?"
+  },
+  {
+    "question_id": 1431,
+    "db_id": "student_club_2",
+    "wording": "original",
+    "question": "List the last name of the members of the club that attended the women's soccer event."
+  },
+  {
+    "question_id": 1431,
+    "db_id": "student_club_2",
+    "wording": "paraphrase",
+    "question": "Provide the last names of club members who attended the women's soccer event."
+  },
+  {
+    "question_id": 1432,
+    "db_id": "student_club_2",
+    "wording": "original",
+    "question": "Among the members with t-shirt size of medium, what is the percentage of the amount 50 received by the Student_Club?"
+  },
+  {
+    "question_id": 1432,
+    "db_id": "student_club_2",
+    "wording": "paraphrase",
+    "question": "Considering only members whose t‑shirt size is medium, what percentage does the amount 50 represent for the Student_Club?"
+  },
+  {
+    "question_id": 1441,
+    "db_id": "student_club_2",
+    "wording": "original",
+    "question": "How many members have education major in the College of Education & Human Services?"
+  },
+  {
+    "question_id": 1441,
+    "db_id": "student_club_2",
+    "wording": "paraphrase",
+    "question": "What is the number of members whose major is education in the College of Education & Human Services?"
+  },
+  {
+    "question_id": 1466,
+    "db_id": "student_club_1",
+    "wording": "original",
+    "question": "Write the full name of the club member with the position of 'Secretary' and list which college the club member belongs to."
+  },
+  {
+    "question_id": 1466,
+    "db_id": "student_club_1",
+    "wording": "paraphrase",
+    "question": "What is the full name of the club member who holds the position 'Secretary', and which college does that member belong to?"
+  },
+  {
+    "question_id": 1470,
+    "db_id": "debit_card_specializing_1",
+    "wording": "original",
+    "question": "How many gas stations in CZE has Premium gas?"
+  },
+  {
+    "question_id": 1470,
+    "db_id": "debit_card_specializing_1",
+    "wording": "paraphrase",
+    "question": "What is the count of gas stations in CZE that provide Premium gas?"
+  },
+  {
+    "question_id": 1484,
+    "db_id": "debit_card_specializing_3",
+    "wording": "original",
+    "question": "How many more \"discount\" gas stations does the Czech Republic have compared to Slovakia?"
+  },
+  {
+    "question_id": 1484,
+    "db_id": "debit_card_specializing_3",
+    "wording": "paraphrase",
+    "question": "By how many does the number of \"discount\" gas stations in the Czech Republic exceed the number in Slovakia?"
+  },
+  {
+    "question_id": 1491,
+    "db_id": "debit_card_specializing_2",
+    "wording": "original",
+    "question": "Which country has more \"value for money\" gas stations? Please give a total number of \"value for money\" gas stations in each country."
+  },
+  {
+    "question_id": 1491,
+    "db_id": "debit_card_specializing_2",
+    "wording": "paraphrase",
+    "question": "Which country has a higher total of \"value for money\" gas stations, and what are the exact counts of such stations for each country?"
+  }
+]

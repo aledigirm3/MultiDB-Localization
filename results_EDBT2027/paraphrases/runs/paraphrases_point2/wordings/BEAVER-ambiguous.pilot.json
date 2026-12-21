@@ -1,0 +1,94 @@
+{
+  "dataset": "BEAVER-ambiguous",
+  "source": "datasets/BEAVER-ambiguous/dev.json",
+  "source_sha256": "e62f1d85c5beef051d15d344b1bae038f054dbf41c8e0aaafd50ae6ad8bae039",
+  "generation": {
+    "provider": "bedrock",
+    "model": "openai.gpt-oss-120b-1:0",
+    "generation_prompt_sha256": "1041bc170a310789a92293868a8114dcfc50ab687b0051c7660dd2da60a75219",
+    "review_prompt_sha256": "ca3e905a3c13966dd4a6d772f1137892e26953aaae6d6e8a55c8a602d44afaab",
+    "batch_size": 8
+  },
+  "items": [
+    {
+      "question_id": 6,
+      "db_id": "dw_1",
+      "original_question": "For each academic year, provide the academic year description and the total number of units for all subjects offered in terms with a term status of 'Previous', where the total number of units is greater than 100, and only include subjects offered by the Mathematics department (Course 18). Additionally, for each such academic year, report the number of subjects that are classified as undergraduate (HGN_DESC = 'Undergraduate'), and only include academic years where at least 60% of the subjects are undergraduate. Do not return any rounded answers.",
+      "paraphrase": "List, for every academic year, the description of that year together with the sum of units of all subjects that were offered in terms whose status is 'Previous', provided the sum exceeds 100 and the subjects belong solely to the Mathematics department (Course 18). Also, for each of those years indicate how many of the subjects have HGN_DESC = 'Undergraduate', and retain only those years in which undergraduate subjects constitute at least 60 % of the total subjects. Do not round any results.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "All filters, aggregations, proportion condition, and output fields unchanged"
+      }
+    },
+    {
+      "question_id": 22,
+      "db_id": "dw_1",
+      "original_question": "For each academic year, list the academic year description and the subject code for subjects offered by the Mathematics department (Course 18) that have a total units value greater than the average total units for Mathematics subjects in that academic year. Do not return any rounded answers.",
+      "paraphrase": "For every academic year, output the year’s description along with the subject codes of Mathematics department (Course 18) subjects whose total units exceed the average total units of all Mathematics subjects in that same year. Do not round any values.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same grouping, filter, comparison to yearly average, and fields"
+      }
+    },
+    {
+      "question_id": 37,
+      "db_id": "dw_1",
+      "original_question": "From the top 10 IAP activities offered in the 2021 January term that are associated with at least one subject with more than 3 lecture units and offered by the Mathematics department, display each activity's title, the term description, the maximum number of lecture units among its associated catalog subjects, and the subject title with the highest lecture units. Do not return any rounded answers.",
+      "paraphrase": "Retrieve each activity's title, the term description, the greatest number of lecture units among its linked catalog subjects, and the title of the subject that has that greatest count, for the top 10 IAP activities that were offered in the 2021 January term, are provided by the Mathematics department, and are associated with at least one subject having more than 3 lecture units. Do not return any rounded answers.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "All conditions, fields, ordering, and rounding constraints are unchanged."
+      }
+    },
+    {
+      "question_id": 56,
+      "db_id": "dw_1",
+      "original_question": "For subjects offered in the academic year 2024 with a total of 12 units in the Mathematics department, show the subject code, subject number, subject title, department name, term description, the rank of each subject within its department ordered by subject code, as well as the school name and the total number of subjects in the department for that term. Do not repeat the term if it is the same as the previous row. Sort the table by term and department. Do not return any rounded answers.",
+      "paraphrase": "Within the academic year 2024, retrieve all Mathematics department subjects that have a total of 12 units and display for each: the subject code, subject number, subject title, department name, term description, its rank (ordered by subject code) inside the department, the school name, and the count of subjects in that department for the term. Omit repeating the term when it matches the preceding row, and order the output first by term then by department. Do not round any values.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical filters, output columns, ranking, duplicate term suppression, and ordering"
+      }
+    },
+    {
+      "question_id": 67,
+      "db_id": "dw_1",
+      "original_question": "For the top 10 academic years by the number of subjects offered in the fall term by the Mathematics department, also provide the start and end dates of each term. Do not return any rounded answers.",
+      "paraphrase": "Provide the start and end dates of each term together with the academic years that rank in the top 10 according to how many subjects the Mathematics department offered in the fall term. Do not return any rounded answers.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same top‑10 ranking criteria and output fields; wording only restructured."
+      }
+    },
+    {
+      "question_id": 79,
+      "db_id": "dw_3",
+      "original_question": "For all rooms with an area greater than 400 in the Stata building, show the room key, building room, area, the subject title and academic year of each course meeting in that room that is offered by the Computer Science department, and also include the department name and the rank of each room within its building (ordered by room key). Do not return any rounded answers.",
+      "paraphrase": "For every room in the Stata building whose area exceeds 400, list the room key, building‑room identifier, area, and for each course meeting there that belongs to the Computer Science department provide the subject title and academic year. Also include the department name and rank the rooms within the building by room key. Do not round any results.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Preserves room filter, output fields, department filter, ranking, and no rounding"
+      }
+    },
+    {
+      "question_id": 94,
+      "db_id": "dw_1",
+      "original_question": "For each academic year and department, what is the average, minimum, and maximum of the total units for subjects offered in that year and department, considering only subjects that are offered in the current term, have more than 0 total units, and are in the Mathematics department (Course 18)? Also, for each such group, what is the deviation of the average total units from the overall average total units for all such Mathematics subjects in the current term? Do not return any rounded answers.",
+      "paraphrase": "For every combination of academic year and department, calculate the average, minimum, and maximum total units of subjects that (a) are offered in the current term, (b) have total units greater than 0, and (c) belong to the Mathematics department (Course 18). Additionally, for each group determine how far that group’s average total units deviates from the overall average total units of all Mathematics subjects in the current term. Do not round any numbers.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same groupings, subject filters, aggregations, deviation calculation, and no rounding"
+      }
+    },
+    {
+      "question_id": 95,
+      "db_id": "dw_1",
+      "original_question": "For all subjects offered in the academic year 2024 by the Mathematics department, show the subject code, subject title, term description, and the rank of each subject within its term description group ordered by subject code, but only include those terms where at least 3 Mathematics subjects are offered in 2024. Do not return any rounded answers.",
+      "paraphrase": "Show the subject code, subject title, term description, and each subject's rank (ordered by subject code) within its term description group for all subjects the Mathematics department offered in the academic year 2024, but only for those term descriptions that include at least 3 Mathematics subjects in 2024. Do not return any rounded answers.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical filters, grouping, ranking, and output; only phrasing differs."
+      }
+    }
+  ]
+}

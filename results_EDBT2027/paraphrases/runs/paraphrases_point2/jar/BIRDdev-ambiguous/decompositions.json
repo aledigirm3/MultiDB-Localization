@@ -1,0 +1,2266 @@
+{
+  "format_version": 1,
+  "questions_sha256": "13e7430362619219147d0789c213b201c132cc5baf60ccc1c11c9dbc70a4f64c",
+  "prompt_sha256": "921ee818137a435729b51a9df7c5efa5372444c0ac3beed66ba02ae082b387c8",
+  "provider": "bedrock",
+  "model": "openai.gpt-oss-120b-1:0",
+  "temperature": 0.0,
+  "max_tokens": 16000,
+  "items": [
+    {
+      "question": "How many schools in merged Alameda have number of test takers less than 100?",
+      "concepts": [
+        "schools:test takers",
+        "schools:location"
+      ],
+      "response": "<sub_c>schools:test takers</sub_c>\n<sub_c>schools:location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of schools in merged Alameda whose number of test takers is less than 100?",
+      "concepts": [
+        "schools",
+        "schools:location",
+        "schools:test takers"
+      ],
+      "response": "<sub_c>schools</sub_c>\n<sub_c>schools:location</sub_c>\n<sub_c>schools:test takers</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many schools in Amador which the Low Grade is 9 and the High Grade is 12?",
+      "concepts": [
+        "schools:location",
+        "schools:low grade",
+        "schools:high grade"
+      ],
+      "response": "<sub_c>schools:location</sub_c>\n<sub_c>schools:low grade</sub_c>\n<sub_c>schools:high grade</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many schools located in Amador have a Low Grade of 9 and a High Grade of 12?",
+      "concepts": [
+        "schools:location",
+        "schools:low grade",
+        "schools:high grade"
+      ],
+      "response": "<sub_c>schools:location</sub_c>\n<sub_c>schools:low grade</sub_c>\n<sub_c>schools:high grade</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "State the names and full communication address of high schools in Monterey which has more than 800 free or reduced price meals for ages 15-17?",
+      "concepts": [
+        "high school:name",
+        "high school:full communication address",
+        "high school:city",
+        "high school:free or reduced price meals count",
+        "high school:age range"
+      ],
+      "response": "<sub_c>high school:name</sub_c>\n<sub_c>high school:full communication address</sub_c>\n<sub_c>high school:city</sub_c>\n<sub_c>high school:free or reduced price meals count</sub_c>\n<sub_c>high school:age range</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the names and full communication address of high schools in Monterey that have more than 800 free or reduced price meals for ages 15-17.",
+      "concepts": [
+        "high schools:name",
+        "high schools:address",
+        "high schools:city",
+        "high schools:free or reduced price meals",
+        "high schools:age range"
+      ],
+      "response": "<sub_c>high schools:name</sub_c>\n<sub_c>high schools:address</sub_c>\n<sub_c>high schools:city</sub_c>\n<sub_c>high schools:free or reduced price meals</sub_c>\n<sub_c>high schools:age range</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the webpages for the Los Angeles County school that has between 2,000 and 3,000 test takers?",
+      "concepts": [
+        "school:test takers",
+        "school:webpage",
+        "school:county"
+      ],
+      "response": "<sub_c>school:test takers</sub_c>\n<sub_c>school:webpage</sub_c>\n<sub_c>school:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the webpages of the Los Angeles County school whose number of test takers falls between 2,000 and 3,000.",
+      "concepts": [
+        "school:webpage",
+        "school:county",
+        "school:test taker count"
+      ],
+      "response": "<sub_c>school:webpage</sub_c>\n<sub_c>school:county</sub_c>\n<sub_c>school:test taker count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average number of test takers from Fresno schools that opened between 1/1/1980 and 12/31/1980?",
+      "concepts": [
+        "schools:city",
+        "schools:opened date",
+        "test takers:number"
+      ],
+      "response": "<sub_c>schools:city</sub_c>\n<sub_c>schools:opened date</sub_c>\n<sub_c>test takers:number</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average number of test takers for Fresno schools that opened between 1/1/1980 and 12/31/1980?",
+      "concepts": [
+        "schools:city",
+        "schools:open date",
+        "schools:test takers"
+      ],
+      "response": "<sub_c>schools:city</sub_c>\n<sub_c>schools:open date</sub_c>\n<sub_c>schools:test takers</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the monthly average number of schools that opened in Alameda County under the jurisdiction of the Elementary School District in 1980?",
+      "concepts": [
+        "schools:opened",
+        "county",
+        "school district:jurisdiction",
+        "year",
+        "month"
+      ],
+      "response": "<sub_c>schools:opened</sub_c>\n<sub_c>county</sub_c>\n<sub_c>school district:jurisdiction</sub_c>\n<sub_c>year</sub_c>\n<sub_c>month</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Determine the monthly average number of schools that opened in Alameda County under the jurisdiction of the Elementary School District in 1980.",
+      "concepts": [
+        "schools:opened year",
+        "schools:jurisdiction",
+        "county:name",
+        "district:type",
+        "month",
+        "year"
+      ],
+      "response": "<sub_c>schools:opened year</sub_c>\n<sub_c>schools:jurisdiction</sub_c>\n<sub_c>county:name</sub_c>\n<sub_c>district:type</sub_c>\n<sub_c>month</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the ratio of merged Unified School District schools in Orange County to merged Elementary School District schools?",
+      "concepts": [
+        "Unified School District schools",
+        "Elementary School District schools",
+        "Orange County",
+        "merged"
+      ],
+      "response": "<sub_c>Unified School District schools</sub_c>\n<sub_c>Elementary School District schools</sub_c>\n<sub_c>Orange County</sub_c>\n<sub_c>merged</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What ratio compares the number of merged Unified School District schools in Orange County to the number of merged Elementary School District schools?",
+      "concepts": [
+        "Unified School District schools:merged",
+        "Elementary School District schools:merged",
+        "Orange County"
+      ],
+      "response": "<sub_c>Unified School District schools:merged</sub_c>\n<sub_c>Elementary School District schools:merged</sub_c>\n<sub_c>Orange County</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Of the schools with a mailing state address in California, what is the ratio of the schools located in the county of Colusa against the school located in the county of Humboldt?",
+      "concepts": [
+        "schools:mailing state address",
+        "schools:county"
+      ],
+      "response": "<sub_c>schools:mailing state address</sub_c>\n<sub_c>schools:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among schools with a mailing state address in California, what is the ratio of the number of schools in Colusa County to the single school in Humboldt County?",
+      "concepts": [
+        "schools:mailing state",
+        "schools:county"
+      ],
+      "response": "<sub_c>schools:mailing state</sub_c>\n<sub_c>schools:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the websites for all the partially virtual chartered schools located in San Joaquin?",
+      "concepts": [
+        "schools:website",
+        "schools:location",
+        "schools:charter",
+        "schools:virtual"
+      ],
+      "response": "<sub_c>schools:website</sub_c>\n<sub_c>schools:location</sub_c>\n<sub_c>schools:charter</sub_c>\n<sub_c>schools:virtual</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the website URLs of every chartered school in San Joaquin that is partially virtual.",
+      "concepts": [
+        "school:website",
+        "school:charter",
+        "school:location",
+        "school:virtual status"
+      ],
+      "response": "<sub_c>school:website</sub_c>\n<sub_c>school:charter</sub_c>\n<sub_c>school:location</sub_c>\n<sub_c>school:virtual status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total number of non-chartered schools in the county of Los Angeles with a percent (%) of eligible free meals for grades 1 through 12 that is less than 0.18%?",
+      "concepts": [
+        "school:charter status",
+        "school:county",
+        "school:eligible free meals percent",
+        "school:grade range"
+      ],
+      "response": "<sub_c>school:charter status</sub_c>\n<sub_c>school:county</sub_c>\n<sub_c>school:eligible free meals percent</sub_c>\n<sub_c>school:grade range</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many non‑chartered schools in Los Angeles County have a percent (%) of eligible free meals for grades 1 through 12 that is less than 0.18%?",
+      "concepts": [
+        "schools:charter status",
+        "schools:county",
+        "schools:eligible free meals percent"
+      ],
+      "response": "<sub_c>schools:charter status</sub_c>\n<sub_c>schools:county</sub_c>\n<sub_c>schools:eligible free meals percent</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the ratio in percentage of Santa Clara County schools that are locally funded compared to all other types of charter school funding?",
+      "concepts": [
+        "schools:county",
+        "schools:funding type",
+        "schools:charter type",
+        "ratio",
+        "percentage"
+      ],
+      "response": "<sub_c>schools:county</sub_c>\n<sub_c>schools:funding type</sub_c>\n<sub_c>schools:charter type</sub_c>\n<sub_c>ratio</sub_c>\n<sub_c>percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What percentage ratio do locally funded schools in Santa Clara County represent relative to schools funded by any other charter funding type?",
+      "concepts": [
+        "schools:funding type",
+        "schools:county",
+        "charter funding type",
+        "percentage ratio"
+      ],
+      "response": "<sub_c>schools:funding type</sub_c>\n<sub_c>schools:county</sub_c>\n<sub_c>charter funding type</sub_c>\n<sub_c>percentage ratio</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Between 1/1/2000 to 12/31/2005, how many directly funded schools opened in the county of Stanislaus?",
+      "concepts": [
+        "schools:funding type",
+        "schools:opening date",
+        "schools:county",
+        "date"
+      ],
+      "response": "<sub_c>schools:funding type</sub_c>\n<sub_c>schools:opening date</sub_c>\n<sub_c>schools:county</sub_c>\n<sub_c>date</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many directly funded schools were opened in Stanislaus County during the period from 1/1/2000 to 12/31/2005?",
+      "concepts": [
+        "schools:directly funded",
+        "schools:opened date",
+        "county"
+      ],
+      "response": "<sub_c>schools:directly funded</sub_c>\n<sub_c>schools:opened date</sub_c>\n<sub_c>county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many active and closed District Community Day Schools are there in the county of Alpine?",
+      "concepts": [
+        "schools:status",
+        "schools:type",
+        "county"
+      ],
+      "response": "<sub_c>schools:status</sub_c>\n<sub_c>schools:type</sub_c>\n<sub_c>county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of District Community Day Schools, both active and closed, in Alpine County?",
+      "concepts": [
+        "schools:count",
+        "schools:status",
+        "schools:county"
+      ],
+      "response": "<sub_c>schools:count</sub_c>\n<sub_c>schools:status</sub_c>\n<sub_c>schools:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the city location of the high school level school with Lunch Provision 2 whose lowest grade is 9 and the highest grade is 12 in the county of Merced?",
+      "concepts": [
+        "school:level",
+        "school:lunch provision",
+        "school:lowest grade",
+        "school:highest grade",
+        "county",
+        "school:city location"
+      ],
+      "response": "<sub_c>school:level</sub_c>\n<sub_c>school:lunch provision</sub_c>\n<sub_c>school:lowest grade</sub_c>\n<sub_c>school:highest grade</sub_c>\n<sub_c>county</sub_c>\n<sub_c>school:city location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In the county of Merced, which city hosts the high‑school‑level school with Lunch Provision 2 whose lowest grade is 9 and highest grade is 12?",
+      "concepts": [
+        "county:name",
+        "city:name",
+        "school:level",
+        "school:lunch provision",
+        "school:lowest grade",
+        "school:highest grade"
+      ],
+      "response": "<sub_c>county:name</sub_c>\n<sub_c>city:name</sub_c>\n<sub_c>school:level</sub_c>\n<sub_c>school:lunch provision</sub_c>\n<sub_c>school:lowest grade</sub_c>\n<sub_c>school:highest grade</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which schools served a grade span of Kindergarten to 9th grade in the county of Los Angeles and what is its Percent (%) Eligible FRPM (Ages 5-17)?",
+      "concepts": [
+        "schools:grade span",
+        "schools:county",
+        "schools:percent eligible FRPM"
+      ],
+      "response": "<sub_c>schools:grade span</sub_c>\n<sub_c>schools:county</sub_c>\n<sub_c>schools:percent eligible FRPM</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the schools in Los Angeles County that cover grades Kindergarten through 9th, and provide each school's Percent (%) Eligible FRPM (Ages 5‑17).",
+      "concepts": [
+        "schools:county",
+        "schools:grade range",
+        "schools:eligible FRPM percent"
+      ],
+      "response": "<sub_c>schools:county</sub_c>\n<sub_c>schools:grade range</sub_c>\n<sub_c>schools:eligible FRPM percent</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Between San Diego and Santa Barbara, which county offers the most number of schools that does not offer physical building? Indicate the amount.",
+      "concepts": [
+        "county",
+        "school:physical building",
+        "county:school count",
+        "city"
+      ],
+      "response": "<sub_c>county</sub_c>\n<sub_c>school:physical building</sub_c>\n<sub_c>county:school count</sub_c>\n<sub_c>city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Comparing San Diego County and Santa Barbara County, which one has the higher count of schools without a physical building, and what is that number?",
+      "concepts": [
+        "county",
+        "schools:physical building",
+        "schools:count"
+      ],
+      "response": "<sub_c>county</sub_c>\n<sub_c>schools:physical building</sub_c>\n<sub_c>schools:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the valid e-mail addresses of the administrator of the school located in the San Bernardino county, City of San Bernardino City Unified that opened between 1/1/2009 to 12/31/2010 whose school types are public Intermediate/Middle Schools and Unified Schools?",
+      "concepts": [
+        "administrator:email",
+        "school:county",
+        "school:city",
+        "school:opening date",
+        "school:type"
+      ],
+      "response": "<sub_c>administrator:email</sub_c>\n<sub_c>school:county</sub_c>\n<sub_c>school:city</sub_c>\n<sub_c>school:opening date</sub_c>\n<sub_c>school:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the valid e‑mail addresses of the administrator of the school that is located in San Bernardino County, within the City of San Bernardino City Unified, opened between 1/1/2009 and 12/31/2010, and whose school type is either public Intermediate/Middle School or Unified School.",
+      "concepts": [
+        "administrator:email address",
+        "school:county",
+        "school:city",
+        "school:opened date",
+        "school:type"
+      ],
+      "response": "<sub_c>administrator:email address</sub_c>\n<sub_c>school:county</sub_c>\n<sub_c>school:city</sub_c>\n<sub_c>school:opened date</sub_c>\n<sub_c>school:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many accounts who choose issuance after transaction are staying in East Bohemia region?",
+      "concepts": [
+        "accounts:issuance after transaction",
+        "accounts:region"
+      ],
+      "response": "<sub_c>accounts:issuance after transaction</sub_c>\n<sub_c>accounts:region</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of accounts that choose issuance after a transaction and are situated in the East Bohemia region?",
+      "concepts": [
+        "accounts:issuance after transaction",
+        "accounts:region"
+      ],
+      "response": "<sub_c>accounts:issuance after transaction</sub_c>\n<sub_c>accounts:region</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many accounts who have region in Prague are eligible for loans?",
+      "concepts": [
+        "accounts:region",
+        "accounts:loan eligibility"
+      ],
+      "response": "<sub_c>accounts:region</sub_c>\n<sub_c>accounts:loan eligibility</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many accounts that have the region set to Prague are eligible for loans?",
+      "concepts": [
+        "accounts:region",
+        "accounts:loan eligibility"
+      ],
+      "response": "<sub_c>accounts:region</sub_c>\n<sub_c>accounts:loan eligibility</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many male customers who are living in North Bohemia have average salary greater than 8000?",
+      "concepts": [
+        "customers:gender",
+        "customers:region",
+        "customers:average salary"
+      ],
+      "response": "<sub_c>customers:gender</sub_c>\n<sub_c>customers:region</sub_c>\n<sub_c>customers:average salary</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many male customers living in North Bohemia have an average salary greater than 8000?",
+      "concepts": [
+        "customers:gender",
+        "customers:location",
+        "customers:average salary"
+      ],
+      "response": "<sub_c>customers:gender</sub_c>\n<sub_c>customers:location</sub_c>\n<sub_c>customers:average salary</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For the first client who opened his/her account in Prague, what is his/her account ID?",
+      "concepts": [
+        "client:account opened date",
+        "client:city",
+        "client:account ID"
+      ],
+      "response": "<sub_c>client:account opened date</sub_c>\n<sub_c>client:city</sub_c>\n<sub_c>client:account ID</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the account ID of the first client who opened an account in Prague?",
+      "concepts": [
+        "account:id",
+        "account:city",
+        "account:opened date",
+        "client"
+      ],
+      "response": "<sub_c>account:id</sub_c>\n<sub_c>account:city</sub_c>\n<sub_c>account:opened date</sub_c>\n<sub_c>client</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For the branch which located in the south Bohemia with biggest number of inhabitants, what is the percentage of the male clients?",
+      "concepts": [
+        "branch:location",
+        "branch:inhabitants",
+        "clients:gender",
+        "clients:percentage"
+      ],
+      "response": "<sub_c>branch:location</sub_c>\n<sub_c>branch:inhabitants</sub_c>\n<sub_c>clients:gender</sub_c>\n<sub_c>clients:percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What percentage of the clients are male at the branch in South Bohemia that has the largest number of inhabitants?",
+      "concepts": [
+        "clients:gender",
+        "clients:percentage",
+        "branch:region",
+        "branch:inhabitants"
+      ],
+      "response": "<sub_c>clients:gender</sub_c>\n<sub_c>clients:percentage</sub_c>\n<sub_c>branch:region</sub_c>\n<sub_c>branch:inhabitants</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "From Year 1995 to 2000, who are the accounts holders from 'east Bohemia'. State the account ID the frequency of statement issuance.",
+      "concepts": [
+        "accounts:holder",
+        "year",
+        "region",
+        "account:id",
+        "statement issuance:frequency"
+      ],
+      "response": "<sub_c>accounts:holder</sub_c>\n<sub_c>year</sub_c>\n<sub_c>region</sub_c>\n<sub_c>account:id</sub_c>\n<sub_c>statement issuance:frequency</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Between the years 1995 and 2000, identify the account holders from East Bohemia and provide each one's account ID along with the frequency of statement issuance.",
+      "concepts": [
+        "account holder:region",
+        "account holder:account ID",
+        "statement:frequency",
+        "year"
+      ],
+      "response": "<sub_c>account holder:region</sub_c>\n<sub_c>account holder:account ID</sub_c>\n<sub_c>statement:frequency</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many female clients' accounts are in the region of South Bohemia?",
+      "concepts": [
+        "clients:gender",
+        "clients:region",
+        "accounts"
+      ],
+      "response": "<sub_c>clients:gender</sub_c>\n<sub_c>clients:region</sub_c>\n<sub_c>accounts</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the number of accounts belonging to female clients that are located in the South Bohemia region?",
+      "concepts": [
+        "accounts",
+        "clients:gender",
+        "clients:region"
+      ],
+      "response": "<sub_c>accounts</sub_c>\n<sub_c>clients:gender</sub_c>\n<sub_c>clients:region</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many accounts in North Bohemia has made a transaction with the partner's bank being AB?",
+      "concepts": [
+        "accounts:region",
+        "transaction:partner bank"
+      ],
+      "response": "<sub_c>accounts:region</sub_c>\n<sub_c>transaction:partner bank</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of accounts located in North Bohemia that have executed a transaction where the partner bank is AB?",
+      "concepts": [
+        "accounts:location",
+        "accounts:transaction",
+        "transaction:partner bank"
+      ],
+      "response": "<sub_c>accounts:location</sub_c>\n<sub_c>accounts:transaction</sub_c>\n<sub_c>transaction:partner bank</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Please provide a list of clients who were born between 1983 and 1987 and whose account branch is in East Bohemia, along with their IDs.",
+      "concepts": [
+        "clients:birth year",
+        "clients:account branch",
+        "clients:id",
+        "account branch:region"
+      ],
+      "response": "<sub_c>clients:birth year</sub_c>\n<sub_c>clients:account branch</sub_c>\n<sub_c>clients:id</sub_c>\n<sub_c>account branch:region</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which clients born between 1983 and 1987 have an account branch in East Bohemia, and what are their IDs?",
+      "concepts": [
+        "clients:birth year",
+        "clients:account branch",
+        "clients:id",
+        "branch:location"
+      ],
+      "response": "<sub_c>clients:birth year</sub_c>\n<sub_c>clients:account branch</sub_c>\n<sub_c>clients:id</sub_c>\n<sub_c>branch:location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What proportion of customers who have accounts at the Prague branch are female?",
+      "concepts": [
+        "customers:account",
+        "branch:name",
+        "customers:gender"
+      ],
+      "response": "<sub_c>customers:account</sub_c>\n<sub_c>branch:name</sub_c>\n<sub_c>customers:gender</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What proportion of customers with accounts at the Prague branch are female?",
+      "concepts": [
+        "customers:branch",
+        "customers:gender"
+      ],
+      "response": "<sub_c>customers:branch</sub_c>\n<sub_c>customers:gender</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many clients who were born in 1920 stay in east Bohemia?",
+      "concepts": [
+        "clients:birth year",
+        "clients:region"
+      ],
+      "response": "<sub_c>clients:birth year</sub_c>\n<sub_c>clients:region</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many clients born in 1920 reside in East Bohemia?",
+      "concepts": [
+        "clients:birth year",
+        "clients:residence"
+      ],
+      "response": "<sub_c>clients:birth year</sub_c>\n<sub_c>clients:residence</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List all the sets available in Italian translation. State the total number of cards per set.",
+      "concepts": [
+        "set:name",
+        "set:language",
+        "set:card count"
+      ],
+      "response": "<sub_c>set:name</sub_c>\n<sub_c>set:language</sub_c>\n<sub_c>set:card count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are all the sets that are available in Italian translation, and what is the total number of cards for each set?",
+      "concepts": [
+        "sets:translation",
+        "sets:card count"
+      ],
+      "response": "<sub_c>sets:translation</sub_c>\n<sub_c>sets:card count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Lists the set code of all cards translated into Spanish.",
+      "concepts": [
+        "cards:set code",
+        "cards:language"
+      ],
+      "response": "<sub_c>cards:set code</sub_c>\n<sub_c>cards:language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the set codes of all cards that have been translated into Spanish?",
+      "concepts": [
+        "cards:set code",
+        "cards:translation language"
+      ],
+      "response": "<sub_c>cards:set code</sub_c>\n<sub_c>cards:translation language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many Brazilian Portuguese translated sets are inside the Commander block?",
+      "concepts": [
+        "sets:language",
+        "block:name"
+      ],
+      "response": "<sub_c>sets:language</sub_c>\n<sub_c>block:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many sets translated into Brazilian Portuguese are contained within the Commander block?",
+      "concepts": [
+        "sets:language",
+        "block:name"
+      ],
+      "response": "<sub_c>sets:language</sub_c>\n<sub_c>block:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Please list top two sets of cards with their IDs that have Italian-language cards and are located in the Shadowmoor block in alphabetical order.",
+      "concepts": [
+        "sets:cards",
+        "sets:id",
+        "sets:language",
+        "sets:block",
+        "limit"
+      ],
+      "response": "<sub_c>sets:cards</sub_c>\n<sub_c>sets:id</sub_c>\n<sub_c>sets:language</sub_c>\n<sub_c>sets:block</sub_c>\n<sub_c>limit</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which two sets, identified by their IDs, are the top ones that contain Italian-language cards and belong to the Shadowmoor block, when listed alphabetically?",
+      "concepts": [
+        "sets:id",
+        "sets:language",
+        "sets:block",
+        "sets:name"
+      ],
+      "response": "<sub_c>sets:id</sub_c>\n<sub_c>sets:language</sub_c>\n<sub_c>sets:block</sub_c>\n<sub_c>sets:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which set is not available outside of the United States and has foil cards with Japanese writing on them? Please include the set ID in your response.",
+      "concepts": [
+        "set:availability",
+        "set:foil",
+        "set:language",
+        "set:id"
+      ],
+      "response": "<sub_c>set:availability</sub_c>\n<sub_c>set:foil</sub_c>\n<sub_c>set:language</sub_c>\n<sub_c>set:id</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which set is unavailable outside the United States, has foil cards with Japanese writing, and what is its set ID?",
+      "concepts": [
+        "set:region",
+        "set:foil",
+        "set:language",
+        "set:id"
+      ],
+      "response": "<sub_c>set:region</sub_c>\n<sub_c>set:foil</sub_c>\n<sub_c>set:language</sub_c>\n<sub_c>set:id</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which Russian set of cards contains the most cards overall?",
+      "concepts": [
+        "set:country",
+        "set:card count"
+      ],
+      "response": "<sub_c>set:country</sub_c>\n<sub_c>set:card count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which Russian card set contains the greatest total number of cards?",
+      "concepts": [
+        "card set:total number",
+        "card set:origin"
+      ],
+      "response": "<sub_c>card set:total number</sub_c>\n<sub_c>card set:origin</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many sets are available just in Japanese and not in Magic: The Gathering Online?",
+      "concepts": [
+        "sets:language",
+        "sets:mtgo"
+      ],
+      "response": "<sub_c>sets:language</sub_c>\n<sub_c>sets:mtgo</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many sets are released only in Japanese and are not present in Magic: The Gathering Online?",
+      "concepts": [
+        "sets:language",
+        "sets:online presence"
+      ],
+      "response": "<sub_c>sets:language</sub_c>\n<sub_c>sets:online presence</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What's the Italian name of the set of cards with \"Ancestor's Chosen\" is in?",
+      "concepts": [
+        "card:name",
+        "set:name",
+        "set:Italian name"
+      ],
+      "response": "<sub_c>card:name</sub_c>\n<sub_c>set:name</sub_c>\n<sub_c>set:Italian name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the Italian name of the set that includes the card \"Ancestor's Chosen\"?",
+      "concepts": [
+        "set:Italian name",
+        "card:name"
+      ],
+      "response": "<sub_c>set:Italian name</sub_c>\n<sub_c>card:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For the set of cards with \"Ancestor's Chosen\" in it, is there a Korean version of it?",
+      "concepts": [
+        "cards:name",
+        "cards:language"
+      ],
+      "response": "<sub_c>cards:name</sub_c>\n<sub_c>cards:language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Does the set that includes \"Ancestor's Chosen\" have a Korean-language version?",
+      "concepts": [
+        "set:contains",
+        "set:language"
+      ],
+      "response": "<sub_c>set:contains</sub_c>\n<sub_c>set:language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the Simplified Chinese translation of the name of the set \"Eighth Edition\"?",
+      "concepts": [
+        "set:name",
+        "set:translation",
+        "translation:language"
+      ],
+      "response": "<sub_c>set:name</sub_c>\n<sub_c>set:translation</sub_c>\n<sub_c>translation:language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the Simplified Chinese translation of the set name \"Eighth Edition\"?",
+      "concepts": [
+        "set:name",
+        "set:translation",
+        "language"
+      ],
+      "response": "<sub_c>set:name</sub_c>\n<sub_c>set:translation</sub_c>\n<sub_c>language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the sets in the block \"Ice Age\", how many of them have an Italian translation?",
+      "concepts": [
+        "sets:block",
+        "sets:translation",
+        "language"
+      ],
+      "response": "<sub_c>sets:block</sub_c>\n<sub_c>sets:translation</sub_c>\n<sub_c>language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many sets in the \"Ice Age\" block have an Italian translation?",
+      "concepts": [
+        "sets:block",
+        "sets:translation",
+        "translation:language"
+      ],
+      "response": "<sub_c>sets:block</sub_c>\n<sub_c>sets:translation</sub_c>\n<sub_c>translation:language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the sets of cards that have an Italian translation, how many of them have a base set number of under 100?",
+      "concepts": [
+        "cards:translation",
+        "cards:base set number"
+      ],
+      "response": "<sub_c>cards:translation</sub_c>\n<sub_c>cards:base set number</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the sets that have an Italian translation, how many have a base set number under 100?",
+      "concepts": [
+        "sets:translation",
+        "sets:base set number"
+      ],
+      "response": "<sub_c>sets:translation</sub_c>\n<sub_c>sets:base set number</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What's the French name of the set of cards with \"Tendo Ice Bridge\" is in?",
+      "concepts": [
+        "card:name",
+        "set:french name"
+      ],
+      "response": "<sub_c>card:name</sub_c>\n<sub_c>set:french name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the French title of the card set in which \"Tendo Ice Bridge\" appears.",
+      "concepts": [
+        "card set:french title",
+        "card:name"
+      ],
+      "response": "<sub_c>card set:french title</sub_c>\n<sub_c>card:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Tell the Japanese name of the set which card \"Fellwar Stone\" is in it.",
+      "concepts": [
+        "card:name",
+        "set:japanese name"
+      ],
+      "response": "<sub_c>card:name</sub_c>\n<sub_c>set:japanese name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the Japanese name of the set that contains the card \"Fellwar Stone\"?",
+      "concepts": [
+        "set:japanese name",
+        "card:name"
+      ],
+      "response": "<sub_c>set:japanese name</sub_c>\n<sub_c>card:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show the Simplified Chinese translation of the name of the set \"Mirrodin\"?",
+      "concepts": [
+        "set:name",
+        "translation:language"
+      ],
+      "response": "<sub_c>set:name</sub_c>\n<sub_c>translation:language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the Simplified Chinese translation of the name of the set \"Mirrodin\"?",
+      "concepts": [
+        "set:name",
+        "set:translation",
+        "language"
+      ],
+      "response": "<sub_c>set:name</sub_c>\n<sub_c>set:translation</sub_c>\n<sub_c>language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For all the set of cards that has Japanese translation, what is the percentage of them are only available in non-foil?",
+      "concepts": [
+        "cards:translation",
+        "cards:availability",
+        "percentage"
+      ],
+      "response": "<sub_c>cards:translation</sub_c>\n<sub_c>cards:availability</sub_c>\n<sub_c>percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among all card sets that have a Japanese translation, what percentage are available only in non‑foil?",
+      "concepts": [
+        "card sets:Japanese translation",
+        "card sets:non‑foil availability"
+      ],
+      "response": "<sub_c>card sets:Japanese translation</sub_c>\n<sub_c>card sets:non‑foil availability</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For all the set of cards that has Brazil Portuguese translation, what is the percentage of them are only available online?",
+      "concepts": [
+        "cards:translation language",
+        "cards:availability",
+        "percentage"
+      ],
+      "response": "<sub_c>cards:translation language</sub_c>\n<sub_c>cards:availability</sub_c>\n<sub_c>percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For every card set that includes a Brazil Portuguese translation, what percentage are available solely online?",
+      "concepts": [
+        "card set:translation",
+        "card set:availability",
+        "percentage"
+      ],
+      "response": "<sub_c>card set:translation</sub_c>\n<sub_c>card set:availability</sub_c>\n<sub_c>percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find and list the names of sets which doesn't have Japanese translation but have Korean translation.",
+      "concepts": [
+        "sets:name",
+        "sets:Japanese translation",
+        "sets:Korean translation"
+      ],
+      "response": "<sub_c>sets:name</sub_c>\n<sub_c>sets:Japanese translation</sub_c>\n<sub_c>sets:Korean translation</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the names of sets that do not have a Japanese translation but do have a Korean translation.",
+      "concepts": [
+        "sets:name",
+        "sets:Japanese translation",
+        "sets:Korean translation"
+      ],
+      "response": "<sub_c>sets:name</sub_c>\n<sub_c>sets:Japanese translation</sub_c>\n<sub_c>sets:Korean translation</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the number of \"Revival\" badges.",
+      "concepts": [
+        "badges:name",
+        "badges:count"
+      ],
+      "response": "<sub_c>badges:name</sub_c>\n<sub_c>badges:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many badges named \"Revival\" exist?",
+      "concepts": [
+        "badges:name"
+      ],
+      "response": "<sub_c>badges:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Name 10 users with the badge name 'Necromancer.'",
+      "concepts": [
+        "users:badge name"
+      ],
+      "response": "<sub_c>users:badge name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Name 10 users who possess the badge titled 'Necromancer'.",
+      "concepts": [
+        "users:name",
+        "badge:title"
+      ],
+      "response": "<sub_c>users:name</sub_c>\n<sub_c>badge:title</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many users are awarded with supporter badge during year 2011?",
+      "concepts": [
+        "users:badge",
+        "year"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of users who received the supporter badge in the year 2011?",
+      "concepts": [
+        "users:badge",
+        "year"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many users from India have the teacher badges?",
+      "concepts": [
+        "users:country",
+        "users:badge"
+      ],
+      "response": "<sub_c>users:country</sub_c>\n<sub_c>users:badge</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What number of users from India possess the teacher badge?",
+      "concepts": [
+        "users:country",
+        "users:badge"
+      ],
+      "response": "<sub_c>users:country</sub_c>\n<sub_c>users:badge</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the percentage difference of student badges given during 2010 and 2011?",
+      "concepts": [
+        "student:badges",
+        "year"
+      ],
+      "response": "<sub_c>student:badges</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "By what percentage do the numbers of student badges awarded in 2010 differ from those awarded in 2011?",
+      "concepts": [
+        "students:badge count",
+        "year"
+      ],
+      "response": "<sub_c>students:badge count</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many users obtained the \"Announcer\" badge?",
+      "concepts": [
+        "users",
+        "badge:name"
+      ],
+      "response": "<sub_c>users</sub_c>\n<sub_c>badge:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total number of users who obtained the \"Announcer\" badge?",
+      "concepts": [
+        "users",
+        "badge:name"
+      ],
+      "response": "<sub_c>users</sub_c>\n<sub_c>badge:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the users who obtained the \"Teacher\" badge, calculate their percentage of users",
+      "concepts": [
+        "users:badge",
+        "users"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>users</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What percentage of all users have earned the \"Teacher\" badge?",
+      "concepts": [
+        "users:badge",
+        "percentage"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the users who obtained the \"Organizer\" badges, calculate the percentage of users who are teenagers.",
+      "concepts": [
+        "users:badge",
+        "users:age"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>users:age</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What percentage of the users who received the \"Organizer\" badge are teenagers?",
+      "concepts": [
+        "users:badge",
+        "users:age"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>users:age</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many adults who obtained the badge Supporter?",
+      "concepts": [
+        "person:age",
+        "person:badge"
+      ],
+      "response": "<sub_c>person:age</sub_c>\n<sub_c>person:badge</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many adult users have earned the Supporter badge?",
+      "concepts": [
+        "users:adult",
+        "badge:name"
+      ],
+      "response": "<sub_c>users:adult</sub_c>\n<sub_c>badge:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many elders obtained the \"Supporter\" badge?",
+      "concepts": [
+        "elders:badge"
+      ],
+      "response": "<sub_c>elders:badge</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many elder users obtained the \"Supporter\" badge?",
+      "concepts": [
+        "users:age group",
+        "users:badge",
+        "badge:name"
+      ],
+      "response": "<sub_c>users:age group</sub_c>\n<sub_c>users:badge</sub_c>\n<sub_c>badge:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List all the name of users that obtained the Organizer Badges.",
+      "concepts": [
+        "users:name",
+        "users:badge",
+        "badge:name"
+      ],
+      "response": "<sub_c>users:name</sub_c>\n<sub_c>users:badge</sub_c>\n<sub_c>badge:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the names of every user who has earned an Organizer Badge.",
+      "concepts": [
+        "users:name",
+        "users:badge"
+      ],
+      "response": "<sub_c>users:name</sub_c>\n<sub_c>users:badge</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many users received commentator badges in 2014?",
+      "concepts": [
+        "users:badge type",
+        "year"
+      ],
+      "response": "<sub_c>users:badge type</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of users who were awarded commentator badges during 2014?",
+      "concepts": [
+        "users:badge",
+        "users:count",
+        "year"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>users:count</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Describe the last accessed date and location of the users who received the outliers badge.",
+      "concepts": [
+        "users:badge",
+        "users:last accessed date",
+        "users:location"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>users:last accessed date</sub_c>\n<sub_c>users:location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the most recent access date and the location for each user that obtained the outliers badge.",
+      "concepts": [
+        "user:badge name",
+        "user:access date",
+        "user:location"
+      ],
+      "response": "<sub_c>user:badge name</sub_c>\n<sub_c>user:access date</sub_c>\n<sub_c>user:location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the display name of the user who acquired the first Autobiographer badge?",
+      "concepts": [
+        "user:display name",
+        "badge:name",
+        "badge:acquisition date"
+      ],
+      "response": "<sub_c>user:display name</sub_c>\n<sub_c>badge:name</sub_c>\n<sub_c>badge:acquisition date</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which user's display name corresponds to the individual who earned the earliest Autobiographer badge?",
+      "concepts": [
+        "users:display name",
+        "users:badge",
+        "badge:name",
+        "badge:earned date"
+      ],
+      "response": "<sub_c>users:display name</sub_c>\n<sub_c>users:badge</sub_c>\n<sub_c>badge:name</sub_c>\n<sub_c>badge:earned date</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many users were awarded with 'Citizen Patrol' badge?",
+      "concepts": [
+        "users:badge"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What number of users have been granted the 'Citizen Patrol' badge?",
+      "concepts": [
+        "users:badge",
+        "badge:name"
+      ],
+      "response": "<sub_c>users:badge</sub_c>\n<sub_c>badge:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the coordinates location of the circuits for Australian grand prix?",
+      "concepts": [
+        "circuit:coordinates",
+        "grand prix"
+      ],
+      "response": "<sub_c>circuit:coordinates</sub_c>\n<sub_c>grand prix</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the location coordinates for every circuit that hosts the Australian Grand Prix.",
+      "concepts": [
+        "circuit:location coordinates",
+        "circuit:hosted event"
+      ],
+      "response": "<sub_c>circuit:location coordinates</sub_c>\n<sub_c>circuit:hosted event</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the coordinate position for Abu Dhabi Grand Prix.",
+      "concepts": [
+        "grand prix:coordinate",
+        "grand prix:name"
+      ],
+      "response": "<sub_c>grand prix:coordinate</sub_c>\n<sub_c>grand prix:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the coordinates of the Abu Dhabi Grand Prix circuit?",
+      "concepts": [
+        "circuit:name",
+        "circuit:coordinates"
+      ],
+      "response": "<sub_c>circuit:name</sub_c>\n<sub_c>circuit:coordinates</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For the Bahrain Grand Prix in 2007, how many drivers not finished the game?",
+      "concepts": [
+        "grand prix:name",
+        "grand prix:year",
+        "drivers:finish status"
+      ],
+      "response": "<sub_c>grand prix:name</sub_c>\n<sub_c>grand prix:year</sub_c>\n<sub_c>drivers:finish status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In the 2007 Bahrain Grand Prix, how many drivers failed to finish the race?",
+      "concepts": [
+        "drivers:status",
+        "race:year",
+        "race:name"
+      ],
+      "response": "<sub_c>drivers:status</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>race:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Where is Malaysian Grand Prix held? Give the location coordinates.",
+      "concepts": [
+        "grand prix:location",
+        "location:coordinates"
+      ],
+      "response": "<sub_c>grand prix:location</sub_c>\n<sub_c>location:coordinates</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the coordinates of the venue where the Malaysian Grand Prix takes place?",
+      "concepts": [
+        "event:name",
+        "event:venue",
+        "venue:coordinates"
+      ],
+      "response": "<sub_c>event:name</sub_c>\n<sub_c>event:venue</sub_c>\n<sub_c>venue:coordinates</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Who finished second in the San Marino Grand Prix in 2006?",
+      "concepts": [
+        "driver:name",
+        "grand prix:name",
+        "year",
+        "grand prix:position"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>year</sub_c>\n<sub_c>grand prix:position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which driver secured the runner‑up position at the 2006 San Marino Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "driver:position",
+        "grand prix:name",
+        "year"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>driver:position</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which year was the first Singapore Grand Prix?",
+      "concepts": [
+        "grand prix:year"
+      ],
+      "response": "<sub_c>grand prix:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In what year did the inaugural Singapore Grand Prix occur?",
+      "concepts": [
+        "grand prix:year"
+      ],
+      "response": "<sub_c>grand prix:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In which country was the first European Grand Prix hosted? Name the circuit and location.",
+      "concepts": [
+        "grand prix:country",
+        "circuit:name",
+        "circuit:location"
+      ],
+      "response": "<sub_c>grand prix:country</sub_c>\n<sub_c>circuit:name</sub_c>\n<sub_c>circuit:location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which country hosted the first European Grand Prix, and what are the circuit name and its location?",
+      "concepts": [
+        "grand prix:host country",
+        "grand prix:order",
+        "circuit:name",
+        "circuit:location"
+      ],
+      "response": "<sub_c>grand prix:host country</sub_c>\n<sub_c>grand prix:order</sub_c>\n<sub_c>circuit:name</sub_c>\n<sub_c>circuit:location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "When was the last f1 season whereby Brands Hatch hosted the British Grand Prix?",
+      "concepts": [
+        "season:year",
+        "circuit:name",
+        "grand prix:name"
+      ],
+      "response": "<sub_c>season:year</sub_c>\n<sub_c>circuit:name</sub_c>\n<sub_c>grand prix:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "During which F1 season did Brands Hatch most recently host the British Grand Prix?",
+      "concepts": [
+        "F1 season",
+        "Brands Hatch",
+        "British Grand Prix"
+      ],
+      "response": "<sub_c>F1 season</sub_c>\n<sub_c>Brands Hatch</sub_c>\n<sub_c>British Grand Prix</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many seasons has Silverstone Circuit hosted the United Kindom grand prix?",
+      "concepts": [
+        "circuit:name",
+        "grand prix:name",
+        "circuit:seasons hosted"
+      ],
+      "response": "<sub_c>circuit:name</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>circuit:seasons hosted</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many seasons has Silverstone Circuit served as the host for the United Kindom Grand Prix?",
+      "concepts": [
+        "circuit:name",
+        "grand prix:name",
+        "circuit:host",
+        "seasons"
+      ],
+      "response": "<sub_c>circuit:name</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>circuit:host</sub_c>\n<sub_c>seasons</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Name all drivers in the 2010 Singapore Grand Prix order by their position stands.",
+      "concepts": [
+        "drivers:name",
+        "grand_prix:year",
+        "grand_prix:name",
+        "drivers:position"
+      ],
+      "response": "<sub_c>drivers:name</sub_c>\n<sub_c>grand_prix:year</sub_c>\n<sub_c>grand_prix:name</sub_c>\n<sub_c>drivers:position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Can you list every driver who participated in the 2010 Singapore Grand Prix, sorted according to their finishing positions?",
+      "concepts": [
+        "driver:name",
+        "grand prix:year",
+        "grand prix:location",
+        "driver:finishing position"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>grand prix:year</sub_c>\n<sub_c>grand prix:location</sub_c>\n<sub_c>driver:finishing position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Name the top 3 drivers and the points they scored in the 2017 Chinese Grand Prix.",
+      "concepts": [
+        "drivers:name",
+        "drivers:points",
+        "year"
+      ],
+      "response": "<sub_c>drivers:name</sub_c>\n<sub_c>drivers:points</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the names of the top 3 drivers and the points each of them scored in the 2017 Chinese Grand Prix.",
+      "concepts": [
+        "driver:name",
+        "driver:points",
+        "driver:rank",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>driver:points</sub_c>\n<sub_c>driver:rank</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average lap time for Lewis Hamilton in the 2009 Malaysian Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "lap time",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>lap time</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Calculate the mean lap time achieved by Lewis Hamilton during the 2009 Malaysian Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "lap time",
+        "year",
+        "race:name"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>lap time</sub_c>\n<sub_c>year</sub_c>\n<sub_c>race:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among all European Grand Prix races, what is the percentage of the races were hosted in Germany?",
+      "concepts": [
+        "race:country",
+        "race:region"
+      ],
+      "response": "<sub_c>race:country</sub_c>\n<sub_c>race:region</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What proportion, expressed as a percentage, of all European Grand Prix races were held in Germany?",
+      "concepts": [
+        "races:type",
+        "races:continent",
+        "races:location",
+        "percentage"
+      ],
+      "response": "<sub_c>races:type</sub_c>\n<sub_c>races:continent</sub_c>\n<sub_c>races:location</sub_c>\n<sub_c>percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which circuit did the 2009 Spanish Grand Prix use?",
+      "concepts": [
+        "grand prix:circuit",
+        "year"
+      ],
+      "response": "<sub_c>grand prix:circuit</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the circuit that hosted the 2009 Spanish Grand Prix.",
+      "concepts": [
+        "circuit:name",
+        "grand prix:name",
+        "year"
+      ],
+      "response": "<sub_c>circuit:name</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What time did the the 2010's Formula_1 race took place on the Abu Dhabi Circuit?",
+      "concepts": [
+        "race:time",
+        "race:year",
+        "circuit:name"
+      ],
+      "response": "<sub_c>race:time</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>circuit:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "At what time did the 2010 Formula_1 race on the Abu Dhabi Circuit take place?",
+      "concepts": [
+        "race:time",
+        "race:year",
+        "circuit:name"
+      ],
+      "response": "<sub_c>race:time</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>circuit:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Please give the link of the website that shows more information about the circuits the Spanish Grand Prix used in 2009.",
+      "concepts": [
+        "website:link",
+        "grand prix:name",
+        "grand prix:year",
+        "circuit:name"
+      ],
+      "response": "<sub_c>website:link</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>grand prix:year</sub_c>\n<sub_c>circuit:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the URL of the website that contains additional details about the circuits used for the 2009 Spanish Grand Prix.",
+      "concepts": [
+        "website:url",
+        "circuits:used for",
+        "grand prix:name",
+        "grand prix:year"
+      ],
+      "response": "<sub_c>website:url</sub_c>\n<sub_c>circuits:used for</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>grand prix:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which driver ranked the first in the Canadian Grand Prix in 2007? Please give his reference name.",
+      "concepts": [
+        "driver:reference name",
+        "driver:rank",
+        "event",
+        "year"
+      ],
+      "response": "<sub_c>driver:reference name</sub_c>\n<sub_c>driver:rank</sub_c>\n<sub_c>event</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Who was the driver that finished first in the 2007 Canadian Grand Prix, and what is his reference name?",
+      "concepts": [
+        "driver:reference name",
+        "race:name",
+        "race:year",
+        "race:position"
+      ],
+      "response": "<sub_c>driver:reference name</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>race:position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What was the fastest lap speed among all drivers in the 2009 Spanish Grand Prix?",
+      "concepts": [
+        "drivers:lap speed",
+        "grand prix:name",
+        "year"
+      ],
+      "response": "<sub_c>drivers:lap speed</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What was the highest lap speed recorded by any driver during the 2009 Spanish Grand Prix?",
+      "concepts": [
+        "lap speed",
+        "driver",
+        "year",
+        "grand prix:name"
+      ],
+      "response": "<sub_c>lap speed</sub_c>\n<sub_c>driver</sub_c>\n<sub_c>year</sub_c>\n<sub_c>grand prix:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What was Lewis Hamilton's final rank in the 2008 Chinese Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "race:name",
+        "race:year",
+        "driver:final rank"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>driver:final rank</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What finishing position did Lewis Hamilton achieve in the 2008 Chinese Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "driver:finishing position",
+        "grand prix:name",
+        "grand prix:year"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>driver:finishing position</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>grand prix:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which driver was in the no. 4 grid formation when starting the race in 1989's Australian Grand Prix? Please give his forename and surname.",
+      "concepts": [
+        "driver:forename",
+        "driver:surname",
+        "driver:grid position",
+        "race:name",
+        "race:year"
+      ],
+      "response": "<sub_c>driver:forename</sub_c>\n<sub_c>driver:surname</sub_c>\n<sub_c>driver:grid position</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the forename and surname of the driver who started from the no. 4 grid position in the 1989 Australian Grand Prix.",
+      "concepts": [
+        "driver:forename",
+        "driver:surname",
+        "driver:grid position",
+        "race:name",
+        "race:year"
+      ],
+      "response": "<sub_c>driver:forename</sub_c>\n<sub_c>driver:surname</sub_c>\n<sub_c>driver:grid position</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many drivers managed to finish the race in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "drivers:finished",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>drivers:finished</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total number of drivers who completed the 2008 Australian Grand Prix?",
+      "concepts": [
+        "drivers:completed",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>drivers:completed</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which was the fastest lap for Lewis Hamilton in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "race:name",
+        "year",
+        "lap:time"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<sub_c>lap:time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What was Lewis Hamilton's quickest lap time during the 2008 Australian Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "race:name",
+        "race:year",
+        "lap:time"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>lap:time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What's the finish time for the driver who ranked second in 2008's AustChineseralian Grand Prix?",
+      "concepts": [
+        "driver:finish time",
+        "driver:rank",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>driver:finish time</sub_c>\n<sub_c>driver:rank</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What was the finishing time recorded by the driver who placed second in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "driver:finishing time",
+        "driver:position",
+        "race:name",
+        "race:year"
+      ],
+      "response": "<sub_c>driver:finishing time</sub_c>\n<sub_c>driver:position</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Who was the champion of 2008's Australian Grand Prix and where can I know more about him?",
+      "concepts": [
+        "grand prix:champion",
+        "champion:information source"
+      ],
+      "response": "<sub_c>grand prix:champion</sub_c>\n<sub_c>champion:information source</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the winner of the 2008 Australian Grand Prix and indicate where additional information about him can be found.",
+      "concepts": [
+        "grand prix:winner",
+        "year",
+        "driver",
+        "information source"
+      ],
+      "response": "<sub_c>grand prix:winner</sub_c>\n<sub_c>year</sub_c>\n<sub_c>driver</sub_c>\n<sub_c>information source</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many drivers from the UN participated in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "drivers:organization",
+        "grand prix:year"
+      ],
+      "response": "<sub_c>drivers:organization</sub_c>\n<sub_c>grand prix:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of drivers representing the UN who took part in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "drivers:count",
+        "drivers:representing organization",
+        "event:year",
+        "event:name"
+      ],
+      "response": "<sub_c>drivers:count</sub_c>\n<sub_c>drivers:representing organization</sub_c>\n<sub_c>event:year</sub_c>\n<sub_c>event:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the drivers that finished the race in the 2008 Chinese Grand Prix, how many of them have participated in Formula_1 races?",
+      "concepts": [
+        "drivers:finished race",
+        "race:name",
+        "race:year",
+        "drivers:participated races",
+        "series:Formula_1"
+      ],
+      "response": "<sub_c>drivers:finished race</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>drivers:participated races</sub_c>\n<sub_c>series:Formula_1</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many of the drivers who completed the 2008 Chinese Grand Prix have also taken part in Formula_1 races?",
+      "concepts": [
+        "drivers:race",
+        "race:name",
+        "year",
+        "drivers:participation",
+        "series:name"
+      ],
+      "response": "<sub_c>drivers:race</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<sub_c>drivers:participation</sub_c>\n<sub_c>series:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the rate of drivers completing all the laps in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "drivers:lap completion",
+        "race:name",
+        "race:year"
+      ],
+      "response": "<sub_c>drivers:lap completion</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What rate of drivers completed every lap in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "drivers:lap completion",
+        "race:name",
+        "race:year"
+      ],
+      "response": "<sub_c>drivers:lap completion</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How much faster in percentage is the champion than the driver who finished the race last in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "driver:speed",
+        "driver:position",
+        "driver:champion",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>driver:speed</sub_c>\n<sub_c>driver:position</sub_c>\n<sub_c>driver:champion</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "By what percentage does the champion’s speed exceed that of the driver who finished last in the 2008 Australian Grand Prix?",
+      "concepts": [
+        "champion:speed",
+        "driver:speed",
+        "driver:finish position",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>champion:speed</sub_c>\n<sub_c>driver:speed</sub_c>\n<sub_c>driver:finish position</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average of fastest lap speed in the 2009 Spanish Grand Prix race?",
+      "concepts": [
+        "race:name",
+        "race:year",
+        "lap:speed"
+      ],
+      "response": "<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>lap:speed</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average fastest lap speed recorded during the 2009 Spanish Grand Prix?",
+      "concepts": [
+        "grand prix:name",
+        "grand prix:year",
+        "lap:speed",
+        "lap:fastest"
+      ],
+      "response": "<sub_c>grand prix:name</sub_c>\n<sub_c>grand prix:year</sub_c>\n<sub_c>lap:speed</sub_c>\n<sub_c>lap:fastest</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the drivers who participated in the French Grand Prix, who has the slowest time in the 3rd lap.",
+      "concepts": [
+        "drivers:participation",
+        "drivers:lap time",
+        "race:name",
+        "lap:number"
+      ],
+      "response": "<sub_c>drivers:participation</sub_c>\n<sub_c>drivers:lap time</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>lap:number</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which driver, among those who participated in the French Grand Prix, posted the slowest time on the 3rd lap?",
+      "concepts": [
+        "driver:name",
+        "race:name",
+        "lap:number",
+        "lap:time"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>lap:number</sub_c>\n<sub_c>lap:time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average fastest lap time of the top 10 drivers in the 2006 United States Grand Prix?",
+      "concepts": [
+        "drivers:fastest lap time",
+        "drivers:rank",
+        "race:name",
+        "race:year"
+      ],
+      "response": "<sub_c>drivers:fastest lap time</sub_c>\n<sub_c>drivers:rank</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average of the fastest lap times achieved by the top 10 drivers in the 2006 United States Grand Prix?",
+      "concepts": [
+        "drivers:fastest lap time",
+        "drivers:rank",
+        "year",
+        "race:name"
+      ],
+      "response": "<sub_c>drivers:fastest lap time</sub_c>\n<sub_c>drivers:rank</sub_c>\n<sub_c>year</sub_c>\n<sub_c>race:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Who is the champion of the Canadian Grand Prix in 2008? Indicate his finish time.",
+      "concepts": [
+        "grand prix:champion",
+        "grand prix:year",
+        "grand prix:finish time"
+      ],
+      "response": "<sub_c>grand prix:champion</sub_c>\n<sub_c>grand prix:year</sub_c>\n<sub_c>grand prix:finish time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Who is the champion of the 2008 Canadian Grand Prix, and what was his finishing time?",
+      "concepts": [
+        "grand prix:champion",
+        "grand prix:finishing time",
+        "year"
+      ],
+      "response": "<sub_c>grand prix:champion</sub_c>\n<sub_c>grand prix:finishing time</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the constructor reference name of the champion in the 2009 Singapore Grand Prix? Please give its website.",
+      "concepts": [
+        "champion",
+        "constructor:reference name",
+        "constructor:website",
+        "race",
+        "year"
+      ],
+      "response": "<sub_c>champion</sub_c>\n<sub_c>constructor:reference name</sub_c>\n<sub_c>constructor:website</sub_c>\n<sub_c>race</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the constructor reference name of the champion in the 2009 Singapore Grand Prix, and what is the constructor’s website?",
+      "concepts": [
+        "grand prix:year",
+        "grand prix:location",
+        "champion:constructor reference name",
+        "constructor:website"
+      ],
+      "response": "<sub_c>grand prix:year</sub_c>\n<sub_c>grand prix:location</sub_c>\n<sub_c>champion:constructor reference name</sub_c>\n<sub_c>constructor:website</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which constructor scored most points from Monaco Grand Prix between 1980 and 2010? List the score, name and nationality of this team.",
+      "concepts": [
+        "constructor:points",
+        "constructor:name",
+        "constructor:nationality",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>constructor:points</sub_c>\n<sub_c>constructor:name</sub_c>\n<sub_c>constructor:nationality</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which constructor scored the most points in the Monaco Grand Prix between 1980 and 2010, and what are that team’s point total, name, and nationality?",
+      "concepts": [
+        "constructor:points",
+        "constructor:name",
+        "constructor:nationality",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>constructor:points</sub_c>\n<sub_c>constructor:name</sub_c>\n<sub_c>constructor:nationality</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average score of Lewis Hamilton among all the Turkish Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "grand_prix:name",
+        "driver:score"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>grand_prix:name</sub_c>\n<sub_c>driver:score</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is Lewis Hamilton’s average score across all Turkish Grand Prix events?",
+      "concepts": [
+        "driver:name",
+        "driver:score",
+        "event:name"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>driver:score</sub_c>\n<sub_c>event:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many accidents did the driver who had the highest number accidents in the Canadian Grand Prix have?",
+      "concepts": [
+        "driver:accidents",
+        "race:name"
+      ],
+      "response": "<sub_c>driver:accidents</sub_c>\n<sub_c>race:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total number of accidents recorded for the driver who had the highest number of accidents in the Canadian Grand Prix?",
+      "concepts": [
+        "driver:accident count",
+        "race:name"
+      ],
+      "response": "<sub_c>driver:accident count</sub_c>\n<sub_c>race:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "During which lap did Lewis Hamilton take a pit stop during the 2011 Australian Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "event:name",
+        "year",
+        "pit stop:lap"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>event:name</sub_c>\n<sub_c>year</sub_c>\n<sub_c>pit stop:lap</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "On which lap did Lewis Hamilton make a pit stop in the 2011 Australian Grand Prix?",
+      "concepts": [
+        "driver:name",
+        "pit stop:lap",
+        "grand prix:name",
+        "year"
+      ],
+      "response": "<sub_c>driver:name</sub_c>\n<sub_c>pit stop:lap</sub_c>\n<sub_c>grand prix:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Please list the time each driver spent at the pit stop during the 2011 Australian Grand Prix.",
+      "concepts": [
+        "driver:pit stop time",
+        "race:name",
+        "race:year"
+      ],
+      "response": "<sub_c>driver:pit stop time</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the pit‑stop time for each driver in the 2011 Australian Grand Prix.",
+      "concepts": [
+        "driver:pit‑stop time",
+        "grand prix:year"
+      ],
+      "response": "<sub_c>driver:pit‑stop time</sub_c>\n<sub_c>grand prix:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the lap record for the Austrian Grand Prix Circuit?",
+      "concepts": [
+        "circuit:name",
+        "circuit:lap record"
+      ],
+      "response": "<sub_c>circuit:name</sub_c>\n<sub_c>circuit:lap record</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the recorded lap record on the Austrian Grand Prix Circuit?",
+      "concepts": [
+        "circuit:name",
+        "circuit:lap record"
+      ],
+      "response": "<sub_c>circuit:name</sub_c>\n<sub_c>circuit:lap record</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In which Formula_1 race was the lap record for the Austrian Grand Prix Circuit set?",
+      "concepts": [
+        "race:lap record",
+        "circuit"
+      ],
+      "response": "<sub_c>race:lap record</sub_c>\n<sub_c>circuit</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "During which Formula_1 race was the lap record for the Austrian Grand Prix Circuit set?",
+      "concepts": [
+        "race:name",
+        "circuit:lap record"
+      ],
+      "response": "<sub_c>race:name</sub_c>\n<sub_c>circuit:lap record</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In the race a driver set the lap record for the Austrian Grand Prix Circuit, how long did he spent at the pit stop at that same race?",
+      "concepts": [
+        "driver:lap record",
+        "circuit:name",
+        "pit stop:duration",
+        "race"
+      ],
+      "response": "<sub_c>driver:lap record</sub_c>\n<sub_c>circuit:name</sub_c>\n<sub_c>pit stop:duration</sub_c>\n<sub_c>race</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In the race where a driver set the Austrian Grand Prix Circuit lap record, how long was that driver’s pit‑stop duration?",
+      "concepts": [
+        "race:lap record",
+        "driver:pit‑stop duration",
+        "circuit:name"
+      ],
+      "response": "<sub_c>race:lap record</sub_c>\n<sub_c>driver:pit‑stop duration</sub_c>\n<sub_c>circuit:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the football teams that has a chance creation passing class of Risky. Inidcate its short name only.",
+      "concepts": [
+        "football team:chance creation passing class",
+        "football team:short name"
+      ],
+      "response": "<sub_c>football team:chance creation passing class</sub_c>\n<sub_c>football team:short name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the short names of football teams whose chance creation passing class is Risky.",
+      "concepts": [
+        "football team:short name",
+        "football team:chance creation passing class"
+      ],
+      "response": "<sub_c>football team:short name</sub_c>\n<sub_c>football team:chance creation passing class</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the short name of team who played safe while creating chance of passing?",
+      "concepts": [
+        "team:short name",
+        "team:play style",
+        "team:chance creation"
+      ],
+      "response": "<sub_c>team:short name</sub_c>\n<sub_c>team:play style</sub_c>\n<sub_c>team:chance creation</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the short names of teams that had a safe chance creation passing class?",
+      "concepts": [
+        "teams:short name",
+        "teams:safe chance creation passing class"
+      ],
+      "response": "<sub_c>teams:short name</sub_c>\n<sub_c>teams:safe chance creation passing class</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What was the gender of the first AORTITIS diagnosed patient?",
+      "concepts": [
+        "patient:gender",
+        "patient:diagnosis",
+        "patient:diagnosis date"
+      ],
+      "response": "<sub_c>patient:gender</sub_c>\n<sub_c>patient:diagnosis</sub_c>\n<sub_c>patient:diagnosis date</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the gender of the earliest patient diagnosed with AORTITIS?",
+      "concepts": [
+        "patients:gender",
+        "patients:diagnosis",
+        "patients:diagnosis date"
+      ],
+      "response": "<sub_c>patients:gender</sub_c>\n<sub_c>patients:diagnosis</sub_c>\n<sub_c>patients:diagnosis date</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Please list a patient's platelet level if it is within the normal range and if he or she is diagnosed with MCTD.",
+      "concepts": [
+        "patient:platelet level",
+        "patient:diagnosis",
+        "platelet level:normal range"
+      ],
+      "response": "<sub_c>patient:platelet level</sub_c>\n<sub_c>patient:diagnosis</sub_c>\n<sub_c>platelet level:normal range</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the platelet level for any patient whose count is within the normal range and who has an MCTD diagnosis?",
+      "concepts": [
+        "patient:platelet level",
+        "patient:diagnosis",
+        "normal range"
+      ],
+      "response": "<sub_c>patient:platelet level</sub_c>\n<sub_c>patient:diagnosis</sub_c>\n<sub_c>normal range</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the amount of the funds that the Vice President received?",
+      "concepts": [
+        "funds:amount",
+        "person:role"
+      ],
+      "response": "<sub_c>funds:amount</sub_c>\n<sub_c>person:role</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How much money did the Vice President receive?",
+      "concepts": [
+        "vice president:payment amount"
+      ],
+      "response": "<sub_c>vice president:payment amount</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What city and state did the President of the Student_Club grow up?",
+      "concepts": [
+        "student_club:president",
+        "city",
+        "state"
+      ],
+      "response": "<sub_c>student_club:president</sub_c>\n<sub_c>city</sub_c>\n<sub_c>state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In which city and state was the President of the Student_Club raised?",
+      "concepts": [
+        "student_club:president",
+        "city",
+        "state"
+      ],
+      "response": "<sub_c>student_club:president</sub_c>\n<sub_c>city</sub_c>\n<sub_c>state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "State the major name for the Vice President of the club.",
+      "concepts": [
+        "club:position",
+        "member:major"
+      ],
+      "response": "<sub_c>club:position</sub_c>\n<sub_c>member:major</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the name of the major associated with the club's Vice President?",
+      "concepts": [
+        "club:vice president",
+        "major:name"
+      ],
+      "response": "<sub_c>club:vice president</sub_c>\n<sub_c>major:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which department was the President of the club in?",
+      "concepts": [
+        "club:president",
+        "club:department"
+      ],
+      "response": "<sub_c>club:president</sub_c>\n<sub_c>club:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the department to which the club's President belongs?",
+      "concepts": [
+        "club:president",
+        "department"
+      ],
+      "response": "<sub_c>club:president</sub_c>\n<sub_c>department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List all the expenses incurred by the vice president.",
+      "concepts": [
+        "expenses:employee",
+        "employees:position"
+      ],
+      "response": "<sub_c>expenses:employee</sub_c>\n<sub_c>employees:position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Enumerate every expense that the Vice President incurred?",
+      "concepts": [
+        "expense:incurred by",
+        "person:position"
+      ],
+      "response": "<sub_c>expense:incurred by</sub_c>\n<sub_c>person:position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many student have the position of president?",
+      "concepts": [
+        "students:position"
+      ],
+      "response": "<sub_c>students:position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of students holding the president position?",
+      "concepts": [
+        "students:president position"
+      ],
+      "response": "<sub_c>students:president position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the full name and email address of the Student_Club's Secretary.",
+      "concepts": [
+        "student_club:secretary",
+        "student_club:full name",
+        "student_club:email address"
+      ],
+      "response": "<sub_c>student_club:secretary</sub_c>\n<sub_c>student_club:full name</sub_c>\n<sub_c>student_club:email address</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the full name and email address of the Secretary of the Student_Club?",
+      "concepts": [
+        "student_club:secretary",
+        "secretary:full name",
+        "secretary:email address"
+      ],
+      "response": "<sub_c>student_club:secretary</sub_c>\n<sub_c>secretary:full name</sub_c>\n<sub_c>secretary:email address</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "State the name of major that Vice President has joined.",
+      "concepts": [
+        "vice president",
+        "major:name"
+      ],
+      "response": "<sub_c>vice president</sub_c>\n<sub_c>major:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which major has the Vice President joined?",
+      "concepts": [
+        "vice president:major"
+      ],
+      "response": "<sub_c>vice president:major</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Calculate the percentage of members who are major Business in the list?",
+      "concepts": [
+        "members:major"
+      ],
+      "response": "<sub_c>members:major</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What percentage of the members have Business as their major?",
+      "concepts": [
+        "members:major",
+        "percentage"
+      ],
+      "response": "<sub_c>members:major</sub_c>\n<sub_c>percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the members, how many of them have an extra large t-shirt size?",
+      "concepts": [
+        "members:tshirt size"
+      ],
+      "response": "<sub_c>members:tshirt size</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many members have an extra large t‑shirt size?",
+      "concepts": [
+        "members:t‑shirt size"
+      ],
+      "response": "<sub_c>members:t‑shirt size</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the last name of members with a major in environmental engineering and include its department and college name.",
+      "concepts": [
+        "members:last name",
+        "members:major",
+        "members:department",
+        "members:college name"
+      ],
+      "response": "<sub_c>members:last name</sub_c>\n<sub_c>members:major</sub_c>\n<sub_c>members:department</sub_c>\n<sub_c>members:college name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For members whose major is environmental engineering, list their last names together with the department and college names.",
+      "concepts": [
+        "members:major",
+        "members:last name",
+        "department:name",
+        "college:name"
+      ],
+      "response": "<sub_c>members:major</sub_c>\n<sub_c>members:last name</sub_c>\n<sub_c>department:name</sub_c>\n<sub_c>college:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the city and state of members enrolled under electrical and computer engineering department.",
+      "concepts": [
+        "members:city",
+        "members:state",
+        "members:department"
+      ],
+      "response": "<sub_c>members:city</sub_c>\n<sub_c>members:state</sub_c>\n<sub_c>members:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the city and state of members enrolled in the electrical and computer engineering department?",
+      "concepts": [
+        "members:city",
+        "members:state",
+        "department:name"
+      ],
+      "response": "<sub_c>members:city</sub_c>\n<sub_c>members:state</sub_c>\n<sub_c>department:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the name of the social event that was attended by the vice president of the Student_Club located at 900 E. Washington St.?",
+      "concepts": [
+        "social event:name",
+        "student club:vice president",
+        "student club:address"
+      ],
+      "response": "<sub_c>social event:name</sub_c>\n<sub_c>student club:vice president</sub_c>\n<sub_c>student club:address</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which social event was attended by the vice president of the Student_Club located at 900 E. Washington St.?",
+      "concepts": [
+        "social event:name",
+        "Student_Club:vice president",
+        "Student_Club:location"
+      ],
+      "response": "<sub_c>social event:name</sub_c>\n<sub_c>Student_Club:vice president</sub_c>\n<sub_c>Student_Club:location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the last name of the members of the club that attended the women's soccer event.",
+      "concepts": [
+        "members:last name",
+        "members:club",
+        "event:women's soccer",
+        "event:attendance"
+      ],
+      "response": "<sub_c>members:last name</sub_c>\n<sub_c>members:club</sub_c>\n<sub_c>event:women's soccer</sub_c>\n<sub_c>event:attendance</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the last names of club members who attended the women's soccer event.",
+      "concepts": [
+        "club members:last name",
+        "club members:attendance",
+        "event:name"
+      ],
+      "response": "<sub_c>club members:last name</sub_c>\n<sub_c>club members:attendance</sub_c>\n<sub_c>event:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Among the members with t-shirt size of medium, what is the percentage of the amount 50 received by the Student_Club?",
+      "concepts": [
+        "members:t-shirt size",
+        "Student_Club:amount",
+        "percentage"
+      ],
+      "response": "<sub_c>members:t-shirt size</sub_c>\n<sub_c>Student_Club:amount</sub_c>\n<sub_c>percentage</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Considering only members whose t‑shirt size is medium, what percentage does the amount 50 represent for the Student_Club?",
+      "concepts": [
+        "members:t‑shirt size",
+        "Student_Club:amount"
+      ],
+      "response": "<sub_c>members:t‑shirt size</sub_c>\n<sub_c>Student_Club:amount</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many members have education major in the College of Education & Human Services?",
+      "concepts": [
+        "members:major",
+        "members:college"
+      ],
+      "response": "<sub_c>members:major</sub_c>\n<sub_c>members:college</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the number of members whose major is education in the College of Education & Human Services?",
+      "concepts": [
+        "members:major",
+        "college:name",
+        "members:count"
+      ],
+      "response": "<sub_c>members:major</sub_c>\n<sub_c>college:name</sub_c>\n<sub_c>members:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Write the full name of the club member with the position of 'Secretary' and list which college the club member belongs to.",
+      "concepts": [
+        "club member:full name",
+        "club member:position",
+        "club member:college"
+      ],
+      "response": "<sub_c>club member:full name</sub_c>\n<sub_c>club member:position</sub_c>\n<sub_c>club member:college</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the full name of the club member who holds the position 'Secretary', and which college does that member belong to?",
+      "concepts": [
+        "member:full name",
+        "member:position",
+        "member:college"
+      ],
+      "response": "<sub_c>member:full name</sub_c>\n<sub_c>member:position</sub_c>\n<sub_c>member:college</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many gas stations in CZE has Premium gas?",
+      "concepts": [
+        "gas stations:country",
+        "gas stations:fuel type"
+      ],
+      "response": "<sub_c>gas stations:country</sub_c>\n<sub_c>gas stations:fuel type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of gas stations in CZE that provide Premium gas?",
+      "concepts": [
+        "gas stations:count",
+        "gas stations:country",
+        "gas stations:fuel type"
+      ],
+      "response": "<sub_c>gas stations:count</sub_c>\n<sub_c>gas stations:country</sub_c>\n<sub_c>gas stations:fuel type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many more \"discount\" gas stations does the Czech Republic have compared to Slovakia?",
+      "concepts": [
+        "gas stations:discount",
+        "gas stations:country"
+      ],
+      "response": "<sub_c>gas stations:discount</sub_c>\n<sub_c>gas stations:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "By how many does the number of \"discount\" gas stations in the Czech Republic exceed the number in Slovakia?",
+      "concepts": [
+        "gas stations:type",
+        "gas stations:country"
+      ],
+      "response": "<sub_c>gas stations:type</sub_c>\n<sub_c>gas stations:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which country has more \"value for money\" gas stations? Please give a total number of \"value for money\" gas stations in each country.",
+      "concepts": [
+        "country",
+        "gas station:value for money"
+      ],
+      "response": "<sub_c>country</sub_c>\n<sub_c>gas station:value for money</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which country has a higher total of \"value for money\" gas stations, and what are the exact counts of such stations for each country?",
+      "concepts": [
+        "country",
+        "gas station:category",
+        "gas station:count"
+      ],
+      "response": "<sub_c>country</sub_c>\n<sub_c>gas station:category</sub_c>\n<sub_c>gas station:count</sub_c>\n<FIN></FIN>"
+    }
+  ],
+  "original_decompositions_sha256": "1265abb3babf2b3eff0efc69b0d73876532093c73e38ab0bab287aad7a4326d9"
+}

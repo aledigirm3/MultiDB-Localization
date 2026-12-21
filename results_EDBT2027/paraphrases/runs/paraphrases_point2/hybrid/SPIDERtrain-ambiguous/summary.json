@@ -1,0 +1,266 @@
+{
+  "dataset": "SPIDERtrain-ambiguous",
+  "inputs": {
+    "questions": {
+      "path": "datasets/SPIDERtrain-ambiguous/dev.json",
+      "sha256": "5b1dffac776fd03bcc0abc3179bb0c46887f480e94b67e5617f9b609e0994bb4"
+    },
+    "table_documents": {
+      "path": "datasets/SPIDERtrain-ambiguous/doc.json",
+      "sha256": "a5de57adbcb707b1f5a9d89981f8ee226ef09a728e9fae166e76339de7c4ae89"
+    },
+    "database_descriptions": {
+      "path": "src/DB_retrieval/DB_descriptions/SPIDERtrain_DB_descriptions_ambiguous.json",
+      "sha256": "25a6a694b75361b0e4697cdbb99ea975cd8898e8d7fdc9c993a931050e4ec55b"
+    },
+    "paraphrases": {
+      "path": "results/edbt2027/paraphrases_point2/wordings/SPIDERtrain-ambiguous.json",
+      "sha256": "8852444740142e56426033b46b1a1d64098a3884141005b1672c566fbdfe145f"
+    },
+    "full_hybrid": {
+      "path": "results_DB_retrieval_ablation/SPIDERtrain-ambiguous/full_hybrid.json",
+      "sha256": "e4a0b23291c5a50934cff3eaa01ab8f3e53d93278f923d0aac575ebf1431cf4f"
+    },
+    "full_hybrid_no_values": {
+      "path": "results_DB_retrieval_ablation/SPIDERtrain-ambiguous/full_hybrid_no_values.json",
+      "sha256": "b3caded306cd50c87eb5c6c2c555df44af4497d19d07e39419d1f202c2020caf"
+    }
+  },
+  "embedding_model": "BAAI/bge-large-en-v1.5",
+  "embedding_device": "cuda",
+  "weights": {
+    "description": 0.25,
+    "dense_table": 0.5,
+    "bm25": 0.25
+  },
+  "questions": 151,
+  "distinct_gold_db_sql_pairs": 82,
+  "candidate_database_ids": [
+    "college_2_1",
+    "college_2_2",
+    "college_2_3",
+    "department_store_1",
+    "department_store_2",
+    "department_store_3",
+    "insurance_fnol_1",
+    "insurance_fnol_2",
+    "insurance_fnol_3",
+    "company_employee_1",
+    "company_employee_2",
+    "company_employee_3",
+    "allergy_1_1",
+    "allergy_1_2",
+    "allergy_1_3",
+    "products_for_hire_1",
+    "products_for_hire_2",
+    "products_for_hire_3",
+    "flight_4_1",
+    "flight_4_2",
+    "flight_4_3",
+    "local_govt_and_lot_1",
+    "local_govt_and_lot_2",
+    "local_govt_and_lot_3",
+    "baseball_1_1",
+    "baseball_1_2",
+    "baseball_1_3",
+    "tracking_orders_1",
+    "tracking_orders_2",
+    "tracking_orders_3",
+    "insurance_policies_1",
+    "insurance_policies_2",
+    "insurance_policies_3",
+    "customers_campaigns_ecommerce_1",
+    "customers_campaigns_ecommerce_2",
+    "customers_campaigns_ecommerce_3",
+    "mountain_photos_1",
+    "mountain_photos_2",
+    "mountain_photos_3",
+    "cre_Doc_Control_Systems_1",
+    "cre_Doc_Control_Systems_2",
+    "cre_Doc_Control_Systems_3",
+    "apartment_rentals_1",
+    "apartment_rentals_2",
+    "apartment_rentals_3",
+    "company_office_1",
+    "company_office_2",
+    "company_office_3",
+    "products_gen_characteristics_1",
+    "products_gen_characteristics_2",
+    "products_gen_characteristics_3",
+    "program_share_1",
+    "program_share_2",
+    "program_share_3",
+    "insurance_and_eClaims_1",
+    "insurance_and_eClaims_2",
+    "insurance_and_eClaims_3",
+    "college_1_1",
+    "college_1_2",
+    "college_1_3",
+    "local_govt_mdm_1",
+    "local_govt_mdm_2",
+    "local_govt_mdm_3",
+    "hr_1_1",
+    "hr_1_2",
+    "hr_1_3",
+    "college_3_1",
+    "college_3_2",
+    "college_3_3",
+    "customer_deliveries_1",
+    "customer_deliveries_2",
+    "customer_deliveries_3",
+    "match_season_1",
+    "match_season_2",
+    "match_season_3",
+    "store_1_1",
+    "store_1_2",
+    "store_1_3",
+    "train_station_1",
+    "train_station_2",
+    "train_station_3",
+    "formula_1_1",
+    "formula_1_2",
+    "formula_1_3",
+    "bike_1_1",
+    "bike_1_2",
+    "bike_1_3",
+    "cre_Drama_Workshop_Groups_1",
+    "cre_Drama_Workshop_Groups_2",
+    "cre_Drama_Workshop_Groups_3",
+    "behavior_monitoring_1",
+    "behavior_monitoring_2",
+    "behavior_monitoring_3",
+    "activity_1_1",
+    "activity_1_2",
+    "activity_1_3",
+    "news_report_1",
+    "news_report_2",
+    "news_report_3",
+    "wine_1_1",
+    "wine_1_2",
+    "wine_1_3",
+    "customers_and_addresses_1",
+    "customers_and_addresses_2",
+    "customers_and_addresses_3",
+    "protein_institute_1",
+    "protein_institute_2",
+    "protein_institute_3"
+  ],
+  "candidate_tables": 822,
+  "matched_archived_predictions": {
+    "full_hybrid": 151,
+    "full_hybrid_no_values": 151
+  },
+  "archive_agreement": {
+    "full_hybrid": {
+      "raw": 151,
+      "after_identical_clone_ties": 151
+    },
+    "full_hybrid_no_values": {
+      "raw": 151,
+      "after_identical_clone_ties": 151
+    }
+  },
+  "identical_clone_ties": "lexicographic ID within exact same-family inputs",
+  "metrics": {
+    "full_hybrid": {
+      "questions": 151,
+      "original": {
+        "correct": 115,
+        "accuracy": 0.7615894039735099,
+        "family_correct": 136,
+        "family_accuracy": 0.9006622516556292,
+        "clone_given_family": 0.8455882352941176
+      },
+      "paraphrase": {
+        "correct": 118,
+        "accuracy": 0.7814569536423841,
+        "family_correct": 139,
+        "family_accuracy": 0.9205298013245033,
+        "clone_given_family": 0.8489208633093526
+      },
+      "delta_exact_pp": 1.9867549668874163,
+      "correct_to_wrong": 0,
+      "wrong_to_correct": 3,
+      "correct_in_both": 115,
+      "wrong_in_both": 33,
+      "changed_db": 6
+    },
+    "full_hybrid_no_values": {
+      "questions": 151,
+      "original": {
+        "correct": 38,
+        "accuracy": 0.25165562913907286,
+        "family_correct": 116,
+        "family_accuracy": 0.7682119205298014,
+        "clone_given_family": 0.3275862068965517
+      },
+      "paraphrase": {
+        "correct": 39,
+        "accuracy": 0.2582781456953642,
+        "family_correct": 120,
+        "family_accuracy": 0.7947019867549668,
+        "clone_given_family": 0.325
+      },
+      "delta_exact_pp": 0.6622516556291369,
+      "correct_to_wrong": 8,
+      "wrong_to_correct": 9,
+      "correct_in_both": 30,
+      "wrong_in_both": 104,
+      "changed_db": 34
+    }
+  },
+  "full_minus_no_values_pp": {
+    "original": 50.9933774834437,
+    "paraphrase": 52.317880794701985
+  },
+  "by_value_wording": {
+    "not_manually_labeled": {
+      "full_hybrid": {
+        "questions": 151,
+        "original": {
+          "correct": 115,
+          "accuracy": 0.7615894039735099,
+          "family_correct": 136,
+          "family_accuracy": 0.9006622516556292,
+          "clone_given_family": 0.8455882352941176
+        },
+        "paraphrase": {
+          "correct": 118,
+          "accuracy": 0.7814569536423841,
+          "family_correct": 139,
+          "family_accuracy": 0.9205298013245033,
+          "clone_given_family": 0.8489208633093526
+        },
+        "delta_exact_pp": 1.9867549668874163,
+        "correct_to_wrong": 0,
+        "wrong_to_correct": 3,
+        "correct_in_both": 115,
+        "wrong_in_both": 33,
+        "changed_db": 6
+      },
+      "full_hybrid_no_values": {
+        "questions": 151,
+        "original": {
+          "correct": 38,
+          "accuracy": 0.25165562913907286,
+          "family_correct": 116,
+          "family_accuracy": 0.7682119205298014,
+          "clone_given_family": 0.3275862068965517
+        },
+        "paraphrase": {
+          "correct": 39,
+          "accuracy": 0.2582781456953642,
+          "family_correct": 120,
+          "family_accuracy": 0.7947019867549668,
+          "clone_given_family": 0.325
+        },
+        "delta_exact_pp": 0.6622516556291369,
+        "correct_to_wrong": 8,
+        "wrong_to_correct": 9,
+        "correct_in_both": 30,
+        "wrong_in_both": 104,
+        "changed_db": 34
+      }
+    }
+  }
+}

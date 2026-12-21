@@ -1,0 +1,20 @@
+{
+  "BEAVER-ambiguous": {
+    "1818": {
+      "source_opening": "For each department among Mathematics (Course 18) and Chemistry (Course 5),",
+      "rewrite": "Return unrounded results for Mathematics (Course 18) and Chemistry (Course 5). For each department, find the maximum number of students enrolled in any course it offered in 2019, the name of the faculty member responsible for that course, and the average number of students enrolled across all such courses in the department. Include the minimum total units and sum of lecture units for letter graded subjects offered in the Spring Term 2021 in the Mathematics department, together with the names of the faculty responsible for those Spring 2021 subjects. Order the columns as follows: department name, maximum number of enrolled students, responsible faculty name for the maximum enrolled course, average number of enrolled students, minimum total units, sum of lecture units, and responsible faculty name for the Spring 2021 subjects."
+    },
+    "6013": {
+      "source_opening": "For ports that are DOWN and appear in both the ML2 port bindings and security-group bindings views,",
+      "rewrite": "Take the intersection of the ML2 port bindings and security-group bindings views and keep the ports that are DOWN. For each such port report its ID, name, tenant ID, MAC address, admin_state_up flag, binding host, and VIF type. Include (1) the average admin_state_up over a window of 2 preceding and 2 following rows within each VIF type ordered by MAC address, alongside the DOWN-port count per VIF type and its deviation from the overall average across VIF types, and (2) the running sum of the port’s standard attribute ID within each security group plus the tenant’s total DOWN-port count, the average DOWN-port count across tenants as a benchmark, and the tenant category (HIGH_USER/LOW_USER/AVERAGE_USER). Use no rounding. Assign 'HIGH_USER' if a tenant is at least 50% above average, 'LOW_USER' if it is at least 50% below average, and 'AVERAGE_USER' otherwise."
+    },
+    "6021": {
+      "source_opening": "For DOWN ports on network ID `0a1d0a27-cffa-4de3-92c5-9d3fd3f2e74d`",
+      "rewrite": "Report only unrounded results. Take the DOWN ports on network ID `0a1d0a27-cffa-4de3-92c5-9d3fd3f2e74d` that are bound to a security group. Return the port name, network ID, MAC address, admin state, status, device owner, security group ID, and the minimum admin_state_up over a window of 3 preceding and 1 following rows ordered by port ID. Also return the count of such ports per device owner and the average of those counts across device owners. Limit the output to device owners whose DOWN ports bound to a security group for tenant `17ea94ad74b64b9d92f4888336a598c7` have a distinct port count greater than the average across all (status, device owner) groups. For those owners, also show that distinct port count and the minimum standard attribute ID."
+    },
+    "7511": {
+      "source_opening": "For non-deleted instances in availability zone “flare3”",
+      "rewrite": "Keep non-deleted instances in availability zone “flare3” whose display name ranks among the top 10 by number of completed migrations. To obtain those rankings, count migrations by migration ID and consider only instances with a non-empty key name. Return the instance UUID, display name, VM state, power state, memory (MB), vCPUs, instance extra record ID, maximum instance ID over the current row and next 2 rows in instance ID order, completed migrations count, and rounded completed-migrations-per-vCPU ratio. Retain only rows where the completed-migrations-per-vCPU ratio exceeds its overall average across the same result set."
+    }
+  }
+}

@@ -1,0 +1,2600 @@
+{
+  "format_version": 1,
+  "questions_sha256": "e5c79b0e7418b24ee96e1f054b825bbf757ebe00e1db1d24f30e381391c9711a",
+  "prompt_sha256": "921ee818137a435729b51a9df7c5efa5372444c0ac3beed66ba02ae082b387c8",
+  "provider": "bedrock",
+  "model": "openai.gpt-oss-120b-1:0",
+  "temperature": 0.0,
+  "max_tokens": 16000,
+  "items": [
+    {
+      "question": "What is the average latitude and longitude of stations located in San Jose city?",
+      "concepts": [
+        "stations:latitude",
+        "stations:longitude",
+        "stations:city"
+      ],
+      "response": "<sub_c>stations:latitude</sub_c>\n<sub_c>stations:longitude</sub_c>\n<sub_c>stations:city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Calculate the mean latitude and longitude for stations that are situated in the city of San Jose.",
+      "concepts": [
+        "stations:latitude",
+        "stations:longitude",
+        "stations:city"
+      ],
+      "response": "<sub_c>stations:latitude</sub_c>\n<sub_c>stations:longitude</sub_c>\n<sub_c>stations:city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average latitude and longitude in San Jose?",
+      "concepts": [
+        "city:latitude",
+        "city:longitude"
+      ],
+      "response": "<sub_c>city:latitude</sub_c>\n<sub_c>city:longitude</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the average latitude and longitude values for the area of San Jose?",
+      "concepts": [
+        "area:latitude",
+        "area:longitude"
+      ],
+      "response": "<sub_c>area:latitude</sub_c>\n<sub_c>area:longitude</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many stations does Mountain View city has?",
+      "concepts": [
+        "stations",
+        "city"
+      ],
+      "response": "<sub_c>stations</sub_c>\n<sub_c>city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many stations are contained within Mountain View city?",
+      "concepts": [
+        "stations:count",
+        "city:name"
+      ],
+      "response": "<sub_c>stations:count</sub_c>\n<sub_c>city:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many stations are in Mountain View?",
+      "concepts": [
+        "stations:city"
+      ],
+      "response": "<sub_c>stations:city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total count of stations located in Mountain View?",
+      "concepts": [
+        "stations:count",
+        "station:city"
+      ],
+      "response": "<sub_c>stations:count</sub_c>\n<sub_c>station:city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the ids of stations that are located in San Francisco and have average bike availability above 10.",
+      "concepts": [
+        "station:id",
+        "station:city",
+        "station:average bike availability"
+      ],
+      "response": "<sub_c>station:id</sub_c>\n<sub_c>station:city</sub_c>\n<sub_c>station:average bike availability</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the IDs of stations that are positioned in San Francisco and whose average bike availability is greater than 10.",
+      "concepts": [
+        "station:id",
+        "station:city",
+        "station:average bike availability"
+      ],
+      "response": "<sub_c>station:id</sub_c>\n<sub_c>station:city</sub_c>\n<sub_c>station:average bike availability</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the ids of the stations in San Francisco that normally have more than 10 bikes available?",
+      "concepts": [
+        "stations:id",
+        "stations:city",
+        "stations:bikes available"
+      ],
+      "response": "<sub_c>stations:id</sub_c>\n<sub_c>stations:city</sub_c>\n<sub_c>stations:bikes available</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve the station IDs for San Francisco locations that typically have more than 10 bikes available.",
+      "concepts": [
+        "station:id",
+        "station:city",
+        "station:bikes available"
+      ],
+      "response": "<sub_c>station:id</sub_c>\n<sub_c>station:city</sub_c>\n<sub_c>station:bikes available</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of stations that are located in Palo Alto city but have never been the ending point of trips more than 100 times?",
+      "concepts": [
+        "station:name",
+        "station:city",
+        "station:ending trips count"
+      ],
+      "response": "<sub_c>station:name</sub_c>\n<sub_c>station:city</sub_c>\n<sub_c>station:ending trips count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the names of stations in Palo Alto city that have never been the destination for trips more than 100 times.",
+      "concepts": [
+        "stations:name",
+        "stations:city",
+        "stations:destination trips"
+      ],
+      "response": "<sub_c>stations:name</sub_c>\n<sub_c>stations:city</sub_c>\n<sub_c>stations:destination trips</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of the stations that are located in Palo Alto but have never been the ending point of the trips",
+      "concepts": [
+        "stations:name",
+        "stations:city",
+        "trips:end station"
+      ],
+      "response": "<sub_c>stations:name</sub_c>\n<sub_c>stations:city</sub_c>\n<sub_c>trips:end station</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the names of stations located in Palo Alto that have never served as the ending point of any trip.",
+      "concepts": [
+        "station:name",
+        "station:city",
+        "trip:end station"
+      ],
+      "response": "<sub_c>station:name</sub_c>\n<sub_c>station:city</sub_c>\n<sub_c>trip:end station</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show all allergies with type food.",
+      "concepts": [
+        "allergies:type"
+      ],
+      "response": "<sub_c>allergies:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Display every allergy whose type is food.",
+      "concepts": [
+        "allergy:type"
+      ],
+      "response": "<sub_c>allergy:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are all the different food allergies?",
+      "concepts": [
+        "food allergy:name"
+      ],
+      "response": "<sub_c>food allergy:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the full list of distinct food allergies.",
+      "concepts": [
+        "food allergies"
+      ],
+      "response": "<sub_c>food allergies</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many allergies have type animal?",
+      "concepts": [
+        "allergies:type"
+      ],
+      "response": "<sub_c>allergies:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of allergies that have the type animal?",
+      "concepts": [
+        "allergies:type",
+        "count"
+      ],
+      "response": "<sub_c>allergies:type</sub_c>\n<sub_c>count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many animal type allergies exist?",
+      "concepts": [
+        "allergies:animal type"
+      ],
+      "response": "<sub_c>allergies:animal type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many allergies are of the animal type?",
+      "concepts": [
+        "allergies:type"
+      ],
+      "response": "<sub_c>allergies:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many students have a food allergy?",
+      "concepts": [
+        "students:food allergy"
+      ],
+      "response": "<sub_c>students:food allergy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What number of students possess a food allergy?",
+      "concepts": [
+        "students:food allergy"
+      ],
+      "response": "<sub_c>students:food allergy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many students are affected by food related allergies?",
+      "concepts": [
+        "students:food related allergies"
+      ],
+      "response": "<sub_c>students:food related allergies</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many students are impacted by allergies of the food type?",
+      "concepts": [
+        "students:allergies",
+        "food type"
+      ],
+      "response": "<sub_c>students:allergies</sub_c>\n<sub_c>food type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the first and last name of the students who do not have any food type allergy.",
+      "concepts": [
+        "students:first name",
+        "students:last name",
+        "students:food type allergy"
+      ],
+      "response": "<sub_c>students:first name</sub_c>\n<sub_c>students:last name</sub_c>\n<sub_c>students:food type allergy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the first and last names of students who lack a food‑type allergy.",
+      "concepts": [
+        "students:first name",
+        "students:last name",
+        "students:allergy"
+      ],
+      "response": "<sub_c>students:first name</sub_c>\n<sub_c>students:last name</sub_c>\n<sub_c>students:allergy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the full name of each student who is not allergic to any type of food.",
+      "concepts": [
+        "students:full name",
+        "students:allergy",
+        "food"
+      ],
+      "response": "<sub_c>students:full name</sub_c>\n<sub_c>students:allergy</sub_c>\n<sub_c>food</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the full name of each student who has no food allergy.",
+      "concepts": [
+        "students:full name",
+        "students:food allergy"
+      ],
+      "response": "<sub_c>students:full name</sub_c>\n<sub_c>students:food allergy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the number of male (sex is 'M') students who have some food type allery.",
+      "concepts": [
+        "students:sex",
+        "students:food allergy"
+      ],
+      "response": "<sub_c>students:sex</sub_c>\n<sub_c>students:food allergy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of students whose sex equals 'M' and who have an allergy to any food type?",
+      "concepts": [
+        "students:sex",
+        "students:allergy",
+        "food type"
+      ],
+      "response": "<sub_c>students:sex</sub_c>\n<sub_c>students:allergy</sub_c>\n<sub_c>food type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many male students (sex is 'M') are allergic to any type of food?",
+      "concepts": [
+        "students:sex",
+        "students:allergy"
+      ],
+      "response": "<sub_c>students:sex</sub_c>\n<sub_c>students:allergy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the total number of male (sex = 'M') students that are allergic to at least one kind of food.",
+      "concepts": [
+        "students:sex",
+        "students:allergy"
+      ],
+      "response": "<sub_c>students:sex</sub_c>\n<sub_c>students:allergy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List total amount of  invoice from Chicago, IL.",
+      "concepts": [
+        "invoice:amount",
+        "invoice:city",
+        "invoice:state"
+      ],
+      "response": "<sub_c>invoice:amount</sub_c>\n<sub_c>invoice:city</sub_c>\n<sub_c>invoice:state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the aggregate amount of all invoices that originate from Chicago, IL?",
+      "concepts": [
+        "invoices:amount",
+        "invoices:city",
+        "invoices:state"
+      ],
+      "response": "<sub_c>invoices:amount</sub_c>\n<sub_c>invoices:city</sub_c>\n<sub_c>invoices:state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the total amount of money in the invoices billed from Chicago, Illinois?",
+      "concepts": [
+        "invoices:total amount",
+        "invoices:city",
+        "invoices:state"
+      ],
+      "response": "<sub_c>invoices:total amount</sub_c>\n<sub_c>invoices:city</sub_c>\n<sub_c>invoices:state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Calculate the total monetary value of the invoices billed in Chicago, Illinois.",
+      "concepts": [
+        "invoices:total amount",
+        "city",
+        "state"
+      ],
+      "response": "<sub_c>invoices:total amount</sub_c>\n<sub_c>city</sub_c>\n<sub_c>state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the number of invoices from Chicago, IL.",
+      "concepts": [
+        "invoices:city",
+        "invoices:state"
+      ],
+      "response": "<sub_c>invoices:city</sub_c>\n<sub_c>invoices:state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many invoices have Chicago, IL listed as their billing location?",
+      "concepts": [
+        "invoices:billing location"
+      ],
+      "response": "<sub_c>invoices:billing location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many invoices were billed from Chicago, IL?",
+      "concepts": [
+        "invoices:city",
+        "invoices:state"
+      ],
+      "response": "<sub_c>invoices:city</sub_c>\n<sub_c>invoices:state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the quantity of invoices that were billed from Chicago, IL?",
+      "concepts": [
+        "invoices:quantity",
+        "invoices:billed city",
+        "invoices:billed state"
+      ],
+      "response": "<sub_c>invoices:quantity</sub_c>\n<sub_c>invoices:billed city</sub_c>\n<sub_c>invoices:billed state</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the customer phone numbers under the policy \"Life Insurance\"?",
+      "concepts": [
+        "customers:phone number",
+        "policy:name"
+      ],
+      "response": "<sub_c>customers:phone number</sub_c>\n<sub_c>policy:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve the phone numbers of customers who are covered by the policy named \"Life Insurance\".",
+      "concepts": [
+        "customers:phone number",
+        "policy:name"
+      ],
+      "response": "<sub_c>customers:phone number</sub_c>\n<sub_c>policy:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the phone numbers of customers using the policy with the code \"Life Insurance\"?",
+      "concepts": [
+        "customers:phone number",
+        "policy:code"
+      ],
+      "response": "<sub_c>customers:phone number</sub_c>\n<sub_c>policy:code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the contact phone numbers for customers whose policy code is \"Life Insurance\".",
+      "concepts": [
+        "customers:contact phone number",
+        "customers:policy code"
+      ],
+      "response": "<sub_c>customers:contact phone number</sub_c>\n<sub_c>customers:policy code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show the draft pick numbers and draft classes of players whose positions are defenders.",
+      "concepts": [
+        "players:draft pick number",
+        "players:draft class",
+        "players:position"
+      ],
+      "response": "<sub_c>players:draft pick number</sub_c>\n<sub_c>players:draft class</sub_c>\n<sub_c>players:position</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which draft pick numbers and draft classes belong to players whose position is defender?",
+      "concepts": [
+        "players:position",
+        "players:draft pick number",
+        "players:draft class"
+      ],
+      "response": "<sub_c>players:position</sub_c>\n<sub_c>players:draft pick number</sub_c>\n<sub_c>players:draft class</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the draft pick numbers and draft classes for players who play the Defender position?",
+      "concepts": [
+        "players:position",
+        "players:draft pick number",
+        "players:draft class"
+      ],
+      "response": "<sub_c>players:position</sub_c>\n<sub_c>players:draft pick number</sub_c>\n<sub_c>players:draft class</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What draft pick numbers and draft classes correspond to players occupying the Defender position?",
+      "concepts": [
+        "players:position",
+        "players:draft pick number",
+        "players:draft class"
+      ],
+      "response": "<sub_c>players:position</sub_c>\n<sub_c>players:draft pick number</sub_c>\n<sub_c>players:draft class</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many distinct official languages are there among countries of players whose positions are defenders.",
+      "concepts": [
+        "players:position",
+        "players:country",
+        "country:official language"
+      ],
+      "response": "<sub_c>players:position</sub_c>\n<sub_c>players:country</sub_c>\n<sub_c>country:official language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many unique official languages are present among the countries of players whose position is defender?",
+      "concepts": [
+        "players:position",
+        "players:country",
+        "country:official language"
+      ],
+      "response": "<sub_c>players:position</sub_c>\n<sub_c>players:country</sub_c>\n<sub_c>country:official language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Count the number of different official languages corresponding to countries that players who play Defender are from.",
+      "concepts": [
+        "players:game",
+        "players:country",
+        "countries:official language"
+      ],
+      "response": "<sub_c>players:game</sub_c>\n<sub_c>players:country</sub_c>\n<sub_c>countries:official language</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of different official languages linked to the countries of players who play Defender?",
+      "concepts": [
+        "players:position",
+        "players:country",
+        "countries:official language",
+        "count"
+      ],
+      "response": "<sub_c>players:position</sub_c>\n<sub_c>players:country</sub_c>\n<sub_c>countries:official language</sub_c>\n<sub_c>count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average number of rooms of apartments with type code \"Studio\"?",
+      "concepts": [
+        "apartments:rooms",
+        "apartments:type code"
+      ],
+      "response": "<sub_c>apartments:rooms</sub_c>\n<sub_c>apartments:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average number of rooms for apartments with the type code \"Studio\"?",
+      "concepts": [
+        "apartments:rooms",
+        "apartments:type code"
+      ],
+      "response": "<sub_c>apartments:rooms</sub_c>\n<sub_c>apartments:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the average room count of the apartments that have the \"Studio\" type code.",
+      "concepts": [
+        "apartments:room count",
+        "apartments:type code"
+      ],
+      "response": "<sub_c>apartments:room count</sub_c>\n<sub_c>apartments:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What average room count do apartments with type code \"Studio\" have?",
+      "concepts": [
+        "apartments:room count",
+        "apartments:type code"
+      ],
+      "response": "<sub_c>apartments:room count</sub_c>\n<sub_c>apartments:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Return the apartment numbers of the apartments with type code \"Flat\".",
+      "concepts": [
+        "apartments:number",
+        "apartments:type code"
+      ],
+      "response": "<sub_c>apartments:number</sub_c>\n<sub_c>apartments:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the apartment numbers of apartments that have the type code \"Flat\"?",
+      "concepts": [
+        "apartment:number",
+        "apartment:type code"
+      ],
+      "response": "<sub_c>apartment:number</sub_c>\n<sub_c>apartment:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which apartments have type code \"Flat\"? Give me their apartment numbers.",
+      "concepts": [
+        "apartments:type code",
+        "apartments:apartment number"
+      ],
+      "response": "<sub_c>apartments:type code</sub_c>\n<sub_c>apartments:apartment number</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which apartments carry the type code \"Flat\", and what are their apartment numbers?",
+      "concepts": [
+        "apartments:type code",
+        "apartments:apartment number"
+      ],
+      "response": "<sub_c>apartments:type code</sub_c>\n<sub_c>apartments:apartment number</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the booking start and end dates of the apartments with type code \"Duplex\"?",
+      "concepts": [
+        "apartments:booking start date",
+        "apartments:booking end date",
+        "apartments:type code"
+      ],
+      "response": "<sub_c>apartments:booking start date</sub_c>\n<sub_c>apartments:booking end date</sub_c>\n<sub_c>apartments:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the start and end dates of bookings for apartments whose type code is \"Duplex\".",
+      "concepts": [
+        "bookings:start date",
+        "bookings:end date",
+        "apartments:type code"
+      ],
+      "response": "<sub_c>bookings:start date</sub_c>\n<sub_c>bookings:end date</sub_c>\n<sub_c>apartments:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Return the booking start date and end date for the apartments that have type code \"Duplex\".",
+      "concepts": [
+        "apartments:type code",
+        "booking:start date",
+        "booking:end date"
+      ],
+      "response": "<sub_c>apartments:type code</sub_c>\n<sub_c>booking:start date</sub_c>\n<sub_c>booking:end date</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List each apartment’s booking start date along with its end date when the apartment’s type code is \"Duplex\".",
+      "concepts": [
+        "apartment:booking start date",
+        "apartment:booking end date",
+        "apartment:type code"
+      ],
+      "response": "<sub_c>apartment:booking start date</sub_c>\n<sub_c>apartment:booking end date</sub_c>\n<sub_c>apartment:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many different courses offered by Physics department?",
+      "concepts": [
+        "courses:department"
+      ],
+      "response": "<sub_c>courses:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Determine how many distinct courses are offered by the Physics department.",
+      "concepts": [
+        "courses:department"
+      ],
+      "response": "<sub_c>courses:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Count the number of courses in the Physics department.",
+      "concepts": [
+        "courses:department"
+      ],
+      "response": "<sub_c>courses:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Calculate the total number of courses that belong to the Physics department.",
+      "concepts": [
+        "courses:department"
+      ],
+      "response": "<sub_c>courses:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the name of students who didn't take any course from Biology department.",
+      "concepts": [
+        "students:name",
+        "students:course",
+        "course:department"
+      ],
+      "response": "<sub_c>students:name</sub_c>\n<sub_c>students:course</sub_c>\n<sub_c>course:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the names of students who have not enrolled in any course offered by the Biology department.",
+      "concepts": [
+        "students:name",
+        "students:enrollment",
+        "course:department"
+      ],
+      "response": "<sub_c>students:name</sub_c>\n<sub_c>students:enrollment</sub_c>\n<sub_c>course:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of students who haven't taken any Biology courses?",
+      "concepts": [
+        "students:name",
+        "courses:subject"
+      ],
+      "response": "<sub_c>students:name</sub_c>\n<sub_c>courses:subject</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the names of students who have taken no courses from the Biology department.",
+      "concepts": [
+        "students:name",
+        "students:course",
+        "department:name"
+      ],
+      "response": "<sub_c>students:name</sub_c>\n<sub_c>students:course</sub_c>\n<sub_c>department:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the name of students who took some course offered by Statistics department.",
+      "concepts": [
+        "students:name",
+        "course:department"
+      ],
+      "response": "<sub_c>students:name</sub_c>\n<sub_c>course:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve the names of students who have taken at least one course provided by the Statistics department.",
+      "concepts": [
+        "students:name",
+        "students:course",
+        "course:department"
+      ],
+      "response": "<sub_c>students:name</sub_c>\n<sub_c>students:course</sub_c>\n<sub_c>course:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of students who have taken Statistics courses?",
+      "concepts": [
+        "students:name",
+        "students:course"
+      ],
+      "response": "<sub_c>students:name</sub_c>\n<sub_c>students:course</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of students who have completed courses from the Statistics department?",
+      "concepts": [
+        "students:name",
+        "courses:department",
+        "courses:completion status"
+      ],
+      "response": "<sub_c>students:name</sub_c>\n<sub_c>courses:department</sub_c>\n<sub_c>courses:completion status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the building, room number, semester and year of all courses offered by Psychology department sorted by course titles.",
+      "concepts": [
+        "courses:building",
+        "courses:room number",
+        "courses:semester",
+        "courses:year",
+        "courses:title",
+        "department:name"
+      ],
+      "response": "<sub_c>courses:building</sub_c>\n<sub_c>courses:room number</sub_c>\n<sub_c>courses:semester</sub_c>\n<sub_c>courses:year</sub_c>\n<sub_c>courses:title</sub_c>\n<sub_c>department:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the building, room number, semester, and year for every course offered by the Psychology department, sorted by course title?",
+      "concepts": [
+        "courses:building",
+        "courses:room number",
+        "courses:semester",
+        "courses:year",
+        "department:name",
+        "courses:title"
+      ],
+      "response": "<sub_c>courses:building</sub_c>\n<sub_c>courses:room number</sub_c>\n<sub_c>courses:semester</sub_c>\n<sub_c>courses:year</sub_c>\n<sub_c>department:name</sub_c>\n<sub_c>courses:title</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the building, room number, semester and year of courses in the Psychology department, sorted using course title?",
+      "concepts": [
+        "courses:building",
+        "courses:room number",
+        "courses:semester",
+        "courses:year",
+        "courses:department"
+      ],
+      "response": "<sub_c>courses:building</sub_c>\n<sub_c>courses:room number</sub_c>\n<sub_c>courses:semester</sub_c>\n<sub_c>courses:year</sub_c>\n<sub_c>courses:department</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the building, room number, semester, and year of the Psychology department's courses, sorted by course title?",
+      "concepts": [
+        "courses:building",
+        "courses:room number",
+        "courses:semester",
+        "courses:year",
+        "department:name",
+        "courses:title"
+      ],
+      "response": "<sub_c>courses:building</sub_c>\n<sub_c>courses:room number</sub_c>\n<sub_c>courses:semester</sub_c>\n<sub_c>courses:year</sub_c>\n<sub_c>department:name</sub_c>\n<sub_c>courses:title</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the names of the customers who have an deputy policy.",
+      "concepts": [
+        "customers:name",
+        "policy:deputy"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>policy:deputy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of customers who have a deputy policy?",
+      "concepts": [
+        "customers:name",
+        "customers:policy"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>customers:policy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which customers have an insurance policy with the type code \"Deputy\"? Give me the customer details.",
+      "concepts": [
+        "customers:insurance policy",
+        "insurance policy:type code",
+        "customers:detail"
+      ],
+      "response": "<sub_c>customers:insurance policy</sub_c>\n<sub_c>insurance policy:type code</sub_c>\n<sub_c>customers:detail</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which customers have an insurance policy with the type code \"Deputy\", and what are their details?",
+      "concepts": [
+        "customers:insurance policy",
+        "insurance policy:type code",
+        "customers:details"
+      ],
+      "response": "<sub_c>customers:insurance policy</sub_c>\n<sub_c>insurance policy:type code</sub_c>\n<sub_c>customers:details</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the names of customers who either have an deputy policy or uniformed policy.",
+      "concepts": [
+        "customers:name",
+        "customers:policy"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>customers:policy</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of customers who have either a deputy policy or a uniformed policy?",
+      "concepts": [
+        "customers:name",
+        "customers:policy",
+        "policy:type"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>customers:policy</sub_c>\n<sub_c>policy:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which customers have an insurance policy with the type code \"Deputy\" or \"Uniform\"? Return the customer details.",
+      "concepts": [
+        "customers",
+        "insurance policy:type code",
+        "customers:details"
+      ],
+      "response": "<sub_c>customers</sub_c>\n<sub_c>insurance policy:type code</sub_c>\n<sub_c>customers:details</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which customers have an insurance policy with the type code \"Deputy\" or \"Uniform\", and what are their details?",
+      "concepts": [
+        "customers:insurance policy",
+        "insurance policy:type code",
+        "customers:details"
+      ],
+      "response": "<sub_c>customers:insurance policy</sub_c>\n<sub_c>insurance policy:type code</sub_c>\n<sub_c>customers:details</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show the names and locations of institutions that are founded after 1990 and have the type \"Private\".",
+      "concepts": [
+        "institutions:name",
+        "institutions:location",
+        "institutions:founded",
+        "institutions:type"
+      ],
+      "response": "<sub_c>institutions:name</sub_c>\n<sub_c>institutions:location</sub_c>\n<sub_c>institutions:founded</sub_c>\n<sub_c>institutions:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names and locations of institutions founded after 1990 that are of type \"Private\"?",
+      "concepts": [
+        "institutions:name",
+        "institutions:location",
+        "institutions:founded",
+        "institutions:type"
+      ],
+      "response": "<sub_c>institutions:name</sub_c>\n<sub_c>institutions:location</sub_c>\n<sub_c>institutions:founded</sub_c>\n<sub_c>institutions:type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many documents have the status code done?",
+      "concepts": [
+        "documents:status code"
+      ],
+      "response": "<sub_c>documents:status code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many documents have a status code of done?",
+      "concepts": [
+        "documents:status code"
+      ],
+      "response": "<sub_c>documents:status code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the document ids for any documents with the status code done and the type code paper.",
+      "concepts": [
+        "document:id",
+        "document:status code",
+        "document:type code"
+      ],
+      "response": "<sub_c>document:id</sub_c>\n<sub_c>document:status code</sub_c>\n<sub_c>document:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the IDs of all documents whose status code is done and whose type code is paper.",
+      "concepts": [
+        "documents:id",
+        "documents:status code",
+        "documents:type code"
+      ],
+      "response": "<sub_c>documents:id</sub_c>\n<sub_c>documents:status code</sub_c>\n<sub_c>documents:type code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the document ids of documents with the status done and type Paper, which not shipped by the shipping agent named USPS.",
+      "concepts": [
+        "document:id",
+        "document:status",
+        "document:type",
+        "shipping agent:name",
+        "document:shipped"
+      ],
+      "response": "<sub_c>document:id</sub_c>\n<sub_c>document:status</sub_c>\n<sub_c>document:type</sub_c>\n<sub_c>shipping agent:name</sub_c>\n<sub_c>document:shipped</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the document IDs for documents that have status done and type Paper, and that are not shipped by the shipping agent called USPS.",
+      "concepts": [
+        "documents:id",
+        "documents:status",
+        "documents:type",
+        "shipping agent:name"
+      ],
+      "response": "<sub_c>documents:id</sub_c>\n<sub_c>documents:status</sub_c>\n<sub_c>documents:type</sub_c>\n<sub_c>shipping agent:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List document id of documents status is done and document type is Paper and the document is shipped by shipping agent named USPS.",
+      "concepts": [
+        "document:id",
+        "document:status",
+        "document:type",
+        "shipping agent:name"
+      ],
+      "response": "<sub_c>document:id</sub_c>\n<sub_c>document:status</sub_c>\n<sub_c>document:type</sub_c>\n<sub_c>shipping agent:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve the document ID for each document whose status is done, whose type is Paper, and that is shipped by the shipping agent named USPS.",
+      "concepts": [
+        "document:id",
+        "document:status",
+        "document:type",
+        "shipping agent:name"
+      ],
+      "response": "<sub_c>document:id</sub_c>\n<sub_c>document:status</sub_c>\n<sub_c>document:type</sub_c>\n<sub_c>shipping agent:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many drivers participated in the race Australian Grand Prix held in 2009?",
+      "concepts": [
+        "drivers:count",
+        "race:name",
+        "race:year"
+      ],
+      "response": "<sub_c>drivers:count</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the number of drivers who took part in the 2009 Australian Grand Prix race?",
+      "concepts": [
+        "drivers:count",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>drivers:count</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many drivers were in the Australian Grand Prix held in 2009?",
+      "concepts": [
+        "drivers",
+        "grand prix",
+        "year"
+      ],
+      "response": "<sub_c>drivers</sub_c>\n<sub_c>grand prix</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many drivers competed in the Australian Grand Prix that took place in 2009?",
+      "concepts": [
+        "drivers:count",
+        "race:name",
+        "year"
+      ],
+      "response": "<sub_c>drivers:count</sub_c>\n<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average fastest lap speed in race named 'Monaco Grand Prix' in 2008 ?",
+      "concepts": [
+        "race:name",
+        "race:year",
+        "lap:speed"
+      ],
+      "response": "<sub_c>race:name</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>lap:speed</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Calculate the average fastest lap speed for the race titled 'Monaco Grand Prix' in 2008?",
+      "concepts": [
+        "race:title",
+        "race:year",
+        "race:fastest lap speed"
+      ],
+      "response": "<sub_c>race:title</sub_c>\n<sub_c>race:year</sub_c>\n<sub_c>race:fastest lap speed</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average fastest lap speed for the Monaco Grand Prix in 2008?",
+      "concepts": [
+        "grand prix:fastest lap speed",
+        "year"
+      ],
+      "response": "<sub_c>grand prix:fastest lap speed</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What average fastest lap speed was recorded for the Monaco Grand Prix in 2008?",
+      "concepts": [
+        "grand prix:name",
+        "lap:speed",
+        "year"
+      ],
+      "response": "<sub_c>grand prix:name</sub_c>\n<sub_c>lap:speed</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the maximum fastest lap speed in race named 'Monaco Grand Prix' in 2008 ?",
+      "concepts": [
+        "race:name",
+        "race:lap speed",
+        "year"
+      ],
+      "response": "<sub_c>race:name</sub_c>\n<sub_c>race:lap speed</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Determine the maximum fastest lap speed for the race called 'Monaco Grand Prix' in 2008?",
+      "concepts": [
+        "race:name",
+        "year",
+        "race:fastest lap speed"
+      ],
+      "response": "<sub_c>race:name</sub_c>\n<sub_c>year</sub_c>\n<sub_c>race:fastest lap speed</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the maximum fastest lap speed in the Monaco Grand Prix in 2008?",
+      "concepts": [
+        "grand prix:name",
+        "grand prix:year",
+        "lap:speed"
+      ],
+      "response": "<sub_c>grand prix:name</sub_c>\n<sub_c>grand prix:year</sub_c>\n<sub_c>lap:speed</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the highest recorded fastest lap speed for the 2008 Monaco Grand Prix?",
+      "concepts": [
+        "Grand Prix:name",
+        "race:fastest lap speed",
+        "year"
+      ],
+      "response": "<sub_c>Grand Prix:name</sub_c>\n<sub_c>race:fastest lap speed</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the register ids of electoral registries that have the cross reference source system code 'Electoral' or 'Tax'?",
+      "concepts": [
+        "electoral registries:register id",
+        "electoral registries:cross reference source system code"
+      ],
+      "response": "<sub_c>electoral registries:register id</sub_c>\n<sub_c>electoral registries:cross reference source system code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which register IDs belong to electoral registries whose cross reference source system code is either 'Electoral' or 'Tax'?",
+      "concepts": [
+        "register:id",
+        "electoral registries:cross reference source system code"
+      ],
+      "response": "<sub_c>register:id</sub_c>\n<sub_c>electoral registries:cross reference source system code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the names and emails of customers who payed by Visa card.",
+      "concepts": [
+        "customers:name",
+        "customers:email",
+        "customers:card type"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>customers:email</sub_c>\n<sub_c>customers:card type</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names and email addresses of customers who paid with a Visa card?",
+      "concepts": [
+        "customers:name",
+        "customers:email",
+        "customers:payment method"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>customers:email</sub_c>\n<sub_c>customers:payment method</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the id and last name of the teacher that has the most detentions with detention type code \"AFTER\"?",
+      "concepts": [
+        "teacher:id",
+        "teacher:last name",
+        "detention:type code",
+        "detention:count"
+      ],
+      "response": "<sub_c>teacher:id</sub_c>\n<sub_c>teacher:last name</sub_c>\n<sub_c>detention:type code</sub_c>\n<sub_c>detention:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which ID and last name belong to the teacher who has the most detentions with detention type code \"AFTER\"?",
+      "concepts": [
+        "teacher:id",
+        "teacher:last name",
+        "detention:type code",
+        "detention:count"
+      ],
+      "response": "<sub_c>teacher:id</sub_c>\n<sub_c>teacher:last name</sub_c>\n<sub_c>detention:type code</sub_c>\n<sub_c>detention:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the first name of all employees with job code PROF ordered by their date of birth.",
+      "concepts": [
+        "employees:first name",
+        "employees:job code",
+        "employees:date of birth"
+      ],
+      "response": "<sub_c>employees:first name</sub_c>\n<sub_c>employees:job code</sub_c>\n<sub_c>employees:date of birth</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of all employees with job code PROF, ordered by their date of birth?",
+      "concepts": [
+        "employees:first name",
+        "employees:job code",
+        "employees:date of birth"
+      ],
+      "response": "<sub_c>employees:first name</sub_c>\n<sub_c>employees:job code</sub_c>\n<sub_c>employees:date of birth</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of all employees that are professors ordered by date of birth?",
+      "concepts": [
+        "employees:first name",
+        "employees:date of birth",
+        "professor"
+      ],
+      "response": "<sub_c>employees:first name</sub_c>\n<sub_c>employees:date of birth</sub_c>\n<sub_c>professor</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of employees who are professors, ordered by date of birth?",
+      "concepts": [
+        "employees:first name",
+        "employees:role",
+        "employees:date of birth"
+      ],
+      "response": "<sub_c>employees:first name</sub_c>\n<sub_c>employees:role</sub_c>\n<sub_c>employees:date of birth</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of the professors who do not teach a class.",
+      "concepts": [
+        "professors:first name",
+        "professors:class"
+      ],
+      "response": "<sub_c>professors:first name</sub_c>\n<sub_c>professors:class</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of professors who do not teach any class?",
+      "concepts": [
+        "professors:first name",
+        "professors:class"
+      ],
+      "response": "<sub_c>professors:first name</sub_c>\n<sub_c>professors:class</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of all professors not teaching any classes?",
+      "concepts": [
+        "professors:first name",
+        "professors:teaching status"
+      ],
+      "response": "<sub_c>professors:first name</sub_c>\n<sub_c>professors:teaching status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of every professor that teaches no classes?",
+      "concepts": [
+        "professor:first name",
+        "professor:class count"
+      ],
+      "response": "<sub_c>professor:first name</sub_c>\n<sub_c>professor:class count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is average salary of the players in the team named 'Boston Red Stockings' ?",
+      "concepts": [
+        "players:salary",
+        "team:name"
+      ],
+      "response": "<sub_c>players:salary</sub_c>\n<sub_c>team:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average salary for players belonging to the team called 'Boston Red Stockings'?",
+      "concepts": [
+        "players:salary",
+        "team:name"
+      ],
+      "response": "<sub_c>players:salary</sub_c>\n<sub_c>team:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Compute the average salary of the players in the team called 'Boston Red Stockings'.",
+      "concepts": [
+        "players:salary",
+        "team:name"
+      ],
+      "response": "<sub_c>players:salary</sub_c>\n<sub_c>team:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average salary of all players on the team 'Boston Red Stockings'?",
+      "concepts": [
+        "players:salary",
+        "team:name"
+      ],
+      "response": "<sub_c>players:salary</sub_c>\n<sub_c>team:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the maximum scores of the team Boston Red Stockings when the team won in postseason?",
+      "concepts": [
+        "team:name",
+        "team:score",
+        "team:postseason",
+        "team:win"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>team:score</sub_c>\n<sub_c>team:postseason</sub_c>\n<sub_c>team:win</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the highest scores that Boston Red Stockings achieved in postseason games they won?",
+      "concepts": [
+        "team:name",
+        "game:postseason",
+        "game:score",
+        "game:result"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>game:postseason</sub_c>\n<sub_c>game:score</sub_c>\n<sub_c>game:result</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the maximum scores the team Boston Red Stockings got when the team won in postseason?",
+      "concepts": [
+        "team:name",
+        "team:score",
+        "postseason",
+        "game:result"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>team:score</sub_c>\n<sub_c>postseason</sub_c>\n<sub_c>game:result</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What were the top scores recorded by Boston Red Stockings in postseason victories?",
+      "concepts": [
+        "team:name",
+        "game:score",
+        "game:postseason",
+        "game:result"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>game:score</sub_c>\n<sub_c>game:postseason</sub_c>\n<sub_c>game:result</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many times did Boston Red Stockings lose in 2009 postseason?",
+      "concepts": [
+        "team:losses",
+        "year",
+        "postseason"
+      ],
+      "response": "<sub_c>team:losses</sub_c>\n<sub_c>year</sub_c>\n<sub_c>postseason</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many postseason losses did Boston Red Stockings have in 2009?",
+      "concepts": [
+        "team:postseason losses",
+        "year"
+      ],
+      "response": "<sub_c>team:postseason losses</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Count the number of times the team \"Boston Red Stockings\" lost in 2009 postseason.",
+      "concepts": [
+        "team:losses",
+        "year",
+        "postseason"
+      ],
+      "response": "<sub_c>team:losses</sub_c>\n<sub_c>year</sub_c>\n<sub_c>postseason</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many times did Boston Red Stockings lose during the 2009 postseason?",
+      "concepts": [
+        "team:name",
+        "year",
+        "postseason",
+        "team:losses"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>year</sub_c>\n<sub_c>postseason</sub_c>\n<sub_c>team:losses</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the number of wins the team Boston Red Stockings got in the postseasons each year in history?",
+      "concepts": [
+        "team:wins",
+        "postseason",
+        "year"
+      ],
+      "response": "<sub_c>team:wins</sub_c>\n<sub_c>postseason</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the yearly count of postseason wins for Boston Red Stockings throughout history?",
+      "concepts": [
+        "team:name",
+        "postseason:wins",
+        "year"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>postseason:wins</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For each year, return the year and the number of times the team Boston Red Stockings won in the postseasons.",
+      "concepts": [
+        "team:name",
+        "year",
+        "team:postseason wins"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>year</sub_c>\n<sub_c>team:postseason wins</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For each year, what is the number of postseason victories earned by Boston Red Stockings?",
+      "concepts": [
+        "year",
+        "team:name",
+        "postseason:victories"
+      ],
+      "response": "<sub_c>year</sub_c>\n<sub_c>team:name</sub_c>\n<sub_c>postseason:victories</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total number of postseason games that team Boston Red Stockings participated in?",
+      "concepts": [
+        "team:name",
+        "postseason games:count"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>postseason games:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many postseason games did the Boston Red Stockings team take part in in total?",
+      "concepts": [
+        "team:name",
+        "games:postseason"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>games:postseason</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many times in total did the team Boston Red Stockings participate in postseason games?",
+      "concepts": [
+        "team:name",
+        "team:postseason games"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>team:postseason games</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What total number of postseason game participations does the Boston Red Stockings team have?",
+      "concepts": [
+        "team:name",
+        "team:postseason game participations"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>team:postseason game participations</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total salary paid by team Boston Red Stockings in 2010?",
+      "concepts": [
+        "team:salary",
+        "year"
+      ],
+      "response": "<sub_c>team:salary</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How much salary did the Boston Red Stockings team pay in the year 2010?",
+      "concepts": [
+        "team:salary",
+        "team:name",
+        "year"
+      ],
+      "response": "<sub_c>team:salary</sub_c>\n<sub_c>team:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total salary expenses of team Boston Red Stockings in 2010?",
+      "concepts": [
+        "team:salary expenses",
+        "team:name",
+        "year"
+      ],
+      "response": "<sub_c>team:salary expenses</sub_c>\n<sub_c>team:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What amount of salary expenses were incurred by the Boston Red Stockings team during 2010?",
+      "concepts": [
+        "team:salary expenses",
+        "year"
+      ],
+      "response": "<sub_c>team:salary expenses</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many players were in the team Boston Red Stockings in 2000?",
+      "concepts": [
+        "team:name",
+        "team:players",
+        "year"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>team:players</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many players comprised the Boston Red Stockings team in 2000?",
+      "concepts": [
+        "team:name",
+        "team:player count",
+        "year"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>team:player count</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many players did Boston Red Stockings have in 2000?",
+      "concepts": [
+        "team:players",
+        "year"
+      ],
+      "response": "<sub_c>team:players</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In 2000, what was the number of players on the Boston Red Stockings?",
+      "concepts": [
+        "team:name",
+        "year",
+        "team:player count"
+      ],
+      "response": "<sub_c>team:name</sub_c>\n<sub_c>year</sub_c>\n<sub_c>team:player count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List players' first name and last name who received salary from team Washington Nationals in both 2005 and 2007.",
+      "concepts": [
+        "players:first name",
+        "players:last name",
+        "players:salary",
+        "players:team",
+        "team:name",
+        "year"
+      ],
+      "response": "<sub_c>players:first name</sub_c>\n<sub_c>players:last name</sub_c>\n<sub_c>players:salary</sub_c>\n<sub_c>players:team</sub_c>\n<sub_c>team:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the first and last names of players who were paid by the Washington Nationals in both 2005 and 2007?",
+      "concepts": [
+        "players:first name",
+        "players:last name",
+        "team:name",
+        "year"
+      ],
+      "response": "<sub_c>players:first name</sub_c>\n<sub_c>players:last name</sub_c>\n<sub_c>team:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first name and last name of the players who were paid salary by team Washington Nationals in both 2005 and 2007?",
+      "concepts": [
+        "players:first name",
+        "players:last name",
+        "players:salary",
+        "team:name",
+        "year"
+      ],
+      "response": "<sub_c>players:first name</sub_c>\n<sub_c>players:last name</sub_c>\n<sub_c>players:salary</sub_c>\n<sub_c>team:name</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the first and last names of the Washington Nationals players who received salary in both 2005 and 2007?",
+      "concepts": [
+        "players:first name",
+        "players:last name",
+        "players:team",
+        "players:salary",
+        "year"
+      ],
+      "response": "<sub_c>players:first name</sub_c>\n<sub_c>players:last name</sub_c>\n<sub_c>players:team</sub_c>\n<sub_c>players:salary</sub_c>\n<sub_c>year</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the average prominence of the mountains in country 'Morocco'?",
+      "concepts": [
+        "mountains:prominence",
+        "mountains:country"
+      ],
+      "response": "<sub_c>mountains:prominence</sub_c>\n<sub_c>mountains:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Calculate the average prominence for mountains located in the country 'Morocco'.",
+      "concepts": [
+        "mountains:prominence",
+        "mountains:country"
+      ],
+      "response": "<sub_c>mountains:prominence</sub_c>\n<sub_c>mountains:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many distinct kinds of camera lenses are used to take photos of mountains in the country 'Ethiopia'?",
+      "concepts": [
+        "camera lens:kind",
+        "photo:subject",
+        "mountain",
+        "country"
+      ],
+      "response": "<sub_c>camera lens:kind</sub_c>\n<sub_c>photo:subject</sub_c>\n<sub_c>mountain</sub_c>\n<sub_c>country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Determine the count of unique camera lens types employed in photographing mountains within the country 'Ethiopia'.",
+      "concepts": [
+        "camera:lens type",
+        "mountain:country"
+      ],
+      "response": "<sub_c>camera:lens type</sub_c>\n<sub_c>mountain:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the names of the channels that are broadcast in the morning.",
+      "concepts": [
+        "channels:name",
+        "channels:broadcast time"
+      ],
+      "response": "<sub_c>channels:name</sub_c>\n<sub_c>channels:broadcast time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the channel names that have broadcasts scheduled for the morning.",
+      "concepts": [
+        "channel:name",
+        "broadcast:time"
+      ],
+      "response": "<sub_c>channel:name</sub_c>\n<sub_c>broadcast:time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which channels are broadcast in the morning? Give me the channel names.",
+      "concepts": [
+        "channel:broadcast time",
+        "channel:name"
+      ],
+      "response": "<sub_c>channel:broadcast time</sub_c>\n<sub_c>channel:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the names of channels that are aired during the morning.",
+      "concepts": [
+        "channel:name",
+        "channel:airtime"
+      ],
+      "response": "<sub_c>channel:name</sub_c>\n<sub_c>channel:airtime</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "find the number of different programs that are broadcast during night time.",
+      "concepts": [
+        "program:name",
+        "program:broadcast time"
+      ],
+      "response": "<sub_c>program:name</sub_c>\n<sub_c>program:broadcast time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total count of distinct programs aired at night time?",
+      "concepts": [
+        "program:id",
+        "program:airtime",
+        "night"
+      ],
+      "response": "<sub_c>program:id</sub_c>\n<sub_c>program:airtime</sub_c>\n<sub_c>night</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many distinct programs are broadcast at \"Night\" time?",
+      "concepts": [
+        "programs",
+        "program:time"
+      ],
+      "response": "<sub_c>programs</sub_c>\n<sub_c>program:time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the number of unique programs that are broadcast during \"Night\" time.",
+      "concepts": [
+        "program:id",
+        "program:broadcast time"
+      ],
+      "response": "<sub_c>program:id</sub_c>\n<sub_c>program:broadcast time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the names of programs that are never broadcasted in the morning.",
+      "concepts": [
+        "program:name",
+        "program:broadcast time"
+      ],
+      "response": "<sub_c>program:name</sub_c>\n<sub_c>program:broadcast time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the program names that have no morning broadcasts.",
+      "concepts": [
+        "program:name",
+        "broadcast:time"
+      ],
+      "response": "<sub_c>program:name</sub_c>\n<sub_c>broadcast:time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which programs are never broadcasted in the morning? Give me the names of the programs.",
+      "concepts": [
+        "programs:name",
+        "programs:broadcast time"
+      ],
+      "response": "<sub_c>programs:name</sub_c>\n<sub_c>programs:broadcast time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the names of programs that are never aired in the morning.",
+      "concepts": [
+        "programs:name",
+        "programs:airing time"
+      ],
+      "response": "<sub_c>programs:name</sub_c>\n<sub_c>programs:airing time</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which Payments were processed with Visa? List the payment Id, the date and the amount.",
+      "concepts": [
+        "payments:card type",
+        "payments:id",
+        "payments:date",
+        "payments:amount"
+      ],
+      "response": "<sub_c>payments:card type</sub_c>\n<sub_c>payments:id</sub_c>\n<sub_c>payments:date</sub_c>\n<sub_c>payments:amount</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the payment Id, date, and amount for Payments that were processed using Visa?",
+      "concepts": [
+        "payments:id",
+        "payments:date",
+        "payments:amount",
+        "payments:method"
+      ],
+      "response": "<sub_c>payments:id</sub_c>\n<sub_c>payments:date</sub_c>\n<sub_c>payments:amount</sub_c>\n<sub_c>payments:method</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give me the payment Id, the date and the amount for all the payments processed with Visa.",
+      "concepts": [
+        "payments:id",
+        "payments:date",
+        "payments:amount",
+        "payments:method"
+      ],
+      "response": "<sub_c>payments:id</sub_c>\n<sub_c>payments:date</sub_c>\n<sub_c>payments:amount</sub_c>\n<sub_c>payments:method</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the payment Id, date, and amount of every payment processed with Visa?",
+      "concepts": [
+        "payment:id",
+        "payment:date",
+        "payment:amount",
+        "payment:method"
+      ],
+      "response": "<sub_c>payment:id</sub_c>\n<sub_c>payment:date</sub_c>\n<sub_c>payment:amount</sub_c>\n<sub_c>payment:method</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show the names of customers having an order with shipping method FedEx and order status Paid.",
+      "concepts": [
+        "customers:name",
+        "order:shipping method",
+        "order:status"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>order:shipping method</sub_c>\n<sub_c>order:status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve the names of customers who have an order whose shipping method is FedEx and whose order status is Paid?",
+      "concepts": [
+        "customers:name",
+        "orders:shipping method",
+        "orders:status"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>orders:shipping method</sub_c>\n<sub_c>orders:status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the rooms of faculties with rank professor who live in building NEB.",
+      "concepts": [
+        "faculties:room",
+        "faculties:rank",
+        "faculties:building"
+      ],
+      "response": "<sub_c>faculties:room</sub_c>\n<sub_c>faculties:rank</sub_c>\n<sub_c>faculties:building</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which rooms belong to faculty members with rank professor who reside in building NEB?",
+      "concepts": [
+        "rooms",
+        "faculty:rank",
+        "faculty:building"
+      ],
+      "response": "<sub_c>rooms</sub_c>\n<sub_c>faculty:rank</sub_c>\n<sub_c>faculty:building</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the rooms for members of the faculty who are professors and who live in building NEB?",
+      "concepts": [
+        "faculty:room",
+        "faculty:role",
+        "faculty:building"
+      ],
+      "response": "<sub_c>faculty:room</sub_c>\n<sub_c>faculty:role</sub_c>\n<sub_c>faculty:building</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the rooms assigned to faculty members who are professors and live in building NEB?",
+      "concepts": [
+        "faculty:room",
+        "faculty:position",
+        "faculty:building"
+      ],
+      "response": "<sub_c>faculty:room</sub_c>\n<sub_c>faculty:position</sub_c>\n<sub_c>faculty:building</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the first names of faculties of rank Professor in alphabetic order.",
+      "concepts": [
+        "faculty:first name",
+        "faculty:rank"
+      ],
+      "response": "<sub_c>faculty:first name</sub_c>\n<sub_c>faculty:rank</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the first names of faculty members holding the rank Professor, ordered alphabetically?",
+      "concepts": [
+        "faculty:first name",
+        "faculty:rank"
+      ],
+      "response": "<sub_c>faculty:first name</sub_c>\n<sub_c>faculty:rank</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names for all faculty professors, ordered by first name?",
+      "concepts": [
+        "faculty:professor",
+        "professor:first name"
+      ],
+      "response": "<sub_c>faculty:professor</sub_c>\n<sub_c>professor:first name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of all faculty professors, sorted by first name?",
+      "concepts": [
+        "faculty:first name"
+      ],
+      "response": "<sub_c>faculty:first name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the staff ids and genders of all staffs whose job title is Department Manager?",
+      "concepts": [
+        "staff:id",
+        "staff:gender",
+        "staff:job title"
+      ],
+      "response": "<sub_c>staff:id</sub_c>\n<sub_c>staff:gender</sub_c>\n<sub_c>staff:job title</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What staff ids and genders correspond to staff whose job title is Department Manager?",
+      "concepts": [
+        "staff:id",
+        "staff:gender",
+        "staff:job title"
+      ],
+      "response": "<sub_c>staff:id</sub_c>\n<sub_c>staff:gender</sub_c>\n<sub_c>staff:job title</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Return the staff ids and genders for any staff with the title Department Manager.",
+      "concepts": [
+        "staff:id",
+        "staff:gender",
+        "staff:title"
+      ],
+      "response": "<sub_c>staff:id</sub_c>\n<sub_c>staff:gender</sub_c>\n<sub_c>staff:title</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which staff members have the title Department Manager, and what are their staff ids and genders?",
+      "concepts": [
+        "staff:title",
+        "staff:id",
+        "staff:gender"
+      ],
+      "response": "<sub_c>staff:title</sub_c>\n<sub_c>staff:id</sub_c>\n<sub_c>staff:gender</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the name and gender of the staff who has been assigned the job of Sales Person but never Clerical Staff.",
+      "concepts": [
+        "staff:name",
+        "staff:gender",
+        "staff:job"
+      ],
+      "response": "<sub_c>staff:name</sub_c>\n<sub_c>staff:gender</sub_c>\n<sub_c>staff:job</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the name and gender of staff members who have been assigned the job Sales Person but have never been assigned the job Clerical Staff?",
+      "concepts": [
+        "staff:name",
+        "staff:gender",
+        "staff:job"
+      ],
+      "response": "<sub_c>staff:name</sub_c>\n<sub_c>staff:gender</sub_c>\n<sub_c>staff:job</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names and genders of staff who have held the title Sales Person, but never Clerical Staff?",
+      "concepts": [
+        "staff:name",
+        "staff:gender",
+        "staff:title"
+      ],
+      "response": "<sub_c>staff:name</sub_c>\n<sub_c>staff:gender</sub_c>\n<sub_c>staff:title</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the names and genders of staff members who have held the title Sales Person yet have never held the title Clerical Staff.",
+      "concepts": [
+        "staff:name",
+        "staff:gender",
+        "staff:title"
+      ],
+      "response": "<sub_c>staff:name</sub_c>\n<sub_c>staff:gender</sub_c>\n<sub_c>staff:title</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average quantities ordered with payment method code \"MasterCard\" on invoices?",
+      "concepts": [
+        "invoices:quantity ordered",
+        "invoices:payment method code"
+      ],
+      "response": "<sub_c>invoices:quantity ordered</sub_c>\n<sub_c>invoices:payment method code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average of the quantities ordered on invoices where the payment method code is \"MasterCard\"?",
+      "concepts": [
+        "invoices:quantity ordered",
+        "invoices:payment method code"
+      ],
+      "response": "<sub_c>invoices:quantity ordered</sub_c>\n<sub_c>invoices:payment method code</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Check the invoices record and compute the average quantities ordered with the payment method \"MasterCard\".",
+      "concepts": [
+        "invoices:quantity ordered",
+        "invoices:payment method"
+      ],
+      "response": "<sub_c>invoices:quantity ordered</sub_c>\n<sub_c>invoices:payment method</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "From the invoices records, what is the average of quantities ordered when the payment method is \"MasterCard\"?",
+      "concepts": [
+        "invoices:quantity ordered",
+        "invoices:payment method"
+      ],
+      "response": "<sub_c>invoices:quantity ordered</sub_c>\n<sub_c>invoices:payment method</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of products with category \"Spices\"?",
+      "concepts": [
+        "products:name",
+        "products:category"
+      ],
+      "response": "<sub_c>products:name</sub_c>\n<sub_c>products:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the product names that are classified under the category \"Spices\".",
+      "concepts": [
+        "product:name",
+        "product:category"
+      ],
+      "response": "<sub_c>product:name</sub_c>\n<sub_c>product:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Return the names of products in the category 'Spices'.",
+      "concepts": [
+        "products:name",
+        "products:category"
+      ],
+      "response": "<sub_c>products:name</sub_c>\n<sub_c>products:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What product names are found in the category 'Spices'?",
+      "concepts": [
+        "product:name",
+        "category"
+      ],
+      "response": "<sub_c>product:name</sub_c>\n<sub_c>category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the names, color descriptions and product descriptions of products with category \"Herbs\".",
+      "concepts": [
+        "products:name",
+        "products:color description",
+        "products:description",
+        "products:category"
+      ],
+      "response": "<sub_c>products:name</sub_c>\n<sub_c>products:color description</sub_c>\n<sub_c>products:description</sub_c>\n<sub_c>products:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For products categorized as \"Herbs\", what are their names, color descriptions, and product descriptions?",
+      "concepts": [
+        "products:category",
+        "products:name",
+        "products:color description",
+        "products:product description"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<sub_c>products:name</sub_c>\n<sub_c>products:color description</sub_c>\n<sub_c>products:product description</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names, color descriptions, and product descriptions for products in the 'Herbs' category?",
+      "concepts": [
+        "products:name",
+        "products:color description",
+        "products:product description",
+        "products:category"
+      ],
+      "response": "<sub_c>products:name</sub_c>\n<sub_c>products:color description</sub_c>\n<sub_c>products:product description</sub_c>\n<sub_c>products:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the product names together with their color descriptions and product descriptions for all items that belong to the \"Herbs\" category.",
+      "concepts": [
+        "product:name",
+        "product:color description",
+        "product:description",
+        "product:category"
+      ],
+      "response": "<sub_c>product:name</sub_c>\n<sub_c>product:color description</sub_c>\n<sub_c>product:description</sub_c>\n<sub_c>product:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many products are there under the category \"Seeds\"?",
+      "concepts": [
+        "products:category"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total count of products classified under the \"Seeds\" category?",
+      "concepts": [
+        "products:category",
+        "products:count"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<sub_c>products:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Count the number of products in the category 'Seeds'.",
+      "concepts": [
+        "products:category"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the number of products that fall within the \"Seeds\" category.",
+      "concepts": [
+        "products:category"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the number of products with category \"Spices\" and typically sold above 1000.",
+      "concepts": [
+        "products:category",
+        "products:price"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<sub_c>products:price</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many products are in the \"Spices\" category and have a typical selling price exceeding 1000?",
+      "concepts": [
+        "products:category",
+        "products:typical selling price"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<sub_c>products:typical selling price</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many products are in the 'Spices' category and have a typical price of over 1000?",
+      "concepts": [
+        "products:category",
+        "products:typical price"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<sub_c>products:typical price</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the count of products belonging to the \"Spices\" category whose typical price is greater than 1000.",
+      "concepts": [
+        "products:category",
+        "products:price"
+      ],
+      "response": "<sub_c>products:category</sub_c>\n<sub_c>products:price</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of customers who use payment method \"Cash\"?",
+      "concepts": [
+        "customers:name",
+        "customers:payment method"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>customers:payment method</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve the customer names for those whose payment method is \"Cash\".",
+      "concepts": [
+        "customers:name",
+        "customers:payment method"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>customers:payment method</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which customers use \"Cash\" for payment method? Return the customer names.",
+      "concepts": [
+        "customers:payment method",
+        "customers:name"
+      ],
+      "response": "<sub_c>customers:payment method</sub_c>\n<sub_c>customers:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the customers that employ \"Cash\" as their payment method and list their names.",
+      "concepts": [
+        "customers:payment method",
+        "customers:name"
+      ],
+      "response": "<sub_c>customers:payment method</sub_c>\n<sub_c>customers:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many appelations are in Napa Country?",
+      "concepts": [
+        "appellations",
+        "Napa Country"
+      ],
+      "response": "<sub_c>appellations</sub_c>\n<sub_c>Napa Country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total number of appellations located in Napa Country?",
+      "concepts": [
+        "appellations:location"
+      ],
+      "response": "<sub_c>appellations:location</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Count the number of appelations in Napa County.",
+      "concepts": [
+        "appellations",
+        "county"
+      ],
+      "response": "<sub_c>appellations</sub_c>\n<sub_c>county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many appelations are located in Napa County?",
+      "concepts": [
+        "appellations:county"
+      ],
+      "response": "<sub_c>appellations:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give me the average prices of wines that are produced by appelations in Sonoma County.",
+      "concepts": [
+        "wine:price",
+        "wine:appellation",
+        "appellation:county"
+      ],
+      "response": "<sub_c>wine:price</sub_c>\n<sub_c>wine:appellation</sub_c>\n<sub_c>appellation:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Calculate the average price of wines that are produced by appelations in Sonoma County.",
+      "concepts": [
+        "wines:price",
+        "wines:appellation",
+        "appellations:county"
+      ],
+      "response": "<sub_c>wines:price</sub_c>\n<sub_c>wines:appellation</sub_c>\n<sub_c>appellations:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the average price of wines produced in appelations in Sonoma County?",
+      "concepts": [
+        "wines:price",
+        "wines:appellation",
+        "appellation:county"
+      ],
+      "response": "<sub_c>wines:price</sub_c>\n<sub_c>wines:appellation</sub_c>\n<sub_c>appellation:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the mean price of wines originating from appelations situated in Sonoma County.",
+      "concepts": [
+        "wines:price",
+        "wines:appellation",
+        "appellation:county"
+      ],
+      "response": "<sub_c>wines:price</sub_c>\n<sub_c>wines:appellation</sub_c>\n<sub_c>appellation:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the wines that have prices lower than 50 and have appelations in Monterey county?",
+      "concepts": [
+        "wine:price",
+        "wine:appellation",
+        "county"
+      ],
+      "response": "<sub_c>wine:price</sub_c>\n<sub_c>wine:appellation</sub_c>\n<sub_c>county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the wines whose prices are lower than 50 and that belong to appelations in Monterey county.",
+      "concepts": [
+        "wines:price",
+        "wines:appellation",
+        "appellation:county"
+      ],
+      "response": "<sub_c>wines:price</sub_c>\n<sub_c>wines:appellation</sub_c>\n<sub_c>appellation:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the neames of wines with prices below 50 and with appelations in Monterey county.",
+      "concepts": [
+        "wine:name",
+        "wine:price",
+        "wine:appellation",
+        "county"
+      ],
+      "response": "<sub_c>wine:name</sub_c>\n<sub_c>wine:price</sub_c>\n<sub_c>wine:appellation</sub_c>\n<sub_c>county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which wines have a price under 50 and are associated with appelations in Monterey county?",
+      "concepts": [
+        "wines:price",
+        "wines:appellation",
+        "appellation:county"
+      ],
+      "response": "<sub_c>wines:price</sub_c>\n<sub_c>wines:appellation</sub_c>\n<sub_c>appellation:county</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show all train names and times in stations in London in descending order by train time.",
+      "concepts": [
+        "train:name",
+        "train:time",
+        "station:city"
+      ],
+      "response": "<sub_c>train:name</sub_c>\n<sub_c>train:time</sub_c>\n<sub_c>station:city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Display every train’s name and its time at stations in London, sorted in descending order by train time.",
+      "concepts": [
+        "train:name",
+        "train:time",
+        "station:city"
+      ],
+      "response": "<sub_c>train:name</sub_c>\n<sub_c>train:time</sub_c>\n<sub_c>station:city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the names of the trains that do not pass any station located in London.",
+      "concepts": [
+        "train:name",
+        "train:passes station",
+        "station:city"
+      ],
+      "response": "<sub_c>train:name</sub_c>\n<sub_c>train:passes station</sub_c>\n<sub_c>station:city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve the names of trains that do not pass through any station located in London.",
+      "concepts": [
+        "train:name",
+        "station:city"
+      ],
+      "response": "<sub_c>train:name</sub_c>\n<sub_c>station:city</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many Professors are in building NEB?",
+      "concepts": [
+        "professors:building"
+      ],
+      "response": "<sub_c>professors:building</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the count of Professors that are in building NEB?",
+      "concepts": [
+        "professor:building"
+      ],
+      "response": "<sub_c>professor:building</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Count the number of Professors who have office in building NEB.",
+      "concepts": [
+        "professors:office",
+        "building"
+      ],
+      "response": "<sub_c>professors:office</sub_c>\n<sub_c>building</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many Professors have an office located in building NEB?",
+      "concepts": [
+        "professors:office",
+        "building"
+      ],
+      "response": "<sub_c>professors:office</sub_c>\n<sub_c>building</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show the first name and last name for all the instructors.",
+      "concepts": [
+        "instructors:first name",
+        "instructors:last name"
+      ],
+      "response": "<sub_c>instructors:first name</sub_c>\n<sub_c>instructors:last name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Display the first and last names of every instructor.",
+      "concepts": [
+        "instructor:first name",
+        "instructor:last name"
+      ],
+      "response": "<sub_c>instructor:first name</sub_c>\n<sub_c>instructor:last name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first name and last name of all the instructors?",
+      "concepts": [
+        "instructors:first name",
+        "instructors:last name"
+      ],
+      "response": "<sub_c>instructors:first name</sub_c>\n<sub_c>instructors:last name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List each instructor’s first name together with their last name.",
+      "concepts": [
+        "instructor:first name",
+        "instructor:last name"
+      ],
+      "response": "<sub_c>instructor:first name</sub_c>\n<sub_c>instructor:last name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show all the buildings that have at least 10 professors.",
+      "concepts": [
+        "building:professor count"
+      ],
+      "response": "<sub_c>building:professor count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve every building that contains at least 10 professors.",
+      "concepts": [
+        "building",
+        "professor:count"
+      ],
+      "response": "<sub_c>building</sub_c>\n<sub_c>professor:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In which buildings are there at least ten professors?",
+      "concepts": [
+        "building",
+        "professor:count"
+      ],
+      "response": "<sub_c>building</sub_c>\n<sub_c>professor:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which buildings contain at least ten professors?",
+      "concepts": [
+        "building:professor count"
+      ],
+      "response": "<sub_c>building:professor count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show the number of male and female assistant professors.",
+      "concepts": [
+        "assistant professor",
+        "assistant professor:gender"
+      ],
+      "response": "<sub_c>assistant professor</sub_c>\n<sub_c>assistant professor:gender</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the count of assistant professors broken down by male and female.",
+      "concepts": [
+        "assistant professor:gender",
+        "assistant professor:count"
+      ],
+      "response": "<sub_c>assistant professor:gender</sub_c>\n<sub_c>assistant professor:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many male and female assistant professors do we have?",
+      "concepts": [
+        "assistant professor:gender"
+      ],
+      "response": "<sub_c>assistant professor:gender</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the total number of male assistant professors and female assistant professors?",
+      "concepts": [
+        "assistant professor:gender",
+        "assistant professor:count"
+      ],
+      "response": "<sub_c>assistant professor:gender</sub_c>\n<sub_c>assistant professor:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Show the ids of students whose advisors are professors.",
+      "concepts": [
+        "students:id",
+        "students:advisor",
+        "advisor:role"
+      ],
+      "response": "<sub_c>students:id</sub_c>\n<sub_c>students:advisor</sub_c>\n<sub_c>advisor:role</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the student IDs for those students whose advisors are professors.",
+      "concepts": [
+        "students:id",
+        "students:advisor",
+        "professor"
+      ],
+      "response": "<sub_c>students:id</sub_c>\n<sub_c>students:advisor</sub_c>\n<sub_c>professor</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which students have professors as their advisors? Find their student ids.",
+      "concepts": [
+        "students:advisor",
+        "students:id"
+      ],
+      "response": "<sub_c>students:advisor</sub_c>\n<sub_c>students:id</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the student IDs of those students whose advisors are professors?",
+      "concepts": [
+        "students:id",
+        "students:advisor",
+        "professor"
+      ],
+      "response": "<sub_c>students:id</sub_c>\n<sub_c>students:advisor</sub_c>\n<sub_c>professor</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the first names of professors who are not playing Canoeing or Kayaking.",
+      "concepts": [
+        "professors:first name",
+        "professors:sport"
+      ],
+      "response": "<sub_c>professors:first name</sub_c>\n<sub_c>professors:sport</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Give the first names of professors who do not engage in Canoeing or Kayaking.",
+      "concepts": [
+        "professors:first name",
+        "professors:activity"
+      ],
+      "response": "<sub_c>professors:first name</sub_c>\n<sub_c>professors:activity</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the first names of the professors who do not play Canoeing or Kayaking as activities?",
+      "concepts": [
+        "professors:first name",
+        "professors:activity"
+      ],
+      "response": "<sub_c>professors:first name</sub_c>\n<sub_c>professors:activity</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the first names of professors whose activity list excludes both Canoeing and Kayaking.",
+      "concepts": [
+        "professors:first name",
+        "professors:activity list"
+      ],
+      "response": "<sub_c>professors:first name</sub_c>\n<sub_c>professors:activity list</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the maximum elevation of all airports in the country of Iceland?",
+      "concepts": [
+        "airports:elevation",
+        "airports:country"
+      ],
+      "response": "<sub_c>airports:elevation</sub_c>\n<sub_c>airports:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the highest elevation among all airports in the country of Iceland?",
+      "concepts": [
+        "airport:elevation",
+        "airport:country"
+      ],
+      "response": "<sub_c>airport:elevation</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the highest elevation of an airport in the country of Iceland?",
+      "concepts": [
+        "airport:elevation",
+        "country"
+      ],
+      "response": "<sub_c>airport:elevation</sub_c>\n<sub_c>country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What elevation does the tallest airport in the country of Iceland have?",
+      "concepts": [
+        "airport:elevation",
+        "airport:country"
+      ],
+      "response": "<sub_c>airport:elevation</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the name of the airports located in Cuba or Argentina.",
+      "concepts": [
+        "airports:name",
+        "airports:country"
+      ],
+      "response": "<sub_c>airports:name</sub_c>\n<sub_c>airports:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of airports that are situated in either Cuba or Argentina?",
+      "concepts": [
+        "airport:name",
+        "airport:country"
+      ],
+      "response": "<sub_c>airport:name</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of all airports in Cuba or Argentina?",
+      "concepts": [
+        "airport:name",
+        "airport:country"
+      ],
+      "response": "<sub_c>airport:name</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List every airport name located in Cuba or Argentina.",
+      "concepts": [
+        "airport:name",
+        "airport:country"
+      ],
+      "response": "<sub_c>airport:name</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many different cities do have some airport in the country of Greenland?",
+      "concepts": [
+        "city:airport",
+        "airport:country"
+      ],
+      "response": "<sub_c>city:airport</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many distinct cities in Greenland contain at least one airport?",
+      "concepts": [
+        "city",
+        "country",
+        "airport"
+      ],
+      "response": "<sub_c>city</sub_c>\n<sub_c>country</sub_c>\n<sub_c>airport</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "In how many cities are there airports in the country of Greenland?",
+      "concepts": [
+        "city",
+        "airport",
+        "country"
+      ],
+      "response": "<sub_c>city</sub_c>\n<sub_c>airport</sub_c>\n<sub_c>country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many distinct cities within Greenland contain at least one airport?",
+      "concepts": [
+        "city",
+        "country",
+        "airport"
+      ],
+      "response": "<sub_c>city</sub_c>\n<sub_c>country</sub_c>\n<sub_c>airport</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many airports are there per city in the United States? Order the cities by decreasing number of airports.",
+      "concepts": [
+        "airports:city",
+        "city:country",
+        "country"
+      ],
+      "response": "<sub_c>airports:city</sub_c>\n<sub_c>city:country</sub_c>\n<sub_c>country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "For each city in the United States, give the count of airports and list the cities sorted from the highest to the lowest airport count.",
+      "concepts": [
+        "city",
+        "city:airport count",
+        "city:country"
+      ],
+      "response": "<sub_c>city</sub_c>\n<sub_c>city:airport count</sub_c>\n<sub_c>city:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many airports are there per city in the US ordered from most to least?",
+      "concepts": [
+        "airports:city",
+        "airports:count",
+        "airports:country"
+      ],
+      "response": "<sub_c>airports:city</sub_c>\n<sub_c>airports:count</sub_c>\n<sub_c>airports:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Provide the number of airports for each US city, arranging the cities in descending order of airport count.",
+      "concepts": [
+        "city:airport count",
+        "city:country"
+      ],
+      "response": "<sub_c>city:airport count</sub_c>\n<sub_c>city:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Return the cities with more than 3 airports in the United States.",
+      "concepts": [
+        "city",
+        "airport:count",
+        "country"
+      ],
+      "response": "<sub_c>city</sub_c>\n<sub_c>airport:count</sub_c>\n<sub_c>country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the United States cities that have more than 3 airports.",
+      "concepts": [
+        "city",
+        "country",
+        "airports:count"
+      ],
+      "response": "<sub_c>city</sub_c>\n<sub_c>country</sub_c>\n<sub_c>airports:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the number of cities in the United States with more than 3 airports?",
+      "concepts": [
+        "city:airport count",
+        "city:country"
+      ],
+      "response": "<sub_c>city:airport count</sub_c>\n<sub_c>city:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "How many US cities possess more than 3 airports?",
+      "concepts": [
+        "city:airport count",
+        "city:country"
+      ],
+      "response": "<sub_c>city:airport count</sub_c>\n<sub_c>city:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the id of routes whose source and destination airports are in the United States.",
+      "concepts": [
+        "routes:id",
+        "routes:source airport",
+        "routes:destination airport",
+        "airport:country"
+      ],
+      "response": "<sub_c>routes:id</sub_c>\n<sub_c>routes:source airport</sub_c>\n<sub_c>routes:destination airport</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Retrieve the route ids where both the source airport and the destination airport are located in the United States.",
+      "concepts": [
+        "route:id",
+        "route:source airport",
+        "route:destination airport",
+        "airport:country"
+      ],
+      "response": "<sub_c>route:id</sub_c>\n<sub_c>route:source airport</sub_c>\n<sub_c>route:destination airport</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the id of the routes whose source and destination airports are in the United States?",
+      "concepts": [
+        "routes:id",
+        "routes:source airport",
+        "routes:destination airport",
+        "airport:country"
+      ],
+      "response": "<sub_c>routes:id</sub_c>\n<sub_c>routes:source airport</sub_c>\n<sub_c>routes:destination airport</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which route ids correspond to routes whose source and destination airports lie in the United States?",
+      "concepts": [
+        "route:id",
+        "route:source airport",
+        "route:destination airport",
+        "airport:country"
+      ],
+      "response": "<sub_c>route:id</sub_c>\n<sub_c>route:source airport</sub_c>\n<sub_c>route:destination airport</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the busiest source airport that runs most number of routes in China.",
+      "concepts": [
+        "airport:name",
+        "airport:routes",
+        "airport:country"
+      ],
+      "response": "<sub_c>airport:name</sub_c>\n<sub_c>airport:routes</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Identify the source airport in China that runs the most number of routes.",
+      "concepts": [
+        "airport:source",
+        "airport:country",
+        "airport:route count"
+      ],
+      "response": "<sub_c>airport:source</sub_c>\n<sub_c>airport:country</sub_c>\n<sub_c>airport:route count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the name of the airport with the most number of routes that start in China?",
+      "concepts": [
+        "airport:name",
+        "routes:start country",
+        "routes:number"
+      ],
+      "response": "<sub_c>airport:name</sub_c>\n<sub_c>routes:start country</sub_c>\n<sub_c>routes:number</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which airport’s name corresponds to the highest count of routes originating in China?",
+      "concepts": [
+        "airport:name",
+        "routes:origin",
+        "routes:count"
+      ],
+      "response": "<sub_c>airport:name</sub_c>\n<sub_c>routes:origin</sub_c>\n<sub_c>routes:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the busiest destination airport that runs most number of routes in China.",
+      "concepts": [
+        "airport:name",
+        "airport:routes",
+        "airport:country"
+      ],
+      "response": "<sub_c>airport:name</sub_c>\n<sub_c>airport:routes</sub_c>\n<sub_c>airport:country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which destination airport handles the greatest number of routes within China?",
+      "concepts": [
+        "airport:destination",
+        "airport:route count",
+        "country"
+      ],
+      "response": "<sub_c>airport:destination</sub_c>\n<sub_c>airport:route count</sub_c>\n<sub_c>country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What is the name of the airport that is the destination of the most number of routes that start in China?",
+      "concepts": [
+        "airport:name",
+        "route:origin country",
+        "route:destination airport",
+        "route:count"
+      ],
+      "response": "<sub_c>airport:name</sub_c>\n<sub_c>route:origin country</sub_c>\n<sub_c>route:destination airport</sub_c>\n<sub_c>route:count</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which airport is the endpoint for the largest number of routes that begin in China?",
+      "concepts": [
+        "airport:endpoint",
+        "route:origin",
+        "country"
+      ],
+      "response": "<sub_c>airport:endpoint</sub_c>\n<sub_c>route:origin</sub_c>\n<sub_c>country</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "List the name of all the distinct customers who have orders with status \"Packing\".",
+      "concepts": [
+        "customers:name",
+        "orders:status"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>orders:status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the names of all unique customers that have at least one order with the status \"Packing\"?",
+      "concepts": [
+        "customers:name",
+        "orders:status"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>orders:status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which customers have orders with status \"Packing\"? Give me the customer names.",
+      "concepts": [
+        "customers:name",
+        "orders:status"
+      ],
+      "response": "<sub_c>customers:name</sub_c>\n<sub_c>orders:status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which customers have orders with the status \"Packing\", and what are their names?",
+      "concepts": [
+        "orders:status",
+        "customers:name"
+      ],
+      "response": "<sub_c>orders:status</sub_c>\n<sub_c>customers:name</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Find the details of all the distinct customers who have orders with status \"On Road\".",
+      "concepts": [
+        "customers:details",
+        "orders:status"
+      ],
+      "response": "<sub_c>customers:details</sub_c>\n<sub_c>orders:status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the full details of each distinct customer who has an order whose status is \"On Road\"?",
+      "concepts": [
+        "customer",
+        "order:status"
+      ],
+      "response": "<sub_c>customer</sub_c>\n<sub_c>order:status</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "What are the distinct customers who have orders with status \"On Road\"? Give me the customer details?",
+      "concepts": [
+        "customers",
+        "orders",
+        "orders:status",
+        "customers:details"
+      ],
+      "response": "<sub_c>customers</sub_c>\n<sub_c>orders</sub_c>\n<sub_c>orders:status</sub_c>\n<sub_c>customers:details</sub_c>\n<FIN></FIN>"
+    },
+    {
+      "question": "Which distinct customers have orders in status \"On Road\", and can you provide their details?",
+      "concepts": [
+        "customers:details",
+        "orders:status"
+      ],
+      "response": "<sub_c>customers:details</sub_c>\n<sub_c>orders:status</sub_c>\n<FIN></FIN>"
+    }
+  ],
+  "original_decompositions_sha256": "ba2777e9e5b94de4ab0936ceffb1b650433e01413546f238ea5232b8b75742c0"
+}

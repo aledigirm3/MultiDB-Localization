@@ -1,0 +1,345 @@
+{
+  "dataset": "ARCHER-ambiguous",
+  "questions": 28,
+  "gold_rule": "Indexed top_values normalized as in BM25, with the two sibling clones as the contrast set.",
+  "char4_rule": "Value-derived 4-grams indexed in gold and absent from both complete sibling BM25 documents.",
+  "group_rule": "The paraphrase selects the group. Both wordings use the same group. The lost_residual subset also requires a match in the original.",
+  "inputs_sha256": {
+    "datasets\\ARCHER-ambiguous\\dev.json": "04f5a87721b41da0e0fd6aaeb1920a41aed423bff647def3dd36de432ef08869",
+    "datasets\\ARCHER-ambiguous\\doc.json": "a3a29bf178acc1b1f188f59d79982cacfd936ae6d1fbe88edbbadae1a2db9f60",
+    "datasets\\ARCHER-ambiguous\\ambiguity_metadata.json": "f576bb03a1634637d818b736591a88da5507523dbc4b83fad4b8f81ce4ce0e1d",
+    "results_DB_retrieval_JARiterative\\DB_retrieval\\ARCHER_DB_extractor_ambiguous.json": "9d28feb225f234bffcd294b26d3a3f1283ed5bdd71a3ec06eb1026aaa60a412b",
+    "results\\edbt2027\\paraphrase_jar_2026-12-02\\ARCHER-ambiguous\\paired_predictions.json": "500ff62bdf81625dd1c5d0570de687ccf7dd00e351f3aed70d7ddc91cf6a838b",
+    "results\\edbt2027\\paraphrase_jar_2026-12-02\\ARCHER-ambiguous\\archive_replay.json": "9d28feb225f234bffcd294b26d3a3f1283ed5bdd71a3ec06eb1026aaa60a412b"
+  },
+  "groups": {
+    "all": {
+      "full_hybrid": {
+        "questions": 28,
+        "original": {
+          "correct": 25,
+          "accuracy": 0.8928571428571429,
+          "family_correct": 28,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.8928571428571429
+        },
+        "paraphrase": {
+          "correct": 22,
+          "accuracy": 0.7857142857142857,
+          "family_correct": 28,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.7857142857142857
+        },
+        "correct_to_wrong": 5,
+        "wrong_to_correct": 2
+      },
+      "full_hybrid_no_values": {
+        "questions": 28,
+        "original": {
+          "correct": 11,
+          "accuracy": 0.39285714285714285,
+          "family_correct": 28,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.39285714285714285
+        },
+        "paraphrase": {
+          "correct": 9,
+          "accuracy": 0.32142857142857145,
+          "family_correct": 28,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.32142857142857145
+        },
+        "correct_to_wrong": 3,
+        "wrong_to_correct": 1
+      },
+      "iterative_jar": {
+        "questions": 28,
+        "original": {
+          "correct": 14,
+          "accuracy": 0.5,
+          "family_correct": 28,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.5
+        },
+        "paraphrase": {
+          "correct": 12,
+          "accuracy": 0.42857142857142855,
+          "family_correct": 27,
+          "family_accuracy": 0.9642857142857143,
+          "clone_given_family": 0.4444444444444444
+        },
+        "correct_to_wrong": 4,
+        "wrong_to_correct": 2
+      }
+    },
+    "exact": {
+      "full_hybrid": {
+        "questions": 4,
+        "original": {
+          "correct": 4,
+          "accuracy": 1.0,
+          "family_correct": 4,
+          "family_accuracy": 1.0,
+          "clone_given_family": 1.0
+        },
+        "paraphrase": {
+          "correct": 4,
+          "accuracy": 1.0,
+          "family_correct": 4,
+          "family_accuracy": 1.0,
+          "clone_given_family": 1.0
+        },
+        "correct_to_wrong": 0,
+        "wrong_to_correct": 0
+      },
+      "full_hybrid_no_values": {
+        "questions": 4,
+        "original": {
+          "correct": 3,
+          "accuracy": 0.75,
+          "family_correct": 4,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.75
+        },
+        "paraphrase": {
+          "correct": 3,
+          "accuracy": 0.75,
+          "family_correct": 4,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.75
+        },
+        "correct_to_wrong": 0,
+        "wrong_to_correct": 0
+      },
+      "iterative_jar": {
+        "questions": 4,
+        "original": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "family_correct": 4,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.0
+        },
+        "paraphrase": {
+          "correct": 0,
+          "accuracy": 0.0,
+          "family_correct": 4,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.0
+        },
+        "correct_to_wrong": 0,
+        "wrong_to_correct": 0
+      }
+    },
+    "char4_only": {
+      "full_hybrid": {
+        "questions": 7,
+        "original": {
+          "correct": 6,
+          "accuracy": 0.8571428571428571,
+          "family_correct": 7,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.8571428571428571
+        },
+        "paraphrase": {
+          "correct": 7,
+          "accuracy": 1.0,
+          "family_correct": 7,
+          "family_accuracy": 1.0,
+          "clone_given_family": 1.0
+        },
+        "correct_to_wrong": 0,
+        "wrong_to_correct": 1
+      },
+      "full_hybrid_no_values": {
+        "questions": 7,
+        "original": {
+          "correct": 4,
+          "accuracy": 0.5714285714285714,
+          "family_correct": 7,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.5714285714285714
+        },
+        "paraphrase": {
+          "correct": 3,
+          "accuracy": 0.42857142857142855,
+          "family_correct": 7,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.42857142857142855
+        },
+        "correct_to_wrong": 2,
+        "wrong_to_correct": 1
+      },
+      "iterative_jar": {
+        "questions": 7,
+        "original": {
+          "correct": 5,
+          "accuracy": 0.7142857142857143,
+          "family_correct": 7,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.7142857142857143
+        },
+        "paraphrase": {
+          "correct": 5,
+          "accuracy": 0.7142857142857143,
+          "family_correct": 7,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.7142857142857143
+        },
+        "correct_to_wrong": 1,
+        "wrong_to_correct": 1
+      }
+    },
+    "no_residual": {
+      "full_hybrid": {
+        "questions": 17,
+        "original": {
+          "correct": 15,
+          "accuracy": 0.8823529411764706,
+          "family_correct": 17,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.8823529411764706
+        },
+        "paraphrase": {
+          "correct": 11,
+          "accuracy": 0.6470588235294118,
+          "family_correct": 17,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.6470588235294118
+        },
+        "correct_to_wrong": 5,
+        "wrong_to_correct": 1
+      },
+      "full_hybrid_no_values": {
+        "questions": 17,
+        "original": {
+          "correct": 4,
+          "accuracy": 0.23529411764705882,
+          "family_correct": 17,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.23529411764705882
+        },
+        "paraphrase": {
+          "correct": 3,
+          "accuracy": 0.17647058823529413,
+          "family_correct": 17,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.17647058823529413
+        },
+        "correct_to_wrong": 1,
+        "wrong_to_correct": 0
+      },
+      "iterative_jar": {
+        "questions": 17,
+        "original": {
+          "correct": 9,
+          "accuracy": 0.5294117647058824,
+          "family_correct": 17,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.5294117647058824
+        },
+        "paraphrase": {
+          "correct": 7,
+          "accuracy": 0.4117647058823529,
+          "family_correct": 16,
+          "family_accuracy": 0.9411764705882353,
+          "clone_given_family": 0.4375
+        },
+        "correct_to_wrong": 3,
+        "wrong_to_correct": 1
+      }
+    },
+    "lost_residual": {
+      "full_hybrid": {
+        "questions": 13,
+        "original": {
+          "correct": 12,
+          "accuracy": 0.9230769230769231,
+          "family_correct": 13,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.9230769230769231
+        },
+        "paraphrase": {
+          "correct": 9,
+          "accuracy": 0.6923076923076923,
+          "family_correct": 13,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.6923076923076923
+        },
+        "correct_to_wrong": 4,
+        "wrong_to_correct": 1
+      },
+      "full_hybrid_no_values": {
+        "questions": 13,
+        "original": {
+          "correct": 2,
+          "accuracy": 0.15384615384615385,
+          "family_correct": 13,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.15384615384615385
+        },
+        "paraphrase": {
+          "correct": 1,
+          "accuracy": 0.07692307692307693,
+          "family_correct": 13,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.07692307692307693
+        },
+        "correct_to_wrong": 1,
+        "wrong_to_correct": 0
+      },
+      "iterative_jar": {
+        "questions": 13,
+        "original": {
+          "correct": 7,
+          "accuracy": 0.5384615384615384,
+          "family_correct": 13,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.5384615384615384
+        },
+        "paraphrase": {
+          "correct": 6,
+          "accuracy": 0.46153846153846156,
+          "family_correct": 13,
+          "family_accuracy": 1.0,
+          "clone_given_family": 0.46153846153846156
+        },
+        "correct_to_wrong": 2,
+        "wrong_to_correct": 1
+      }
+    }
+  },
+  "iterative_jar_disagreements_from_archive": [
+    {
+      "question_id": 11,
+      "gold_db": "formula_1_1",
+      "original": "Assuming the top ranked driver of the 2009 Australian Grand Prix qualifier recorded a score of 1:26:026 in the first round then what would their average lap time over all three qualifiers be?",
+      "iterative_jar_original": "formula_1_3",
+      "iterative_jar_archive_original": "formula_1_1",
+      "iterative_jar_original_concepts": [
+        "driver:rank",
+        "event:name",
+        "event:year",
+        "qualifier:round",
+        "qualifier:score",
+        "lap time:average"
+      ]
+    },
+    {
+      "question_id": 14,
+      "gold_db": "formula_1_2",
+      "original": "Among the drivers who have the same nationality as the famous football player Cristiano Ronaldo, how many times is the number of players that participated in the 2006 United States Grand Prix greater than that of players who did not?",
+      "iterative_jar_original": "soccer_1_1",
+      "iterative_jar_archive_original": "formula_1_3",
+      "iterative_jar_original_concepts": [
+        "drivers:nationality",
+        "football player:nationality",
+        "players:event participation",
+        "event:2006 United States Grand Prix",
+        "players:participation status",
+        "players:count",
+        "comparison:ratio"
+      ]
+    }
+  ]
+}

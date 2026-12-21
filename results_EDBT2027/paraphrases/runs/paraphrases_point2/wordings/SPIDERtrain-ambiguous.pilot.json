@@ -1,0 +1,94 @@
+{
+  "dataset": "SPIDERtrain-ambiguous",
+  "source": "datasets/SPIDERtrain-ambiguous/dev.json",
+  "source_sha256": "5b1dffac776fd03bcc0abc3179bb0c46887f480e94b67e5617f9b609e0994bb4",
+  "generation": {
+    "provider": "bedrock",
+    "model": "openai.gpt-oss-120b-1:0",
+    "generation_prompt_sha256": "1041bc170a310789a92293868a8114dcfc50ab687b0051c7660dd2da60a75219",
+    "review_prompt_sha256": "ca3e905a3c13966dd4a6d772f1137892e26953aaae6d6e8a55c8a602d44afaab",
+    "batch_size": 8
+  },
+  "items": [
+    {
+      "question_id": 0,
+      "db_id": "bike_1_1",
+      "original_question": "What is the average latitude and longitude of stations located in San Jose city?",
+      "paraphrase": "Calculate the mean latitude and longitude for all stations that are situated in the city of San Jose.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same entities, averages, and aggregation"
+      }
+    },
+    {
+      "question_id": 1,
+      "db_id": "bike_1_1",
+      "original_question": "What is the average latitude and longitude in San Jose?",
+      "paraphrase": "What are the average latitude and longitude values for San Jose?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Identical request for average latitude and longitude"
+      }
+    },
+    {
+      "question_id": 2,
+      "db_id": "bike_1_2",
+      "original_question": "How many stations does Mountain View city has?",
+      "paraphrase": "How many stations are there in the city of Mountain View?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same city and count of stations"
+      }
+    },
+    {
+      "question_id": 3,
+      "db_id": "bike_1_2",
+      "original_question": "How many stations are in Mountain View?",
+      "paraphrase": "What is the total count of stations located in Mountain View?",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same city and total station count"
+      }
+    },
+    {
+      "question_id": 4,
+      "db_id": "bike_1_2",
+      "original_question": "What are the ids of stations that are located in San Francisco and have average bike availability above 10.",
+      "paraphrase": "List the station IDs for stations situated in San Francisco that have an average bike availability greater than 10.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same station IDs, location, and average bike availability >10"
+      }
+    },
+    {
+      "question_id": 5,
+      "db_id": "bike_1_2",
+      "original_question": "What are the ids of the stations in San Francisco that normally have more than 10 bikes available?",
+      "paraphrase": "Give the IDs of San Francisco stations whose typical bike availability exceeds 10.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same IDs, location, and typical (>10) bike availability"
+      }
+    },
+    {
+      "question_id": 6,
+      "db_id": "bike_1_3",
+      "original_question": "What are the names of stations that are located in Palo Alto city but have never been the ending point of trips more than 100 times?",
+      "paraphrase": "Provide the names of stations in Palo Alto city that have never served as a trip’s destination more than 100 times.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same station names, city, and condition of ≤100 endpoint trips"
+      }
+    },
+    {
+      "question_id": 7,
+      "db_id": "bike_1_3",
+      "original_question": "What are the names of the stations that are located in Palo Alto but have never been the ending point of the trips",
+      "paraphrase": "List the station names in Palo Alto that have never been used as the endpoint of any trip.",
+      "semantic_review": {
+        "equivalent": true,
+        "reason": "Same station names, city, and condition of zero endpoint trips"
+      }
+    }
+  ]
+}

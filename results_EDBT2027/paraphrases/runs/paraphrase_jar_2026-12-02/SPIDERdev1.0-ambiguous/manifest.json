@@ -1,0 +1,65 @@
+{
+  "dataset": "SPIDERdev1.0-ambiguous",
+  "questions": 34,
+  "distinct_gold_db_sql_pairs": 17,
+  "candidate_database_ids": [
+    "car_1_1",
+    "car_1_2",
+    "car_1_3",
+    "tvshow_1",
+    "tvshow_2",
+    "tvshow_3",
+    "world_1_1",
+    "world_1_2",
+    "world_1_3",
+    "wta_1_1",
+    "wta_1_2",
+    "wta_1_3"
+  ],
+  "candidate_tables": 48,
+  "inputs": {
+    "questions": {
+      "path": "datasets/SPIDERdev1.0-ambiguous/dev.json",
+      "sha256": "b8c2a510595e73aeb56015ee0759726c5bde2708843b98d50d07ef1f6a1a9563"
+    },
+    "paraphrases": {
+      "path": "analysis/edbt2027/paraphrases/SPIDERdev1.0-ambiguous.json",
+      "sha256": "70aa7f990458e5780db77f6f022dea981f197b85975aef561a3c6ecfb4c06ed2"
+    },
+    "schemas": {
+      "path": "datasets/SPIDERdev1.0-ambiguous/dev_tables.json",
+      "sha256": "bdfea16d521e6a5e3ee7e079ca54c1d1489534388c084427e4f09a11d6567199"
+    },
+    "hybrid_predictions": {
+      "path": "results/edbt2027/paraphrase_evaluation_2026-12-02/SPIDERdev1.0-ambiguous/predictions.json",
+      "sha256": "af4bde08e03ce4af66bc42ce88335598643f70cce7485d651893dd4628231b3c"
+    },
+    "jar_archive": {
+      "path": "results_DB_retrieval_JARiterative/DB_retrieval/SPIDERdev1_DB_extractor_ambiguous.json",
+      "sha256": "fbc1f476cad63513db1aee95c7e9b905cc78f03c0fc6c43e4401436a962fd715"
+    },
+    "jar_archive_metadata": {
+      "path": "results_DB_retrieval_JARiterative/DB_retrieval/SPIDERdev1_DB_extractor_ambiguous.metadata.json",
+      "sha256": "5aee5cc2aef2b212013dfc7bd8ef3dcf904b8ef1b15e2bb5ae3a37d87a2cd178"
+    },
+    "jar_archive_decompositions": {
+      "path": "results_DB_retrieval_JARiterative/iterative_jar/SPIDERdev1.0-ambiguous_decomp.json",
+      "sha256": "1e90d3dcb4af710422047d4a9969d050d93c8634aaf3aae7d5a6a9fbcd1a1997"
+    }
+  },
+  "encoder_revision": "abe8c1493371369031bcb1e02acb754cf4e162fa",
+  "ranking": {
+    "K": 1,
+    "candidate_count": 20,
+    "lambda_cov": 2.0,
+    "lambda_coarse": 4.0,
+    "batch_size": 32
+  },
+  "decomposition": {
+    "model": "openai.gpt-oss-120b-1:0",
+    "temperature": 0.0,
+    "max_tokens": 16000,
+    "prompt_sha256": "921ee818137a435729b51a9df7c5efa5372444c0ac3beed66ba02ae082b387c8"
+  },
+  "paired_questions_sha256": "01a5d4c4db8cc865b90ec3728b0f3221cd9ef80264acb7bb1a08effb39ba1605"
+}
