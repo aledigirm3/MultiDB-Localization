@@ -514,7 +514,7 @@ def lowercase_dict(d):
         return d
 
 
-def normalize_and_stem_text(text: str) -> str:
+def normalize_and_stem_text(text: str, *, keep_digit_tokens: bool = False) -> str:
     """
     Normalizes text for BM25 indexing/querying and applies English Snowball stemming.
     """
@@ -529,10 +529,9 @@ def normalize_and_stem_text(text: str) -> str:
         if not unicodedata.combining(char)
     )
     normalized = re.sub(r"[\W_]+", " ", normalized.lower(), flags=re.UNICODE)
-    tokens = [
-        token for token in normalized.split()
-        if not any(char.isdigit() for char in token)
-    ]
+    tokens = normalized.split()
+    if not keep_digit_tokens:
+        tokens = [token for token in tokens if not any(char.isdigit() for char in token)]
 
     return " ".join(stemmer.stem(token) for token in tokens)
 
@@ -764,6 +763,28 @@ def create_benchmark_doc(dataset_path):
     return str(output_path)
 
 
+def build_bm25_text(table_doc, *, keep_digit_tokens=False, value_repetitions=2):
+    """Build the lexical document from schema text and frequent string values."""
+    def usable(value):
+        return isinstance(value, str) and bool(value.strip())
+
+    parts = [
+        part for part in (
+            table_doc.get("table"),
+            *table_doc.get("columns", []),
+            *table_doc.get("joinable_tables", []),
+        )
+        if usable(part)
+    ]
+    top_values = table_doc.get("top_values", {})
+    if isinstance(top_values, dict):
+        for values in top_values.values():
+            if isinstance(values, list):
+                parts.extend([value for value in values if usable(value)] * value_repetitions)
+    normalized = normalize_and_stem_text(" ".join(parts), keep_digit_tokens=keep_digit_tokens)
+    return add_char4_tokens(normalized)
+
+
 def add_bm25_text_to_benchmark_doc(dataset_path):
     """
     Adds a normalized bm25_text field to each table entry in a benchmark doc file.
@@ -788,38 +809,6 @@ def add_bm25_text_to_benchmark_doc(dataset_path):
                 return candidate
 
         return dataset_dir
-
-    def add_text_part(parts, value):
-        if isinstance(value, str) and value.strip():
-            parts.append(value)
-
-    def build_bm25_text(table_doc):
-        parts = []
-
-        add_text_part(parts, table_doc.get("table"))
-
-        for column_name in table_doc.get("columns", []):
-            add_text_part(parts, column_name)
-
-        for joinable_table in table_doc.get("joinable_tables", []):
-            add_text_part(parts, joinable_table)
-
-        top_values = table_doc.get("top_values", {})
-        if isinstance(top_values, dict):
-            for values in top_values.values():
-                if not isinstance(values, list):
-                    continue
-
-                string_values = [
-                    value for value in values
-                    if isinstance(value, str) and value.strip()
-                ]
-
-                if string_values:
-                    parts.extend(string_values)
-                    parts.extend(string_values)
-
-        return add_char4_tokens(normalize_and_stem_text(" ".join(parts)))
 
     dataset_dir = resolve_dataset_dir(dataset_path)
     doc_path = dataset_dir / "doc.json"
@@ -858,6 +847,8 @@ def create_ambiguous_benchmark(
     output_path=None,
     overwrite: bool = False,
     distinct_ratio_threshold: float = 0.30,
+    *,
+    database_ids=None,
 ):
     """
     Creates a Spider/BIRD-like benchmark with three split SQLite clones for each
@@ -1925,6 +1916,14 @@ def create_ambiguous_benchmark(
 
     with open(dev_path, "r", encoding="utf-8") as file:
         dev_samples = json.load(file)
+
+    if database_ids is not None:
+        selected = set(database_ids)
+        available = {schema["db_id"] for schema in schemas}
+        if not selected or not selected <= available:
+            raise ValueError("database_ids must select existing source databases.")
+        schemas = [schema for schema in schemas if schema["db_id"] in selected]
+        dev_samples = [sample for sample in dev_samples if sample["db_id"] in selected]
 
     samples_by_db = defaultdict(list)
     for sample in dev_samples:

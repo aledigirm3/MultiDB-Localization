@@ -7,7 +7,7 @@ import paths
 import time
 from ansi_colors import *
 
-def get_llm_response(query: str, tables: str) -> str:
+def get_llm_response(query: str, tables: str, *, query_function=query_bedrock) -> str:
     """
     Function to extract relevant tables from natural language query.
     
@@ -121,7 +121,7 @@ items,product,product labels
 [DATABASE WITH TABLE DESCRIPTIONS]:
 {tables}"""
     
-    return query_bedrock(messages=[
+    return query_function(messages=[
         {
             "role": "system",
             "content": system_prompt
@@ -131,6 +131,19 @@ items,product,product labels
             "content": content
         }
     ])
+
+
+def parse_table_selection(response, query, table_descriptions):
+    """Apply the table extractor's explicit-name rule and validate its output."""
+    names = [name.strip() for name in response.split(",")]
+    mentioned = {name.lower() for name in names}
+    for table in table_descriptions:
+        if table.lower() in query.lower() and table.lower() not in mentioned:
+            names.append(table)
+    selected = set(names)
+    if len(selected) > 1:
+        selected.discard("NONE")
+    return [name for name in selected if name in table_descriptions] or ["NONE"]
 
 
 def extract_tables(dataset):
@@ -205,24 +218,7 @@ def extract_tables(dataset):
 
         llm_response = get_llm_response(query, tables)
 
-        # llm_response to list
-        llm_response_list = [w.strip() for w in llm_response.split(',')]
-        list_to_lower = {w.lower() for w in llm_response_list}
-
-        for t in table_descriptions[db]:
-            if t.lower() in query.lower() or (t.lower() + "s") in query.lower():
-                if t.lower() not in list_to_lower:
-                    llm_response_list.append(t)
-
-        llm_response_set = list(set(llm_response_list))
-        
-        if len(llm_response_set) > 1 and "NONE" in llm_response_set:
-            llm_response_set.remove("NONE")
-
-        llm_response_clean = [tab for tab in llm_response_set if tab in table_descriptions[db]] # remove all invalid value
-
-        if not llm_response_clean:
-            llm_response_clean = ["NONE"]
+        llm_response_clean = parse_table_selection(llm_response, query, table_descriptions[db])
 
 
         item = {

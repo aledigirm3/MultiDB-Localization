@@ -106,6 +106,8 @@ def query_bedrock(
     model_id: str = "openai.gpt-oss-120b-1:0",
     temperature: float = 0.1,
     max_tokens: int = DEFAULT_MAX_TOKENS,
+    *,
+    response_observer=None,
 ):
     """
     Function to query AWS Bedrock with a list of OpenAI/Groq-style messages.
@@ -119,6 +121,7 @@ def query_bedrock(
         model_id (str): The model to use for the completion.
         temperature (float): The temperature to use for the completion.
         max_tokens (int): The maximum number of output tokens.
+        response_observer: Optional callback receiving the response and AWS region.
         
     Returns:
         str: The completion from the model.
@@ -139,6 +142,8 @@ def query_bedrock(
         request["system"] = system
 
     response = client.converse(**request)
+    if response_observer is not None:
+        response_observer(response, client.meta.region_name)
     log_token_usage(response, model_id, max_tokens)
 
     return extract_text_from_response(response)

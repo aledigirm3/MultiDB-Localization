@@ -129,8 +129,10 @@ def get_bm25_db_scores(
     table_docs: list,
     bm25: BM25Okapi,
     database_names: list,
+    *,
+    keep_digit_tokens: bool = False,
 ):
-    normalized_question = normalize_and_stem_text(question)
+    normalized_question = normalize_and_stem_text(question, keep_digit_tokens=keep_digit_tokens)
     query_tokens = (
         add_char4_tokens(normalized_question).split()
         if BM25_USE_CHAR4
@@ -365,6 +367,33 @@ def normalize_bm25_scores(scores: dict) -> dict:
     }
 
 
+def cosine_score_matrix(query_embeddings, catalog_embeddings, channel):
+    scores = util.cos_sim(query_embeddings, catalog_embeddings).cpu()
+    if not torch.isfinite(scores).all():
+        raise ValueError(f"{channel} similarities contain non-finite values.")
+    return scores
+
+
+def normalize_database_scores(description_scores, table_scores, bm25_scores):
+    return (
+        min_max_normalize(description_scores),
+        min_max_normalize(table_scores),
+        normalize_bm25_scores(bm25_scores),
+    )
+
+
+def select_database(database_names, description_scores, table_scores, bm25_scores):
+    def ranking_key(name):
+        score = (
+            DESCRIPTION_WEIGHT * description_scores[name]
+            + TABLE_WEIGHT * table_scores[name]
+            + BM25_WEIGHT * bm25_scores[name]
+        )
+        return -score, name
+
+    return min(database_names, key=ranking_key)
+
+
 def validate_hyperparameters():
     if MAX_VALUES_PER_COLUMN < 0:
         raise ValueError("MAX_VALUES_PER_COLUMN must be at least 0.")
@@ -447,12 +476,9 @@ def extract_DB(
         QUERY_INSTRUCTION + sample["question"]
         for sample in data
     ])
-    description_similarity_matrix = util.cos_sim(
-        query_embeddings,
-        description_embeddings,
-    ).cpu()
-    if not torch.isfinite(description_similarity_matrix).all():
-        raise ValueError("Description similarities contain non-finite values.")
+    description_similarity_matrix = cosine_score_matrix(
+        query_embeddings, description_embeddings, "Description"
+    )
 
     if memory_efficient:
         table_db_score_matrix = aggregate_table_embedding_scores_memory_efficient(
@@ -462,12 +488,9 @@ def extract_DB(
             database_names,
         )
     else:
-        table_similarity_matrix = util.cos_sim(
-            query_embeddings,
-            table_embeddings,
-        ).cpu()
-        if not torch.isfinite(table_similarity_matrix).all():
-            raise ValueError("Table similarities contain non-finite values.")
+        table_similarity_matrix = cosine_score_matrix(
+            query_embeddings, table_embeddings, "Table"
+        )
 
         table_indices_by_db = build_table_indices_by_db(table_docs)
         table_db_score_matrix = aggregate_table_embedding_scores(
@@ -494,22 +517,10 @@ def extract_DB(
             database_names,
         )
 
-        normalized_description_scores = min_max_normalize(description_scores)
-        normalized_table_scores = min_max_normalize(table_scores)
-        normalized_bm25_scores = normalize_bm25_scores(bm25_scores)
-
-        final_scores = {
-            db_name: (
-                DESCRIPTION_WEIGHT * normalized_description_scores[db_name]
-                + TABLE_WEIGHT * normalized_table_scores[db_name]
-                + BM25_WEIGHT * normalized_bm25_scores[db_name]
-            )
-            for db_name in database_names
-        }
-        db_result = min(
-            database_names,
-            key=lambda db_name: (-final_scores[db_name], db_name),
+        normalized_scores = normalize_database_scores(
+            description_scores, table_scores, bm25_scores
         )
+        db_result = select_database(database_names, *normalized_scores)
 
         item = {
             "question_id": sample_question_id(sample, question_id),

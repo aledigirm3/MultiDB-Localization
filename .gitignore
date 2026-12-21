@@ -210,6 +210,7 @@ __marimo__/
 results/
 dev_databases/
 agent.md
-iterative_jar/
+/results_DB_retrieval_JARiterative/iterative_jar/cache/
+!/results_EDBT2027/sqale/historical/SQALE3_hybrid.stdout.log
 SQALE3/
 SQALE3-ambiguous/

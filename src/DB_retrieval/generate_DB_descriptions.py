@@ -12,7 +12,7 @@ from llm import query_bedrock
 from ansi_colors import *
 
 
-PROMPT_PATH = "./DB_description_prompt.txt"
+PROMPT_PATH = Path(__file__).with_name("DB_description_prompt.txt")
 DEFAULT_MAX_ATTEMPTS = 3
 REPLACE_RETRIES = 7
 REPLACE_RETRY_DELAY_SECONDS = 0.5
@@ -79,6 +79,8 @@ def generate_DB_descriptions(
     file_path: str,
     output_file_name: str,
     replicate_ambiguous_clones: bool = False,
+    *,
+    query_function=query_bedrock,
 ) -> None:
     """Generates descriptions and resumes from an atomic per-output checkpoint."""
     with open(PROMPT_PATH, "r", encoding="utf-8") as file:
@@ -152,7 +154,7 @@ def generate_DB_descriptions(
 
         for attempt in range(1, DEFAULT_MAX_ATTEMPTS + 1):
             try:
-                response = query_bedrock(
+                response = query_function(
                     messages=[
                         {"role": "system", "content": system_prompt},
                         {

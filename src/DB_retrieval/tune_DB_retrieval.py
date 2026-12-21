@@ -1,6 +1,5 @@
 import json
 import math
-import os
 import time
 from itertools import product
 from pathlib import Path
@@ -9,7 +8,6 @@ import numpy as np
 import torch
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-os.chdir(SCRIPT_DIR)
 
 import DB_extractor as db_retrieval
 from embedder import Embedder

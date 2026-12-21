@@ -6,11 +6,14 @@ from data_manipulation import create_db_schema_dictionary
 from llm import query_bedrock
 import paths
 from ansi_colors import *
-from prompts import REDUCTION_ORIENTED, SR_ORIENTED
+if __package__:
+    from .prompts import REDUCTION_ORIENTED, SR_ORIENTED
+else:
+    from prompts import REDUCTION_ORIENTED, SR_ORIENTED
 import time
 
 
-def get_llm_response(query: str, schema: str, prompt_type: str) -> str:
+def get_llm_response(query: str, schema: str, prompt_type: str, *, query_function=query_bedrock) -> str:
     """
     Function to extract relevant attributes from a natural language query and a given schema subset.
     
@@ -37,7 +40,7 @@ def get_llm_response(query: str, schema: str, prompt_type: str) -> str:
 [RELEVANT TABLES SCHEMA]:
 {schema}"""
     
-    return query_bedrock(messages=[
+    return query_function(messages=[
         {
             "role": "system",
             "content": system_prompt

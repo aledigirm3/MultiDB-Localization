@@ -1,0 +1,31 @@
+# Preserve raw bytes for revision artifacts and scripts with recorded SHA-256 hashes.
+/results_EDBT2027/** -text
+/analysis/edbt2027/** -text
+/src/DB_retrieval/iterative_jar/** -text
+/results_DB_retrieval_JARiterative/iterative_jar/*.json -text
+
+# Match the line endings of the existing benchmark inputs used by the experiments.
+/datasets/**/*.json text eol=crlf
+/datasets/ARCHER/dev_tables.json text eol=lf
+/datasets/BIRDtrain/dev.json text eol=lf
+/datasets/BIRDtrain/dev_tables.json text eol=lf
+/datasets/SPIDERdev1.0/dev.json text eol=lf
+/datasets/SPIDERdev1.0/dev_tables.json text eol=lf
+/datasets/SPIDERtrain/dev.json text eol=lf
+/results_DB_retrieval_tune_BIRDtrain/**/*.json text eol=crlf
+/results_DB_retrieval_ablation/**/*.json text eol=crlf
+/results_DB_retrieval_JARiterative/DB_retrieval/*.json text eol=crlf
+/results_DB_retrieval_baseline_gpt-oss-120/**/*.json text eol=crlf
+/results_gpt-oss-120b-R/**/*.json text eol=crlf
+/results_gpt-oss-120b-SR/**/*.json text eol=crlf
+/src/DB_retrieval/DB_descriptions/*.json text eol=crlf
+/src/DB_retrieval/DB_description_prompt.txt text eol=crlf
+/src/schema_linking/tables_extraction/*_table_descriptions.json text eol=crlf
+/src/schema_linking/tables_extraction/BIRDdev_table_descriptions.json -text
+/src/schema_linking/tables_extraction/table_description_prompt.txt -text
+/src/DB_retrieval/DB_extractor.py text eol=crlf
+/src/data_manipulation.py text eol=crlf
+/src/schema_linking/tables_extraction/tables_extractor.py text eol=crlf
+/src/schema_linking/attributes_extraction/attributes_extractor.py text eol=crlf
+/src/schema_linking/attributes_extraction/prompts.py text eol=crlf
+/src_DB_retrieval_baseline/DB_extractor_llm.py text eol=lf
