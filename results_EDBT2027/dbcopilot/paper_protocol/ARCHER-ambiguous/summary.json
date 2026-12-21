@@ -1,0 +1,41 @@
+{
+  "dataset": "ARCHER-ambiguous",
+  "checkpoint_sha256": "4a0e2aa66ad035ffd5402a8ce54f366d2456abc3edf54dee88eaf42293a81eb8",
+  "workloads": {
+    "original": {
+      "questions": 28,
+      "correct": 4,
+      "db_recall_at_1": 0.14285714285714285,
+      "top5_correct": 28,
+      "db_recall_at_5": 1.0,
+      "queries_with_five_candidates": 10,
+      "family_correct": 28,
+      "family_accuracy": 1.0,
+      "invalid_database_predictions": 0,
+      "invalid_schema_sequences": 2
+    },
+    "paraphrase": {
+      "questions": 28,
+      "correct": 5,
+      "db_recall_at_1": 0.17857142857142858,
+      "top5_correct": 28,
+      "db_recall_at_5": 1.0,
+      "queries_with_five_candidates": 6,
+      "family_correct": 27,
+      "family_accuracy": 0.9642857142857143,
+      "invalid_database_predictions": 0,
+      "invalid_schema_sequences": 1
+    }
+  },
+  "hybrid_original_reference": {
+    "status": "aligned",
+    "correct": 25,
+    "db_recall_at_1": 0.8928571428571429,
+    "sha256": "623269a63d1395c29b48d59eb1f2599a205a575b04c21406822a970c34995b17"
+  },
+  "paired": {
+    "correct_to_wrong": 3,
+    "wrong_to_correct": 4,
+    "changed_db": 8
+  }
+}

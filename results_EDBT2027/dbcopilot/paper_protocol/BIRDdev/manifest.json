@@ -1,0 +1,28 @@
+{
+  "dataset": "BIRDdev",
+  "upstream_revision": "17a75d46008e1935854b4f03bece8cf6079797ab",
+  "schema_sha256": "9437dae69a240ecbe7abbc35c903f842b00d896fb1ef505daaf04521a7f577e3",
+  "converted_schema_sha256": "ca2204fba1156638e170d689cda95011962b21b3155c3c224138772f902a7731",
+  "candidate_database_ids": [
+    "california_schools",
+    "card_games",
+    "codebase_community",
+    "debit_card_specializing",
+    "european_football_2",
+    "financial",
+    "formula_1",
+    "student_club",
+    "superhero",
+    "thrombosis_prediction",
+    "toxicology"
+  ],
+  "candidate_tables": 75,
+  "test_questions": {
+    "original": 1534
+  },
+  "test_inputs": {
+    "questions_sha256": "507a3aef3ca16fc7a54a0f99fe03f35f7990439932916e84756a398303786032"
+  },
+  "graph_source": "upstream prepare_data.py and schema2graph",
+  "questioner_trained_on_source_workload": false
+}

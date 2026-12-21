@@ -1,0 +1,27 @@
+{
+  "dataset": "ARCHER",
+  "upstream_revision": "17a75d46008e1935854b4f03bece8cf6079797ab",
+  "schema_sha256": "3bd75cc2bc34e6b067990b2b98c5e6828d149cb949588968fb9bb7a66b1b0887",
+  "converted_schema_sha256": "03c3da4cfbd8762b6b0d4832c2a41df8cdf9ea9549b2d53bea55e93ad47a1847",
+  "candidate_database_ids": [
+    "bike_1",
+    "concert_singer",
+    "customers_and_products_contacts",
+    "driving_school",
+    "formula_1",
+    "hospital_1",
+    "riding_club",
+    "soccer_1",
+    "wine_1",
+    "world_1"
+  ],
+  "candidate_tables": 66,
+  "test_questions": {
+    "original": 518
+  },
+  "test_inputs": {
+    "questions_sha256": "b59fc7aa9a7a366d9e28a72906bc115e0adb18271fd48bdc47a15204b9925694"
+  },
+  "graph_source": "upstream prepare_data.py and schema2graph",
+  "questioner_trained_on_source_workload": false
+}

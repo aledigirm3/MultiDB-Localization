@@ -1,0 +1,5 @@
+﻿dataset,wording,db_candidates,synthetic_questions,epochs,questioner_trained_on_source_workload,db_recall_at_1,db_recall_at_5,correct,questions,family_accuracy,checkpoint_sha256
+SPIDERdev1.0-ambiguous,original,12,320,1,False,0.08823529411764706,0.38235294117647056,3,34,0.11764705882352941,cfd9c6209bde2e27da0978a95e4ac60bc152f7bcdc65513ef68418470775b910
+SPIDERdev1.0-ambiguous,paraphrase,12,320,1,False,0.08823529411764706,0.38235294117647056,3,34,0.11764705882352941,cfd9c6209bde2e27da0978a95e4ac60bc152f7bcdc65513ef68418470775b910
+ARCHER-ambiguous,original,18,320,1,False,0.0,0.6428571428571429,0,28,0.14285714285714285,41c03b1e38c80d45aa61c5572bf4dfe9aaf5fb60dc2dcba36c22e5f9a187ecee
+ARCHER-ambiguous,paraphrase,18,320,1,False,0.0,0.7857142857142857,0,28,0.17857142857142858,41c03b1e38c80d45aa61c5572bf4dfe9aaf5fb60dc2dcba36c22e5f9a187ecee

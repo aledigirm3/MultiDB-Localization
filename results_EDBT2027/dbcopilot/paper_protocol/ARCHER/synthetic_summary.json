@@ -1,0 +1,21 @@
+{
+  "questions": 100000,
+  "distinct_schema_prompts": 71565,
+  "distinct_synthetic_questions": 59131,
+  "db_samples": {
+    "concert_singer": 10088,
+    "driving_school": 10011,
+    "soccer_1": 9985,
+    "formula_1": 9891,
+    "customers_and_products_contacts": 9914,
+    "world_1": 9845,
+    "riding_club": 10070,
+    "wine_1": 10036,
+    "hospital_1": 10127,
+    "bike_1": 10033
+  },
+  "covered_tables": 66,
+  "total_tables": 66,
+  "sha256": "fe9d0aba3bbf768ebbc5d9924f24725782ad852ac6de1ee4e56bd9457ba43249",
+  "last_session_seconds": 1255.5211322000032
+}

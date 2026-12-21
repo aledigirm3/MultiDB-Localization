@@ -1,0 +1,37 @@
+{
+  "dataset": "ARCHER-ambiguous",
+  "upstream_revision": "17a75d46008e1935854b4f03bece8cf6079797ab",
+  "schema_sha256": "d609d51eafa00e039e31bcdc6939ac46766707f71911ed3353cf9e0450a8fb26",
+  "converted_schema_sha256": "1a3e52356d3eff529d6e7e5e5d5a6d2763a3e532a5595d747a98945bf0aa8c58",
+  "candidate_database_ids": [
+    "bike_1_1",
+    "bike_1_2",
+    "bike_1_3",
+    "customers_and_products_contacts_1",
+    "customers_and_products_contacts_2",
+    "customers_and_products_contacts_3",
+    "formula_1_1",
+    "formula_1_2",
+    "formula_1_3",
+    "soccer_1_1",
+    "soccer_1_2",
+    "soccer_1_3",
+    "wine_1_1",
+    "wine_1_2",
+    "wine_1_3",
+    "world_1_1",
+    "world_1_2",
+    "world_1_3"
+  ],
+  "candidate_tables": 108,
+  "test_questions": {
+    "original": 28,
+    "paraphrase": 28
+  },
+  "test_inputs": {
+    "questions_sha256": "04f5a87721b41da0e0fd6aaeb1920a41aed423bff647def3dd36de432ef08869",
+    "paraphrases_sha256": "4af3122a1ccb49adbf35d3347b536459d0ebbe71ed65b2312ab6cad69767a768"
+  },
+  "graph_source": "upstream prepare_data.py and schema2graph",
+  "questioner_trained_on_source_workload": false
+}

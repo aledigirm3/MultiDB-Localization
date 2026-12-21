@@ -1,0 +1,28 @@
+{
+  "questions": 64,
+  "distinct_schema_prompts": 64,
+  "distinct_synthetic_questions": 64,
+  "db_samples": {
+    "customers_and_products_contacts_1": 4,
+    "bike_1_1": 4,
+    "formula_1_3": 4,
+    "customers_and_products_contacts_3": 6,
+    "soccer_1_2": 4,
+    "world_1_2": 1,
+    "world_1_3": 5,
+    "formula_1_2": 4,
+    "formula_1_1": 5,
+    "world_1_1": 4,
+    "customers_and_products_contacts_2": 3,
+    "bike_1_2": 4,
+    "soccer_1_1": 3,
+    "wine_1_3": 3,
+    "wine_1_1": 3,
+    "wine_1_2": 3,
+    "bike_1_3": 4
+  },
+  "covered_tables": 74,
+  "total_tables": 108,
+  "sha256": "0c528363d3ba02abd4648431bf83ba4d22d93dbb224e547aef4b596ae0762c74",
+  "last_session_seconds": 5.054615500001091
+}

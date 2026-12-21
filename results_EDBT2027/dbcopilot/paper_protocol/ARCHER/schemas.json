@@ -1,0 +1,3168 @@
+{
+  "bike_1": [
+    {
+      "name": "station",
+      "normalized_name": "station",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "lat",
+          "normalized_name": "lat",
+          "type": "numeric"
+        },
+        {
+          "name": "long",
+          "normalized_name": "long",
+          "type": "numeric"
+        },
+        {
+          "name": "dock_count",
+          "normalized_name": "dock count",
+          "type": "integer"
+        },
+        {
+          "name": "city",
+          "normalized_name": "city",
+          "type": "text"
+        },
+        {
+          "name": "installation_date",
+          "normalized_name": "installation date",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "status",
+      "normalized_name": "status",
+      "columns": [
+        {
+          "name": "station_id",
+          "normalized_name": "station id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "station",
+            "column": "id"
+          }
+        },
+        {
+          "name": "bikes_available",
+          "normalized_name": "bikes available",
+          "type": "integer"
+        },
+        {
+          "name": "docks_available",
+          "normalized_name": "docks available",
+          "type": "integer"
+        },
+        {
+          "name": "time",
+          "normalized_name": "time",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "trip",
+      "normalized_name": "trip",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "duration",
+          "normalized_name": "duration",
+          "type": "integer"
+        },
+        {
+          "name": "start_date",
+          "normalized_name": "start date",
+          "type": "text"
+        },
+        {
+          "name": "start_station_name",
+          "normalized_name": "start station name",
+          "type": "text"
+        },
+        {
+          "name": "start_station_id",
+          "normalized_name": "start station id",
+          "type": "integer"
+        },
+        {
+          "name": "end_date",
+          "normalized_name": "end date",
+          "type": "text"
+        },
+        {
+          "name": "end_station_name",
+          "normalized_name": "end station name",
+          "type": "text"
+        },
+        {
+          "name": "end_station_id",
+          "normalized_name": "end station id",
+          "type": "integer"
+        },
+        {
+          "name": "bike_id",
+          "normalized_name": "bike id",
+          "type": "integer"
+        },
+        {
+          "name": "subscription_type",
+          "normalized_name": "subscription type",
+          "type": "text"
+        },
+        {
+          "name": "zip_code",
+          "normalized_name": "zip code",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "name": "weather",
+      "normalized_name": "weather",
+      "columns": [
+        {
+          "name": "date",
+          "normalized_name": "date",
+          "type": "text"
+        },
+        {
+          "name": "max_temperature_f",
+          "normalized_name": "max temperature f",
+          "type": "integer"
+        },
+        {
+          "name": "mean_temperature_f",
+          "normalized_name": "mean temperature f",
+          "type": "integer"
+        },
+        {
+          "name": "min_temperature_f",
+          "normalized_name": "min temperature f",
+          "type": "integer"
+        },
+        {
+          "name": "max_dew_point_f",
+          "normalized_name": "max dew point f",
+          "type": "integer"
+        },
+        {
+          "name": "mean_dew_point_f",
+          "normalized_name": "mean dew point f",
+          "type": "integer"
+        },
+        {
+          "name": "min_dew_point_f",
+          "normalized_name": "min dew point f",
+          "type": "integer"
+        },
+        {
+          "name": "max_humidity",
+          "normalized_name": "max humidity",
+          "type": "integer"
+        },
+        {
+          "name": "mean_humidity",
+          "normalized_name": "mean humidity",
+          "type": "integer"
+        },
+        {
+          "name": "min_humidity",
+          "normalized_name": "min humidity",
+          "type": "integer"
+        },
+        {
+          "name": "max_sea_level_pressure_inches",
+          "normalized_name": "max sea level pressure inches",
+          "type": "numeric"
+        },
+        {
+          "name": "mean_sea_level_pressure_inches",
+          "normalized_name": "mean sea level pressure inches",
+          "type": "numeric"
+        },
+        {
+          "name": "min_sea_level_pressure_inches",
+          "normalized_name": "min sea level pressure inches",
+          "type": "numeric"
+        },
+        {
+          "name": "max_visibility_miles",
+          "normalized_name": "max visibility miles",
+          "type": "integer"
+        },
+        {
+          "name": "mean_visibility_miles",
+          "normalized_name": "mean visibility miles",
+          "type": "integer"
+        },
+        {
+          "name": "min_visibility_miles",
+          "normalized_name": "min visibility miles",
+          "type": "integer"
+        },
+        {
+          "name": "max_wind_speed_mph",
+          "normalized_name": "max wind Speed mph",
+          "type": "integer"
+        },
+        {
+          "name": "mean_wind_speed_mph",
+          "normalized_name": "mean wind speed mph",
+          "type": "integer"
+        },
+        {
+          "name": "max_gust_speed_mph",
+          "normalized_name": "max gust speed mph",
+          "type": "integer"
+        },
+        {
+          "name": "precipitation_inches",
+          "normalized_name": "precipitation inches",
+          "type": "integer"
+        },
+        {
+          "name": "cloud_cover",
+          "normalized_name": "cloud cover",
+          "type": "integer"
+        },
+        {
+          "name": "events",
+          "normalized_name": "events",
+          "type": "text"
+        },
+        {
+          "name": "wind_dir_degrees",
+          "normalized_name": "wind dir degrees",
+          "type": "integer"
+        },
+        {
+          "name": "zip_code",
+          "normalized_name": "zip code",
+          "type": "integer"
+        }
+      ]
+    }
+  ],
+  "concert_singer": [
+    {
+      "name": "stadium",
+      "normalized_name": "stadium",
+      "columns": [
+        {
+          "name": "stadium_id",
+          "normalized_name": "Stadium ID",
+          "type": "int",
+          "primary_key": true
+        },
+        {
+          "name": "location",
+          "normalized_name": "Location",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "text"
+        },
+        {
+          "name": "capacity",
+          "normalized_name": "Capacity",
+          "type": "int"
+        },
+        {
+          "name": "highest",
+          "normalized_name": "Highest",
+          "type": "int"
+        },
+        {
+          "name": "lowest",
+          "normalized_name": "Lowest",
+          "type": "int"
+        },
+        {
+          "name": "average",
+          "normalized_name": "Average",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "name": "singer",
+      "normalized_name": "singer",
+      "columns": [
+        {
+          "name": "singer_id",
+          "normalized_name": "Singer ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "singer_in_concert",
+            "column": "singer_id"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "Country",
+          "type": "text"
+        },
+        {
+          "name": "song_name",
+          "normalized_name": "Song Name",
+          "type": "text"
+        },
+        {
+          "name": "song_release_year",
+          "normalized_name": "Song release year",
+          "type": "text"
+        },
+        {
+          "name": "age",
+          "normalized_name": "Age",
+          "type": "int"
+        },
+        {
+          "name": "is_male",
+          "normalized_name": "Is male",
+          "type": "bool"
+        }
+      ]
+    },
+    {
+      "name": "concert",
+      "normalized_name": "concert",
+      "columns": [
+        {
+          "name": "concert_id",
+          "normalized_name": "concert ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "singer_in_concert",
+            "column": "concert_id"
+          }
+        },
+        {
+          "name": "concert_name",
+          "normalized_name": "concert Name",
+          "type": "text"
+        },
+        {
+          "name": "theme",
+          "normalized_name": "Theme",
+          "type": "text"
+        },
+        {
+          "name": "stadium_id",
+          "normalized_name": "Stadium ID",
+          "type": "text",
+          "foreign_key": {
+            "table": "stadium",
+            "column": "stadium_id"
+          }
+        },
+        {
+          "name": "year",
+          "normalized_name": "Year",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "singer_in_concert",
+      "normalized_name": "singer in concert",
+      "columns": [
+        {
+          "name": "concert_id",
+          "normalized_name": "concert ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "concert",
+            "column": "concert_id"
+          }
+        },
+        {
+          "name": "singer_id",
+          "normalized_name": "Singer ID",
+          "type": "text",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "singer",
+            "column": "singer_id"
+          }
+        }
+      ]
+    }
+  ],
+  "customers_and_products_contacts": [
+    {
+      "name": "addresses",
+      "normalized_name": "Addresses",
+      "columns": [
+        {
+          "name": "address_id",
+          "normalized_name": "address id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "line_1_number_building",
+          "normalized_name": "line 1 number building",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "city",
+          "normalized_name": "city",
+          "type": "varchar(50)"
+        },
+        {
+          "name": "zip_postcode",
+          "normalized_name": "zip postcode",
+          "type": "varchar(20)"
+        },
+        {
+          "name": "state_province_county",
+          "normalized_name": "state province county",
+          "type": "varchar(50)"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "varchar(50)"
+        }
+      ]
+    },
+    {
+      "name": "products",
+      "normalized_name": "Products",
+      "columns": [
+        {
+          "name": "product_id",
+          "normalized_name": "product id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "product_type_code",
+          "normalized_name": "product type code",
+          "type": "varchar(15)"
+        },
+        {
+          "name": "product_name",
+          "normalized_name": "product name",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "product_price",
+          "normalized_name": "product price",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "name": "customers",
+      "normalized_name": "Customers",
+      "columns": [
+        {
+          "name": "customer_id",
+          "normalized_name": "customer id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "payment_method_code",
+          "normalized_name": "payment method code",
+          "type": "varchar(15)"
+        },
+        {
+          "name": "customer_number",
+          "normalized_name": "customer number",
+          "type": "varchar(20)"
+        },
+        {
+          "name": "customer_name",
+          "normalized_name": "customer name",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "customer_address",
+          "normalized_name": "customer address",
+          "type": "varchar(255)"
+        },
+        {
+          "name": "customer_phone",
+          "normalized_name": "customer phone",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "customer_email",
+          "normalized_name": "customer email",
+          "type": "varchar(80)"
+        }
+      ]
+    },
+    {
+      "name": "contacts",
+      "normalized_name": "Contacts",
+      "columns": [
+        {
+          "name": "contact_id",
+          "normalized_name": "contact id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "customer_id",
+          "normalized_name": "customer id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "customers",
+            "column": "customer_id"
+          }
+        },
+        {
+          "name": "gender",
+          "normalized_name": "gender",
+          "type": "varchar(1)"
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "varchar(50)"
+        },
+        {
+          "name": "contact_phone",
+          "normalized_name": "contact phone",
+          "type": "varchar(80)"
+        }
+      ]
+    },
+    {
+      "name": "customer_address_history",
+      "normalized_name": "Customer Address History",
+      "columns": [
+        {
+          "name": "customer_id",
+          "normalized_name": "customer id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "customers",
+            "column": "customer_id"
+          }
+        },
+        {
+          "name": "address_id",
+          "normalized_name": "address id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "addresses",
+            "column": "address_id"
+          }
+        },
+        {
+          "name": "date_from",
+          "normalized_name": "date from",
+          "type": "datetime"
+        },
+        {
+          "name": "date_to",
+          "normalized_name": "date to",
+          "type": "datetime"
+        }
+      ]
+    },
+    {
+      "name": "customer_orders",
+      "normalized_name": "Customer Orders",
+      "columns": [
+        {
+          "name": "order_id",
+          "normalized_name": "order id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "customer_id",
+          "normalized_name": "customer id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "customers",
+            "column": "customer_id"
+          }
+        },
+        {
+          "name": "order_date",
+          "normalized_name": "order date",
+          "type": "datetime"
+        },
+        {
+          "name": "order_status_code",
+          "normalized_name": "order status code",
+          "type": "varchar(15)"
+        }
+      ]
+    },
+    {
+      "name": "order_items",
+      "normalized_name": "Order Items",
+      "columns": [
+        {
+          "name": "order_item_id",
+          "normalized_name": "order item id",
+          "type": "integer"
+        },
+        {
+          "name": "order_id",
+          "normalized_name": "order id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "customer_orders",
+            "column": "order_id"
+          }
+        },
+        {
+          "name": "product_id",
+          "normalized_name": "product id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "products",
+            "column": "product_id"
+          }
+        },
+        {
+          "name": "order_quantity",
+          "normalized_name": "order quantity",
+          "type": "varchar(80)"
+        }
+      ]
+    }
+  ],
+  "driving_school": [
+    {
+      "name": "addresses",
+      "normalized_name": "Addresses",
+      "columns": [
+        {
+          "name": "address_id",
+          "normalized_name": "address id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "line_1_number_building",
+          "normalized_name": "line 1 number building",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "city",
+          "normalized_name": "city",
+          "type": "varchar(50)"
+        },
+        {
+          "name": "zip_postcode",
+          "normalized_name": "zip postcode",
+          "type": "varchar(20)"
+        },
+        {
+          "name": "state_province_county",
+          "normalized_name": "state province county",
+          "type": "varchar(50)"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "varchar(50)"
+        }
+      ]
+    },
+    {
+      "name": "staff",
+      "normalized_name": "Staff",
+      "columns": [
+        {
+          "name": "staff_id",
+          "normalized_name": "staff id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "staff_address_id",
+          "normalized_name": "staff address id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "addresses",
+            "column": "address_id"
+          }
+        },
+        {
+          "name": "nickname",
+          "normalized_name": "nickname",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "middle_name",
+          "normalized_name": "middle name",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "date_of_birth",
+          "normalized_name": "date of birth",
+          "type": "datetime"
+        },
+        {
+          "name": "date_joined_staff",
+          "normalized_name": "date joined staff",
+          "type": "datetime"
+        },
+        {
+          "name": "date_left_staff",
+          "normalized_name": "date left staff",
+          "type": "datetime"
+        }
+      ]
+    },
+    {
+      "name": "vehicles",
+      "normalized_name": "Vehicles",
+      "columns": [
+        {
+          "name": "vehicle_id",
+          "normalized_name": "vehicle id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "vehicle_details",
+          "normalized_name": "vehicle details",
+          "type": "varchar(255)"
+        }
+      ]
+    },
+    {
+      "name": "customers",
+      "normalized_name": "Customers",
+      "columns": [
+        {
+          "name": "customer_id",
+          "normalized_name": "customer id",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "customer_payments",
+            "column": "customer_id"
+          }
+        },
+        {
+          "name": "customer_address_id",
+          "normalized_name": "customer address id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "addresses",
+            "column": "address_id"
+          }
+        },
+        {
+          "name": "customer_status_code",
+          "normalized_name": "customer status code",
+          "type": "varchar(15)"
+        },
+        {
+          "name": "date_became_customer",
+          "normalized_name": "date became customer",
+          "type": "datetime"
+        },
+        {
+          "name": "date_of_birth",
+          "normalized_name": "date of birth",
+          "type": "datetime"
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "varchar(80)"
+        },
+        {
+          "name": "amount_outstanding",
+          "normalized_name": "amount outstanding",
+          "type": "double"
+        },
+        {
+          "name": "email_address",
+          "normalized_name": "email address",
+          "type": "varchar(250)"
+        },
+        {
+          "name": "phone_number",
+          "normalized_name": "phone number",
+          "type": "varchar(255)"
+        },
+        {
+          "name": "cell_mobile_phone_number",
+          "normalized_name": "cell mobile phone number",
+          "type": "varchar(255)"
+        }
+      ]
+    },
+    {
+      "name": "customer_payments",
+      "normalized_name": "Customer Payments",
+      "columns": [
+        {
+          "name": "customer_id",
+          "normalized_name": "customer id",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "customers",
+            "column": "customer_id"
+          }
+        },
+        {
+          "name": "datetime_payment",
+          "normalized_name": "datetime payment",
+          "type": "datetime",
+          "primary_key": true
+        },
+        {
+          "name": "payment_method_code",
+          "normalized_name": "payment method code",
+          "type": "varchar(10)"
+        },
+        {
+          "name": "amount_payment",
+          "normalized_name": "amount payment",
+          "type": "double"
+        }
+      ]
+    },
+    {
+      "name": "lessons",
+      "normalized_name": "Lessons",
+      "columns": [
+        {
+          "name": "lesson_id",
+          "normalized_name": "lesson id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "customer_id",
+          "normalized_name": "customer id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "customers",
+            "column": "customer_id"
+          }
+        },
+        {
+          "name": "lesson_status_code",
+          "normalized_name": "lesson status code",
+          "type": "varchar(15)"
+        },
+        {
+          "name": "staff_id",
+          "normalized_name": "staff id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "staff",
+            "column": "staff_id"
+          }
+        },
+        {
+          "name": "vehicle_id",
+          "normalized_name": "vehicle id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "vehicles",
+            "column": "vehicle_id"
+          }
+        },
+        {
+          "name": "lesson_date",
+          "normalized_name": "lesson date",
+          "type": "datetime"
+        },
+        {
+          "name": "lesson_time",
+          "normalized_name": "lesson time",
+          "type": "varchar(10)"
+        },
+        {
+          "name": "price",
+          "normalized_name": "price",
+          "type": "double"
+        }
+      ]
+    }
+  ],
+  "formula_1": [
+    {
+      "name": "circuits",
+      "normalized_name": "circuits",
+      "columns": [
+        {
+          "name": "circuitid",
+          "normalized_name": "circuitId",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "circuitref",
+          "normalized_name": "circuitRef",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "location",
+          "normalized_name": "location",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        },
+        {
+          "name": "lat",
+          "normalized_name": "lat",
+          "type": "real"
+        },
+        {
+          "name": "lng",
+          "normalized_name": "lng",
+          "type": "real"
+        },
+        {
+          "name": "alt",
+          "normalized_name": "alt",
+          "type": "text"
+        },
+        {
+          "name": "url",
+          "normalized_name": "url",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "races",
+      "normalized_name": "races",
+      "columns": [
+        {
+          "name": "raceid",
+          "normalized_name": "raceId",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "pitstops",
+            "column": "raceid"
+          }
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "integer",
+          "foreign_key": {
+            "table": "seasons",
+            "column": "year"
+          }
+        },
+        {
+          "name": "round",
+          "normalized_name": "round",
+          "type": "integer"
+        },
+        {
+          "name": "circuitid",
+          "normalized_name": "circuitId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "circuits",
+            "column": "circuitid"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "date",
+          "normalized_name": "date",
+          "type": "text"
+        },
+        {
+          "name": "time",
+          "normalized_name": "time",
+          "type": "text"
+        },
+        {
+          "name": "url",
+          "normalized_name": "url",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "drivers",
+      "normalized_name": "drivers",
+      "columns": [
+        {
+          "name": "driverid",
+          "normalized_name": "driverId",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "pitstops",
+            "column": "driverid"
+          }
+        },
+        {
+          "name": "driverref",
+          "normalized_name": "driverRef",
+          "type": "text"
+        },
+        {
+          "name": "number",
+          "normalized_name": "number",
+          "type": "text"
+        },
+        {
+          "name": "code",
+          "normalized_name": "code",
+          "type": "text"
+        },
+        {
+          "name": "forename",
+          "normalized_name": "forename",
+          "type": "text"
+        },
+        {
+          "name": "surname",
+          "normalized_name": "surname",
+          "type": "text"
+        },
+        {
+          "name": "dob",
+          "normalized_name": "dob",
+          "type": "text"
+        },
+        {
+          "name": "nationality",
+          "normalized_name": "nationality",
+          "type": "text"
+        },
+        {
+          "name": "url",
+          "normalized_name": "url",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "status",
+      "normalized_name": "status",
+      "columns": [
+        {
+          "name": "statusid",
+          "normalized_name": "statusId",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "status",
+          "normalized_name": "status",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "seasons",
+      "normalized_name": "seasons",
+      "columns": [
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "url",
+          "normalized_name": "url",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "constructors",
+      "normalized_name": "constructors",
+      "columns": [
+        {
+          "name": "constructorid",
+          "normalized_name": "constructorId",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "constructorref",
+          "normalized_name": "constructorRef",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "nationality",
+          "normalized_name": "nationality",
+          "type": "text"
+        },
+        {
+          "name": "url",
+          "normalized_name": "url",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "constructorstandings",
+      "normalized_name": "constructorStandings",
+      "columns": [
+        {
+          "name": "constructorstandingsid",
+          "normalized_name": "constructorStandingsId",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "raceid",
+          "normalized_name": "raceId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "races",
+            "column": "raceid"
+          }
+        },
+        {
+          "name": "constructorid",
+          "normalized_name": "constructorId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "constructors",
+            "column": "constructorid"
+          }
+        },
+        {
+          "name": "points",
+          "normalized_name": "points",
+          "type": "real"
+        },
+        {
+          "name": "position",
+          "normalized_name": "position",
+          "type": "integer"
+        },
+        {
+          "name": "positiontext",
+          "normalized_name": "positionText",
+          "type": "text"
+        },
+        {
+          "name": "wins",
+          "normalized_name": "wins",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "name": "results",
+      "normalized_name": "results",
+      "columns": [
+        {
+          "name": "resultid",
+          "normalized_name": "resultId",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "raceid",
+          "normalized_name": "raceId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "races",
+            "column": "raceid"
+          }
+        },
+        {
+          "name": "driverid",
+          "normalized_name": "driverId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "drivers",
+            "column": "driverid"
+          }
+        },
+        {
+          "name": "constructorid",
+          "normalized_name": "constructorId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "constructors",
+            "column": "constructorid"
+          }
+        },
+        {
+          "name": "number",
+          "normalized_name": "number",
+          "type": "integer"
+        },
+        {
+          "name": "grid",
+          "normalized_name": "grid",
+          "type": "integer"
+        },
+        {
+          "name": "position",
+          "normalized_name": "position",
+          "type": "text"
+        },
+        {
+          "name": "positiontext",
+          "normalized_name": "positionText",
+          "type": "text"
+        },
+        {
+          "name": "positionorder",
+          "normalized_name": "positionOrder",
+          "type": "integer"
+        },
+        {
+          "name": "points",
+          "normalized_name": "points",
+          "type": "real"
+        },
+        {
+          "name": "laps",
+          "normalized_name": "laps",
+          "type": "text"
+        },
+        {
+          "name": "time",
+          "normalized_name": "time",
+          "type": "text"
+        },
+        {
+          "name": "milliseconds",
+          "normalized_name": "milliseconds",
+          "type": "text"
+        },
+        {
+          "name": "fastestlap",
+          "normalized_name": "fastestLap",
+          "type": "text"
+        },
+        {
+          "name": "rank",
+          "normalized_name": "rank",
+          "type": "text"
+        },
+        {
+          "name": "fastestlaptime",
+          "normalized_name": "fastestLapTime",
+          "type": "text"
+        },
+        {
+          "name": "fastestlapspeed",
+          "normalized_name": "fastestLapSpeed",
+          "type": "text"
+        },
+        {
+          "name": "statusid",
+          "normalized_name": "statusId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "status",
+            "column": "statusid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "driverstandings",
+      "normalized_name": "driverStandings",
+      "columns": [
+        {
+          "name": "driverstandingsid",
+          "normalized_name": "driverStandingsId",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "raceid",
+          "normalized_name": "raceId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "races",
+            "column": "raceid"
+          }
+        },
+        {
+          "name": "driverid",
+          "normalized_name": "driverId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "drivers",
+            "column": "driverid"
+          }
+        },
+        {
+          "name": "points",
+          "normalized_name": "points",
+          "type": "real"
+        },
+        {
+          "name": "position",
+          "normalized_name": "position",
+          "type": "integer"
+        },
+        {
+          "name": "positiontext",
+          "normalized_name": "positionText",
+          "type": "text"
+        },
+        {
+          "name": "wins",
+          "normalized_name": "wins",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "name": "constructorresults",
+      "normalized_name": "constructorResults",
+      "columns": [
+        {
+          "name": "constructorresultsid",
+          "normalized_name": "constructorResultsId",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "raceid",
+          "normalized_name": "raceId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "races",
+            "column": "raceid"
+          }
+        },
+        {
+          "name": "constructorid",
+          "normalized_name": "constructorId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "constructors",
+            "column": "constructorid"
+          }
+        },
+        {
+          "name": "points",
+          "normalized_name": "points",
+          "type": "real"
+        },
+        {
+          "name": "status",
+          "normalized_name": "status",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "qualifying",
+      "normalized_name": "qualifying",
+      "columns": [
+        {
+          "name": "qualifyid",
+          "normalized_name": "qualifyId",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "raceid",
+          "normalized_name": "raceId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "races",
+            "column": "raceid"
+          }
+        },
+        {
+          "name": "driverid",
+          "normalized_name": "driverId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "drivers",
+            "column": "driverid"
+          }
+        },
+        {
+          "name": "constructorid",
+          "normalized_name": "constructorId",
+          "type": "integer",
+          "foreign_key": {
+            "table": "constructors",
+            "column": "constructorid"
+          }
+        },
+        {
+          "name": "number",
+          "normalized_name": "number",
+          "type": "integer"
+        },
+        {
+          "name": "position",
+          "normalized_name": "position",
+          "type": "integer"
+        },
+        {
+          "name": "q1",
+          "normalized_name": "q1",
+          "type": "text"
+        },
+        {
+          "name": "q2",
+          "normalized_name": "q2",
+          "type": "text"
+        },
+        {
+          "name": "q3",
+          "normalized_name": "q3",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "pitstops",
+      "normalized_name": "pitStops",
+      "columns": [
+        {
+          "name": "raceid",
+          "normalized_name": "raceId",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "races",
+            "column": "raceid"
+          }
+        },
+        {
+          "name": "driverid",
+          "normalized_name": "driverId",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "drivers",
+            "column": "driverid"
+          }
+        },
+        {
+          "name": "stop",
+          "normalized_name": "stop",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "lap",
+          "normalized_name": "lap",
+          "type": "integer",
+          "foreign_key": {
+            "table": "laptimes",
+            "column": "lap"
+          }
+        },
+        {
+          "name": "time",
+          "normalized_name": "time",
+          "type": "text"
+        },
+        {
+          "name": "duration",
+          "normalized_name": "duration",
+          "type": "text"
+        },
+        {
+          "name": "milliseconds",
+          "normalized_name": "milliseconds",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "name": "laptimes",
+      "normalized_name": "lapTimes",
+      "columns": [
+        {
+          "name": "raceid",
+          "normalized_name": "raceId",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "races",
+            "column": "raceid"
+          }
+        },
+        {
+          "name": "driverid",
+          "normalized_name": "driverId",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "drivers",
+            "column": "driverid"
+          }
+        },
+        {
+          "name": "lap",
+          "normalized_name": "lap",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "position",
+          "normalized_name": "position",
+          "type": "integer"
+        },
+        {
+          "name": "time",
+          "normalized_name": "time",
+          "type": "text"
+        },
+        {
+          "name": "milliseconds",
+          "normalized_name": "milliseconds",
+          "type": "integer"
+        }
+      ]
+    }
+  ],
+  "hospital_1": [
+    {
+      "name": "physician",
+      "normalized_name": "Physician",
+      "columns": [
+        {
+          "name": "employeeid",
+          "normalized_name": "EmployeeID",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "nurse",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "position",
+          "normalized_name": "Position",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "ssn",
+          "normalized_name": "SSN",
+          "type": "integer",
+          "foreign_key": {
+            "table": "patient",
+            "column": "ssn"
+          }
+        }
+      ]
+    },
+    {
+      "name": "department",
+      "normalized_name": "Department",
+      "columns": [
+        {
+          "name": "departmentid",
+          "normalized_name": "DepartmentID",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "head",
+          "normalized_name": "Head",
+          "type": "integer",
+          "foreign_key": {
+            "table": "physician",
+            "column": "employeeid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "affiliated_with",
+      "normalized_name": "Affiliated With",
+      "columns": [
+        {
+          "name": "physician",
+          "normalized_name": "Physician",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "physician",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "department",
+          "normalized_name": "Department",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "department",
+            "column": "departmentid"
+          }
+        },
+        {
+          "name": "primaryaffiliation",
+          "normalized_name": "PrimaryAffiliation",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "procedures",
+      "normalized_name": "Procedures",
+      "columns": [
+        {
+          "name": "code",
+          "normalized_name": "Code",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "medication",
+            "column": "code"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "cost",
+          "normalized_name": "Cost",
+          "type": "real"
+        }
+      ]
+    },
+    {
+      "name": "trained_in",
+      "normalized_name": "Trained In",
+      "columns": [
+        {
+          "name": "physician",
+          "normalized_name": "Physician",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "physician",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "treatment",
+          "normalized_name": "Treatment",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "procedures",
+            "column": "code"
+          }
+        },
+        {
+          "name": "certificationdate",
+          "normalized_name": "CertificationDate",
+          "type": "datetime"
+        },
+        {
+          "name": "certificationexpires",
+          "normalized_name": "CertificationExpires",
+          "type": "datetime"
+        }
+      ]
+    },
+    {
+      "name": "patient",
+      "normalized_name": "Patient",
+      "columns": [
+        {
+          "name": "ssn",
+          "normalized_name": "SSN",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "address",
+          "normalized_name": "Address",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "phone",
+          "normalized_name": "Phone",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "insuranceid",
+          "normalized_name": "InsuranceID",
+          "type": "integer"
+        },
+        {
+          "name": "pcp",
+          "normalized_name": "PCP",
+          "type": "integer",
+          "foreign_key": {
+            "table": "physician",
+            "column": "employeeid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "nurse",
+      "normalized_name": "Nurse",
+      "columns": [
+        {
+          "name": "employeeid",
+          "normalized_name": "EmployeeID",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "physician",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "position",
+          "normalized_name": "Position",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "registered",
+          "normalized_name": "Registered",
+          "type": "boolean"
+        },
+        {
+          "name": "ssn",
+          "normalized_name": "SSN",
+          "type": "integer",
+          "foreign_key": {
+            "table": "patient",
+            "column": "ssn"
+          }
+        }
+      ]
+    },
+    {
+      "name": "appointment",
+      "normalized_name": "Appointment",
+      "columns": [
+        {
+          "name": "appointmentid",
+          "normalized_name": "AppointmentID",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "patient",
+          "normalized_name": "Patient",
+          "type": "integer",
+          "foreign_key": {
+            "table": "patient",
+            "column": "ssn"
+          }
+        },
+        {
+          "name": "prepnurse",
+          "normalized_name": "PrepNurse",
+          "type": "integer",
+          "foreign_key": {
+            "table": "nurse",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "physician",
+          "normalized_name": "Physician",
+          "type": "integer",
+          "foreign_key": {
+            "table": "physician",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "start",
+          "normalized_name": "Start",
+          "type": "datetime"
+        },
+        {
+          "name": "end",
+          "normalized_name": "End",
+          "type": "datetime"
+        },
+        {
+          "name": "examinationroom",
+          "normalized_name": "ExaminationRoom",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "medication",
+      "normalized_name": "Medication",
+      "columns": [
+        {
+          "name": "code",
+          "normalized_name": "Code",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "procedures",
+            "column": "code"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "brand",
+          "normalized_name": "Brand",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "description",
+          "normalized_name": "Description",
+          "type": "varchar(30)"
+        }
+      ]
+    },
+    {
+      "name": "prescribes",
+      "normalized_name": "Prescribes",
+      "columns": [
+        {
+          "name": "physician",
+          "normalized_name": "Physician",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "physician",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "patient",
+          "normalized_name": "Patient",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "patient",
+            "column": "ssn"
+          }
+        },
+        {
+          "name": "medication",
+          "normalized_name": "Medication",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "medication",
+            "column": "code"
+          }
+        },
+        {
+          "name": "date",
+          "normalized_name": "Date",
+          "type": "datetime",
+          "primary_key": true
+        },
+        {
+          "name": "appointment",
+          "normalized_name": "Appointment",
+          "type": "integer",
+          "foreign_key": {
+            "table": "appointment",
+            "column": "appointmentid"
+          }
+        },
+        {
+          "name": "dose",
+          "normalized_name": "Dose",
+          "type": "varchar(30)"
+        }
+      ]
+    },
+    {
+      "name": "block",
+      "normalized_name": "Block",
+      "columns": [
+        {
+          "name": "blockfloor",
+          "normalized_name": "BlockFloor",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "on_call",
+            "column": "blockfloor"
+          }
+        },
+        {
+          "name": "blockcode",
+          "normalized_name": "BlockCode",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "on_call",
+            "column": "blockcode"
+          }
+        }
+      ]
+    },
+    {
+      "name": "room",
+      "normalized_name": "Room",
+      "columns": [
+        {
+          "name": "roomnumber",
+          "normalized_name": "RoomNumber",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "roomtype",
+          "normalized_name": "RoomType",
+          "type": "varchar(30)"
+        },
+        {
+          "name": "blockfloor",
+          "normalized_name": "BlockFloor",
+          "type": "integer",
+          "foreign_key": {
+            "table": "block",
+            "column": "blockfloor"
+          }
+        },
+        {
+          "name": "blockcode",
+          "normalized_name": "BlockCode",
+          "type": "integer",
+          "foreign_key": {
+            "table": "block",
+            "column": "blockcode"
+          }
+        },
+        {
+          "name": "unavailable",
+          "normalized_name": "Unavailable",
+          "type": "boolean"
+        }
+      ]
+    },
+    {
+      "name": "on_call",
+      "normalized_name": "On Call",
+      "columns": [
+        {
+          "name": "nurse",
+          "normalized_name": "Nurse",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "nurse",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "blockfloor",
+          "normalized_name": "BlockFloor",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "block",
+            "column": "blockfloor"
+          }
+        },
+        {
+          "name": "blockcode",
+          "normalized_name": "BlockCode",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "block",
+            "column": "blockcode"
+          }
+        },
+        {
+          "name": "oncallstart",
+          "normalized_name": "OnCallStart",
+          "type": "datetime",
+          "primary_key": true
+        },
+        {
+          "name": "oncallend",
+          "normalized_name": "OnCallEnd",
+          "type": "datetime",
+          "primary_key": true
+        }
+      ]
+    },
+    {
+      "name": "stay",
+      "normalized_name": "Stay",
+      "columns": [
+        {
+          "name": "stayid",
+          "normalized_name": "StayID",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "patient",
+          "normalized_name": "Patient",
+          "type": "integer",
+          "foreign_key": {
+            "table": "patient",
+            "column": "ssn"
+          }
+        },
+        {
+          "name": "room",
+          "normalized_name": "Room",
+          "type": "integer",
+          "foreign_key": {
+            "table": "room",
+            "column": "roomnumber"
+          }
+        },
+        {
+          "name": "staystart",
+          "normalized_name": "StayStart",
+          "type": "datetime"
+        },
+        {
+          "name": "stayend",
+          "normalized_name": "StayEnd",
+          "type": "datetime"
+        }
+      ]
+    },
+    {
+      "name": "undergoes",
+      "normalized_name": "Undergoes",
+      "columns": [
+        {
+          "name": "patient",
+          "normalized_name": "Patient",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "patient",
+            "column": "ssn"
+          }
+        },
+        {
+          "name": "procedures",
+          "normalized_name": "Procedures",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "procedures",
+            "column": "code"
+          }
+        },
+        {
+          "name": "stay",
+          "normalized_name": "Stay",
+          "type": "integer",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "stay",
+            "column": "stayid"
+          }
+        },
+        {
+          "name": "dateundergoes",
+          "normalized_name": "DateUndergoes",
+          "type": "datetime",
+          "primary_key": true
+        },
+        {
+          "name": "physician",
+          "normalized_name": "Physician",
+          "type": "integer",
+          "foreign_key": {
+            "table": "physician",
+            "column": "employeeid"
+          }
+        },
+        {
+          "name": "assistingnurse",
+          "normalized_name": "AssistingNurse",
+          "type": "integer",
+          "foreign_key": {
+            "table": "nurse",
+            "column": "employeeid"
+          }
+        }
+      ]
+    }
+  ],
+  "riding_club": [
+    {
+      "name": "player",
+      "normalized_name": "player",
+      "columns": [
+        {
+          "name": "player_id",
+          "normalized_name": "Player ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "player_coach",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "sponsor_name",
+          "normalized_name": "Sponsor name",
+          "type": "text"
+        },
+        {
+          "name": "player_name",
+          "normalized_name": "Player name",
+          "type": "text"
+        },
+        {
+          "name": "gender",
+          "normalized_name": "Gender",
+          "type": "text"
+        },
+        {
+          "name": "residence",
+          "normalized_name": "Residence",
+          "type": "text"
+        },
+        {
+          "name": "occupation",
+          "normalized_name": "Occupation",
+          "type": "text"
+        },
+        {
+          "name": "votes",
+          "normalized_name": "Votes",
+          "type": "int"
+        },
+        {
+          "name": "rank",
+          "normalized_name": "Rank",
+          "type": "text",
+          "foreign_key": {
+            "table": "match_result",
+            "column": "rank"
+          }
+        }
+      ]
+    },
+    {
+      "name": "club",
+      "normalized_name": "club",
+      "columns": [
+        {
+          "name": "club_id",
+          "normalized_name": "Club ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "match_result",
+            "column": "club_id"
+          }
+        },
+        {
+          "name": "club_name",
+          "normalized_name": "Club name",
+          "type": "text"
+        },
+        {
+          "name": "region",
+          "normalized_name": "Region",
+          "type": "text"
+        },
+        {
+          "name": "start_year",
+          "normalized_name": "Start year",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "name": "coach",
+      "normalized_name": "coach",
+      "columns": [
+        {
+          "name": "coach_id",
+          "normalized_name": "Coach ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "player_coach",
+            "column": "coach_id"
+          }
+        },
+        {
+          "name": "coach_name",
+          "normalized_name": "Coach name",
+          "type": "text"
+        },
+        {
+          "name": "gender",
+          "normalized_name": "Gender",
+          "type": "text"
+        },
+        {
+          "name": "club_id",
+          "normalized_name": "Club ID",
+          "type": "int",
+          "foreign_key": {
+            "table": "club",
+            "column": "club_id"
+          }
+        },
+        {
+          "name": "rank",
+          "normalized_name": "Rank",
+          "type": "int",
+          "foreign_key": {
+            "table": "match_result",
+            "column": "rank"
+          }
+        }
+      ]
+    },
+    {
+      "name": "player_coach",
+      "normalized_name": "player coach",
+      "columns": [
+        {
+          "name": "player_id",
+          "normalized_name": "Player ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "player",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "coach_id",
+          "normalized_name": "Coach ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "coach",
+            "column": "coach_id"
+          }
+        },
+        {
+          "name": "starting_year",
+          "normalized_name": "Starting year",
+          "type": "int"
+        }
+      ]
+    },
+    {
+      "name": "match_result",
+      "normalized_name": "match result",
+      "columns": [
+        {
+          "name": "rank",
+          "normalized_name": "Rank",
+          "type": "int",
+          "primary_key": true
+        },
+        {
+          "name": "club_id",
+          "normalized_name": "Club ID",
+          "type": "int",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "club",
+            "column": "club_id"
+          }
+        },
+        {
+          "name": "gold",
+          "normalized_name": "Gold",
+          "type": "int"
+        },
+        {
+          "name": "big_silver",
+          "normalized_name": "Big Silver",
+          "type": "int"
+        },
+        {
+          "name": "small_silver",
+          "normalized_name": "Small Silver",
+          "type": "int"
+        },
+        {
+          "name": "bronze",
+          "normalized_name": "Bronze",
+          "type": "int"
+        },
+        {
+          "name": "points",
+          "normalized_name": "Points",
+          "type": "int"
+        }
+      ]
+    }
+  ],
+  "soccer_1": [
+    {
+      "name": "player_attributes",
+      "normalized_name": "Player Attributes",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "player_fifa_api_id",
+          "normalized_name": "player fifa api id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "player",
+            "column": "player_fifa_api_id"
+          }
+        },
+        {
+          "name": "player_api_id",
+          "normalized_name": "player api id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "player",
+            "column": "player_api_id"
+          }
+        },
+        {
+          "name": "date",
+          "normalized_name": "date",
+          "type": "text"
+        },
+        {
+          "name": "overall_rating",
+          "normalized_name": "overall rating",
+          "type": "integer"
+        },
+        {
+          "name": "potential",
+          "normalized_name": "potential",
+          "type": "integer"
+        },
+        {
+          "name": "preferred_foot",
+          "normalized_name": "preferred foot",
+          "type": "text"
+        },
+        {
+          "name": "attacking_work_rate",
+          "normalized_name": "attacking work rate",
+          "type": "text"
+        },
+        {
+          "name": "defensive_work_rate",
+          "normalized_name": "defensive work rate",
+          "type": "text"
+        },
+        {
+          "name": "crossing",
+          "normalized_name": "crossing",
+          "type": "integer"
+        },
+        {
+          "name": "finishing",
+          "normalized_name": "finishing",
+          "type": "integer"
+        },
+        {
+          "name": "heading_accuracy",
+          "normalized_name": "heading accuracy",
+          "type": "integer"
+        },
+        {
+          "name": "short_passing",
+          "normalized_name": "short passing",
+          "type": "integer"
+        },
+        {
+          "name": "volleys",
+          "normalized_name": "volleys",
+          "type": "integer"
+        },
+        {
+          "name": "dribbling",
+          "normalized_name": "dribbling",
+          "type": "integer"
+        },
+        {
+          "name": "curve",
+          "normalized_name": "curve",
+          "type": "integer"
+        },
+        {
+          "name": "free_kick_accuracy",
+          "normalized_name": "free kick accuracy",
+          "type": "integer"
+        },
+        {
+          "name": "long_passing",
+          "normalized_name": "long passing",
+          "type": "integer"
+        },
+        {
+          "name": "ball_control",
+          "normalized_name": "ball control",
+          "type": "integer"
+        },
+        {
+          "name": "acceleration",
+          "normalized_name": "acceleration",
+          "type": "integer"
+        },
+        {
+          "name": "sprint_speed",
+          "normalized_name": "sprint speed",
+          "type": "integer"
+        },
+        {
+          "name": "agility",
+          "normalized_name": "agility",
+          "type": "integer"
+        },
+        {
+          "name": "reactions",
+          "normalized_name": "reactions",
+          "type": "integer"
+        },
+        {
+          "name": "balance",
+          "normalized_name": "balance",
+          "type": "integer"
+        },
+        {
+          "name": "shot_power",
+          "normalized_name": "shot power",
+          "type": "integer"
+        },
+        {
+          "name": "jumping",
+          "normalized_name": "jumping",
+          "type": "integer"
+        },
+        {
+          "name": "stamina",
+          "normalized_name": "stamina",
+          "type": "integer"
+        },
+        {
+          "name": "strength",
+          "normalized_name": "strength",
+          "type": "integer"
+        },
+        {
+          "name": "long_shots",
+          "normalized_name": "long shots",
+          "type": "integer"
+        },
+        {
+          "name": "aggression",
+          "normalized_name": "aggression",
+          "type": "integer"
+        },
+        {
+          "name": "interceptions",
+          "normalized_name": "interceptions",
+          "type": "integer"
+        },
+        {
+          "name": "positioning",
+          "normalized_name": "positioning",
+          "type": "integer"
+        },
+        {
+          "name": "vision",
+          "normalized_name": "vision",
+          "type": "integer"
+        },
+        {
+          "name": "penalties",
+          "normalized_name": "penalties",
+          "type": "integer"
+        },
+        {
+          "name": "marking",
+          "normalized_name": "marking",
+          "type": "integer"
+        },
+        {
+          "name": "standing_tackle",
+          "normalized_name": "standing tackle",
+          "type": "integer"
+        },
+        {
+          "name": "sliding_tackle",
+          "normalized_name": "sliding tackle",
+          "type": "integer"
+        },
+        {
+          "name": "gk_diving",
+          "normalized_name": "gk diving",
+          "type": "integer"
+        },
+        {
+          "name": "gk_handling",
+          "normalized_name": "gk handling",
+          "type": "integer"
+        },
+        {
+          "name": "gk_kicking",
+          "normalized_name": "gk kicking",
+          "type": "integer"
+        },
+        {
+          "name": "gk_positioning",
+          "normalized_name": "gk positioning",
+          "type": "integer"
+        },
+        {
+          "name": "gk_reflexes",
+          "normalized_name": "gk reflexes",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "name": "player",
+      "normalized_name": "Player",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "player_api_id",
+          "normalized_name": "player api id",
+          "type": "integer"
+        },
+        {
+          "name": "player_name",
+          "normalized_name": "player name",
+          "type": "text"
+        },
+        {
+          "name": "player_fifa_api_id",
+          "normalized_name": "player fifa api id",
+          "type": "integer"
+        },
+        {
+          "name": "birthday",
+          "normalized_name": "birthday",
+          "type": "text"
+        },
+        {
+          "name": "height",
+          "normalized_name": "height",
+          "type": "integer"
+        },
+        {
+          "name": "weight",
+          "normalized_name": "weight",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "name": "league",
+      "normalized_name": "League",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "country_id",
+          "normalized_name": "country id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "country",
+            "column": "id"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "country",
+      "normalized_name": "Country",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "team",
+      "normalized_name": "Team",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "team_api_id",
+          "normalized_name": "team api id",
+          "type": "integer"
+        },
+        {
+          "name": "team_fifa_api_id",
+          "normalized_name": "team fifa api id",
+          "type": "integer"
+        },
+        {
+          "name": "team_long_name",
+          "normalized_name": "team long name",
+          "type": "text"
+        },
+        {
+          "name": "team_short_name",
+          "normalized_name": "team short name",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "team_attributes",
+      "normalized_name": "Team Attributes",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "team_fifa_api_id",
+          "normalized_name": "team fifa api id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "team",
+            "column": "team_fifa_api_id"
+          }
+        },
+        {
+          "name": "team_api_id",
+          "normalized_name": "team api id",
+          "type": "integer",
+          "foreign_key": {
+            "table": "team",
+            "column": "team_api_id"
+          }
+        },
+        {
+          "name": "date",
+          "normalized_name": "date",
+          "type": "text"
+        },
+        {
+          "name": "buildupplayspeed",
+          "normalized_name": "buildUpPlaySpeed",
+          "type": "integer"
+        },
+        {
+          "name": "buildupplayspeedclass",
+          "normalized_name": "buildUpPlaySpeedClass",
+          "type": "text"
+        },
+        {
+          "name": "buildupplaydribbling",
+          "normalized_name": "buildUpPlayDribbling",
+          "type": "integer"
+        },
+        {
+          "name": "buildupplaydribblingclass",
+          "normalized_name": "buildUpPlayDribblingClass",
+          "type": "text"
+        },
+        {
+          "name": "buildupplaypassing",
+          "normalized_name": "buildUpPlayPassing",
+          "type": "integer"
+        },
+        {
+          "name": "buildupplaypassingclass",
+          "normalized_name": "buildUpPlayPassingClass",
+          "type": "text"
+        },
+        {
+          "name": "buildupplaypositioningclass",
+          "normalized_name": "buildUpPlayPositioningClass",
+          "type": "text"
+        },
+        {
+          "name": "chancecreationpassing",
+          "normalized_name": "chanceCreationPassing",
+          "type": "integer"
+        },
+        {
+          "name": "chancecreationpassingclass",
+          "normalized_name": "chanceCreationPassingClass",
+          "type": "text"
+        },
+        {
+          "name": "chancecreationcrossing",
+          "normalized_name": "chanceCreationCrossing",
+          "type": "integer"
+        },
+        {
+          "name": "chancecreationcrossingclass",
+          "normalized_name": "chanceCreationCrossingClass",
+          "type": "text"
+        },
+        {
+          "name": "chancecreationshooting",
+          "normalized_name": "chanceCreationShooting",
+          "type": "integer"
+        },
+        {
+          "name": "chancecreationshootingclass",
+          "normalized_name": "chanceCreationShootingClass",
+          "type": "text"
+        },
+        {
+          "name": "chancecreationpositioningclass",
+          "normalized_name": "chanceCreationPositioningClass",
+          "type": "text"
+        },
+        {
+          "name": "defencepressure",
+          "normalized_name": "defencePressure",
+          "type": "integer"
+        },
+        {
+          "name": "defencepressureclass",
+          "normalized_name": "defencePressureClass",
+          "type": "text"
+        },
+        {
+          "name": "defenceaggression",
+          "normalized_name": "defenceAggression",
+          "type": "integer"
+        },
+        {
+          "name": "defenceaggressionclass",
+          "normalized_name": "defenceAggressionClass",
+          "type": "text"
+        },
+        {
+          "name": "defenceteamwidth",
+          "normalized_name": "defenceTeamWidth",
+          "type": "integer"
+        },
+        {
+          "name": "defenceteamwidthclass",
+          "normalized_name": "defenceTeamWidthClass",
+          "type": "text"
+        },
+        {
+          "name": "defencedefenderlineclass",
+          "normalized_name": "defenceDefenderLineClass",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "wine_1": [
+    {
+      "name": "grapes",
+      "normalized_name": "grapes",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "ID",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "grape",
+          "normalized_name": "Grape",
+          "type": "text"
+        },
+        {
+          "name": "color",
+          "normalized_name": "Color",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "appellations",
+      "normalized_name": "appellations",
+      "columns": [
+        {
+          "name": "no",
+          "normalized_name": "No",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "appelation",
+          "normalized_name": "Appelation",
+          "type": "text"
+        },
+        {
+          "name": "county",
+          "normalized_name": "County",
+          "type": "text"
+        },
+        {
+          "name": "state",
+          "normalized_name": "State",
+          "type": "text"
+        },
+        {
+          "name": "area",
+          "normalized_name": "Area",
+          "type": "text"
+        },
+        {
+          "name": "isava",
+          "normalized_name": "isAVA",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "wine",
+      "normalized_name": "wine",
+      "columns": [
+        {
+          "name": "no",
+          "normalized_name": "No",
+          "type": "integer",
+          "foreign_key": {
+            "table": "appellations",
+            "column": "no"
+          }
+        },
+        {
+          "name": "grape",
+          "normalized_name": "Grape",
+          "type": "text",
+          "foreign_key": {
+            "table": "grapes",
+            "column": "grape"
+          }
+        },
+        {
+          "name": "winery",
+          "normalized_name": "Winery",
+          "type": "text"
+        },
+        {
+          "name": "appelation",
+          "normalized_name": "Appelation",
+          "type": "text",
+          "foreign_key": {
+            "table": "appellations",
+            "column": "appelation"
+          }
+        },
+        {
+          "name": "state",
+          "normalized_name": "State",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "text"
+        },
+        {
+          "name": "year",
+          "normalized_name": "Year",
+          "type": "integer"
+        },
+        {
+          "name": "price",
+          "normalized_name": "Price",
+          "type": "integer"
+        },
+        {
+          "name": "score",
+          "normalized_name": "Score",
+          "type": "integer"
+        },
+        {
+          "name": "cases",
+          "normalized_name": "Cases",
+          "type": "integer"
+        },
+        {
+          "name": "drink",
+          "normalized_name": "Drink",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "world_1": [
+    {
+      "name": "city",
+      "normalized_name": "city",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "ID",
+          "type": "integer",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "char(35)"
+        },
+        {
+          "name": "countrycode",
+          "normalized_name": "CountryCode",
+          "type": "char(3)",
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "district",
+          "normalized_name": "District",
+          "type": "char(20)"
+        },
+        {
+          "name": "population",
+          "normalized_name": "Population",
+          "type": "integer"
+        }
+      ]
+    },
+    {
+      "name": "country",
+      "normalized_name": "country",
+      "columns": [
+        {
+          "name": "code",
+          "normalized_name": "Code",
+          "type": "char(3)",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "Name",
+          "type": "char(52)"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "Continent",
+          "type": "text"
+        },
+        {
+          "name": "region",
+          "normalized_name": "Region",
+          "type": "char(26)"
+        },
+        {
+          "name": "surfacearea",
+          "normalized_name": "SurfaceArea",
+          "type": "float(10,2)"
+        },
+        {
+          "name": "indepyear",
+          "normalized_name": "IndepYear",
+          "type": "integer"
+        },
+        {
+          "name": "population",
+          "normalized_name": "Population",
+          "type": "integer"
+        },
+        {
+          "name": "lifeexpectancy",
+          "normalized_name": "LifeExpectancy",
+          "type": "float(3,1)"
+        },
+        {
+          "name": "gnp",
+          "normalized_name": "GNP",
+          "type": "float(10,2)"
+        },
+        {
+          "name": "gnpold",
+          "normalized_name": "GNPOld",
+          "type": "float(10,2)"
+        },
+        {
+          "name": "localname",
+          "normalized_name": "LocalName",
+          "type": "char(45)"
+        },
+        {
+          "name": "governmentform",
+          "normalized_name": "GovernmentForm",
+          "type": "char(45)"
+        },
+        {
+          "name": "headofstate",
+          "normalized_name": "HeadOfState",
+          "type": "char(60)"
+        },
+        {
+          "name": "capital",
+          "normalized_name": "Capital",
+          "type": "integer"
+        },
+        {
+          "name": "code2",
+          "normalized_name": "Code2",
+          "type": "char(2)"
+        }
+      ]
+    },
+    {
+      "name": "countrylanguage",
+      "normalized_name": "countrylanguage",
+      "columns": [
+        {
+          "name": "countrycode",
+          "normalized_name": "CountryCode",
+          "type": "char(3)",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "language",
+          "normalized_name": "Language",
+          "type": "char(30)",
+          "primary_key": true
+        },
+        {
+          "name": "isofficial",
+          "normalized_name": "IsOfficial",
+          "type": "text"
+        },
+        {
+          "name": "percentage",
+          "normalized_name": "Percentage",
+          "type": "float(4,1)"
+        }
+      ]
+    }
+  ]
+}

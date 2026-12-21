@@ -1,0 +1,13 @@
+{
+  "checkpoint_sha256": "cfd9c6209bde2e27da0978a95e4ac60bc152f7bcdc65513ef68418470775b910",
+  "generation": {
+    "num_beams": 10,
+    "num_beam_groups": 10,
+    "num_return_sequences": 10,
+    "max_new_tokens": 30,
+    "diversity_penalty": 2.0,
+    "length_penalty": 2.0
+  },
+  "device": "cuda",
+  "batch_size": 8
+}

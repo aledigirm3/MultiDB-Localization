@@ -1,0 +1,37 @@
+{
+  "dataset": "SPIDERdev1.0",
+  "upstream_revision": "17a75d46008e1935854b4f03bece8cf6079797ab",
+  "schema_sha256": "a4c44ac79e86f8d52fe34aef65dede62dd4be783ddfa26dd3d58c174b6967246",
+  "converted_schema_sha256": "150fde27bfa54aeddf98caf8fbd23be1409e89ba71a845291ee37e20d9f27ad8",
+  "candidate_database_ids": [
+    "battle_death",
+    "car_1",
+    "concert_singer",
+    "course_teach",
+    "cre_Doc_Template_Mgt",
+    "dog_kennels",
+    "employee_hire_evaluation",
+    "flight_2",
+    "museum_visit",
+    "network_1",
+    "orchestra",
+    "pets_1",
+    "poker_player",
+    "real_estate_properties",
+    "singer",
+    "student_transcripts_tracking",
+    "tvshow",
+    "voter_1",
+    "world_1",
+    "wta_1"
+  ],
+  "candidate_tables": 81,
+  "test_questions": {
+    "original": 1034
+  },
+  "test_inputs": {
+    "questions_sha256": "7770d539e4093291a9e7dc383deeb6c09410be566b5542c044b65a291c28eb0e"
+  },
+  "graph_source": "upstream prepare_data.py and schema2graph",
+  "questioner_trained_on_source_workload": false
+}

@@ -1,0 +1,3079 @@
+{
+  "dog_kennels": [
+    {
+      "name": "breeds",
+      "normalized_name": "breeds",
+      "columns": [
+        {
+          "name": "breed_code",
+          "normalized_name": "breed code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "breed_name",
+          "normalized_name": "breed name",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "charges",
+      "normalized_name": "charges",
+      "columns": [
+        {
+          "name": "charge_id",
+          "normalized_name": "charge id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "charge_type",
+          "normalized_name": "charge type",
+          "type": "text"
+        },
+        {
+          "name": "charge_amount",
+          "normalized_name": "charge amount",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "sizes",
+      "normalized_name": "sizes",
+      "columns": [
+        {
+          "name": "size_code",
+          "normalized_name": "size code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "size_description",
+          "normalized_name": "size description",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "treatment_types",
+      "normalized_name": "treatment types",
+      "columns": [
+        {
+          "name": "treatment_type_code",
+          "normalized_name": "treatment type code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "treatment_type_description",
+          "normalized_name": "treatment type description",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "owners",
+      "normalized_name": "owners",
+      "columns": [
+        {
+          "name": "owner_id",
+          "normalized_name": "owner id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "text"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "text"
+        },
+        {
+          "name": "street",
+          "normalized_name": "street",
+          "type": "text"
+        },
+        {
+          "name": "city",
+          "normalized_name": "city",
+          "type": "text"
+        },
+        {
+          "name": "state",
+          "normalized_name": "state",
+          "type": "text"
+        },
+        {
+          "name": "zip_code",
+          "normalized_name": "zip code",
+          "type": "text"
+        },
+        {
+          "name": "email_address",
+          "normalized_name": "email address",
+          "type": "text"
+        },
+        {
+          "name": "home_phone",
+          "normalized_name": "home phone",
+          "type": "text"
+        },
+        {
+          "name": "cell_number",
+          "normalized_name": "cell number",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "dogs",
+      "normalized_name": "dogs",
+      "columns": [
+        {
+          "name": "dog_id",
+          "normalized_name": "dog id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "owner_id",
+          "normalized_name": "owner id",
+          "type": "number",
+          "foreign_key": {
+            "table": "owners",
+            "column": "owner_id"
+          }
+        },
+        {
+          "name": "abandoned_yn",
+          "normalized_name": "abandoned yes or no",
+          "type": "text"
+        },
+        {
+          "name": "breed_code",
+          "normalized_name": "breed code",
+          "type": "text",
+          "foreign_key": {
+            "table": "breeds",
+            "column": "breed_code"
+          }
+        },
+        {
+          "name": "size_code",
+          "normalized_name": "size code",
+          "type": "text",
+          "foreign_key": {
+            "table": "sizes",
+            "column": "size_code"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "age",
+          "normalized_name": "age",
+          "type": "text"
+        },
+        {
+          "name": "date_of_birth",
+          "normalized_name": "date of birth",
+          "type": "time"
+        },
+        {
+          "name": "gender",
+          "normalized_name": "gender",
+          "type": "text"
+        },
+        {
+          "name": "weight",
+          "normalized_name": "weight",
+          "type": "text"
+        },
+        {
+          "name": "date_arrived",
+          "normalized_name": "date arrived",
+          "type": "time"
+        },
+        {
+          "name": "date_adopted",
+          "normalized_name": "date adopted",
+          "type": "time"
+        },
+        {
+          "name": "date_departed",
+          "normalized_name": "date departed",
+          "type": "time"
+        }
+      ]
+    },
+    {
+      "name": "professionals",
+      "normalized_name": "professionals",
+      "columns": [
+        {
+          "name": "professional_id",
+          "normalized_name": "professional id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "role_code",
+          "normalized_name": "role code",
+          "type": "text"
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "text"
+        },
+        {
+          "name": "street",
+          "normalized_name": "street",
+          "type": "text"
+        },
+        {
+          "name": "city",
+          "normalized_name": "city",
+          "type": "text"
+        },
+        {
+          "name": "state",
+          "normalized_name": "state",
+          "type": "text"
+        },
+        {
+          "name": "zip_code",
+          "normalized_name": "zip code",
+          "type": "text"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "text"
+        },
+        {
+          "name": "email_address",
+          "normalized_name": "email address",
+          "type": "text"
+        },
+        {
+          "name": "home_phone",
+          "normalized_name": "home phone",
+          "type": "text"
+        },
+        {
+          "name": "cell_number",
+          "normalized_name": "cell number",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "treatments",
+      "normalized_name": "treatments",
+      "columns": [
+        {
+          "name": "treatment_id",
+          "normalized_name": "treatment id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "dog_id",
+          "normalized_name": "dog id",
+          "type": "number",
+          "foreign_key": {
+            "table": "dogs",
+            "column": "dog_id"
+          }
+        },
+        {
+          "name": "professional_id",
+          "normalized_name": "professional id",
+          "type": "number",
+          "foreign_key": {
+            "table": "professionals",
+            "column": "professional_id"
+          }
+        },
+        {
+          "name": "treatment_type_code",
+          "normalized_name": "treatment type code",
+          "type": "text",
+          "foreign_key": {
+            "table": "treatment_types",
+            "column": "treatment_type_code"
+          }
+        },
+        {
+          "name": "date_of_treatment",
+          "normalized_name": "date of treatment",
+          "type": "time"
+        },
+        {
+          "name": "cost_of_treatment",
+          "normalized_name": "cost of treatment",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "flight_2": [
+    {
+      "name": "airlines",
+      "normalized_name": "airlines",
+      "columns": [
+        {
+          "name": "uid",
+          "normalized_name": "airline id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "airline",
+          "normalized_name": "airline name",
+          "type": "text",
+          "foreign_key": {
+            "table": "flights",
+            "column": "airline"
+          }
+        },
+        {
+          "name": "abbreviation",
+          "normalized_name": "abbreviation",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "airports",
+      "normalized_name": "airports",
+      "columns": [
+        {
+          "name": "city",
+          "normalized_name": "city",
+          "type": "text"
+        },
+        {
+          "name": "airportcode",
+          "normalized_name": "airport code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "airportname",
+          "normalized_name": "airport name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        },
+        {
+          "name": "countryabbrev",
+          "normalized_name": "country abbrev",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "flights",
+      "normalized_name": "flights",
+      "columns": [
+        {
+          "name": "airline",
+          "normalized_name": "airline",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "flightno",
+          "normalized_name": "flight number",
+          "type": "number"
+        },
+        {
+          "name": "sourceairport",
+          "normalized_name": "source airport",
+          "type": "text",
+          "foreign_key": {
+            "table": "airports",
+            "column": "airportcode"
+          }
+        },
+        {
+          "name": "destairport",
+          "normalized_name": "destination airport",
+          "type": "text",
+          "foreign_key": {
+            "table": "airports",
+            "column": "airportcode"
+          }
+        }
+      ]
+    }
+  ],
+  "pets_1": [
+    {
+      "name": "student",
+      "normalized_name": "student",
+      "columns": [
+        {
+          "name": "stuid",
+          "normalized_name": "student id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "lname",
+          "normalized_name": "last name",
+          "type": "text"
+        },
+        {
+          "name": "fname",
+          "normalized_name": "first name",
+          "type": "text"
+        },
+        {
+          "name": "age",
+          "normalized_name": "age",
+          "type": "number"
+        },
+        {
+          "name": "sex",
+          "normalized_name": "sex",
+          "type": "text"
+        },
+        {
+          "name": "major",
+          "normalized_name": "major",
+          "type": "number"
+        },
+        {
+          "name": "advisor",
+          "normalized_name": "advisor",
+          "type": "number"
+        },
+        {
+          "name": "city_code",
+          "normalized_name": "city code",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "has_pet",
+      "normalized_name": "has pet",
+      "columns": [
+        {
+          "name": "stuid",
+          "normalized_name": "student id",
+          "type": "number",
+          "foreign_key": {
+            "table": "student",
+            "column": "stuid"
+          }
+        },
+        {
+          "name": "petid",
+          "normalized_name": "pet id",
+          "type": "number",
+          "foreign_key": {
+            "table": "pets",
+            "column": "petid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "pets",
+      "normalized_name": "pets",
+      "columns": [
+        {
+          "name": "petid",
+          "normalized_name": "pet id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "pettype",
+          "normalized_name": "pet type",
+          "type": "text"
+        },
+        {
+          "name": "pet_age",
+          "normalized_name": "pet age",
+          "type": "number"
+        },
+        {
+          "name": "weight",
+          "normalized_name": "weight",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "concert_singer": [
+    {
+      "name": "stadium",
+      "normalized_name": "stadium",
+      "columns": [
+        {
+          "name": "stadium_id",
+          "normalized_name": "stadium id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "location",
+          "normalized_name": "location",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "capacity",
+          "normalized_name": "capacity",
+          "type": "number"
+        },
+        {
+          "name": "highest",
+          "normalized_name": "highest",
+          "type": "number"
+        },
+        {
+          "name": "lowest",
+          "normalized_name": "lowest",
+          "type": "number"
+        },
+        {
+          "name": "average",
+          "normalized_name": "average",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "singer",
+      "normalized_name": "singer",
+      "columns": [
+        {
+          "name": "singer_id",
+          "normalized_name": "singer id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        },
+        {
+          "name": "song_name",
+          "normalized_name": "song name",
+          "type": "text"
+        },
+        {
+          "name": "song_release_year",
+          "normalized_name": "song release year",
+          "type": "text"
+        },
+        {
+          "name": "age",
+          "normalized_name": "age",
+          "type": "number"
+        },
+        {
+          "name": "is_male",
+          "normalized_name": "is male",
+          "type": "others"
+        }
+      ]
+    },
+    {
+      "name": "concert",
+      "normalized_name": "concert",
+      "columns": [
+        {
+          "name": "concert_id",
+          "normalized_name": "concert id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "singer_in_concert",
+            "column": "concert_id"
+          }
+        },
+        {
+          "name": "concert_name",
+          "normalized_name": "concert name",
+          "type": "text"
+        },
+        {
+          "name": "theme",
+          "normalized_name": "theme",
+          "type": "text"
+        },
+        {
+          "name": "stadium_id",
+          "normalized_name": "stadium id",
+          "type": "text",
+          "foreign_key": {
+            "table": "stadium",
+            "column": "stadium_id"
+          }
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "singer_in_concert",
+      "normalized_name": "singer in concert",
+      "columns": [
+        {
+          "name": "concert_id",
+          "normalized_name": "concert id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "concert",
+            "column": "concert_id"
+          }
+        },
+        {
+          "name": "singer_id",
+          "normalized_name": "singer id",
+          "type": "text",
+          "foreign_key": {
+            "table": "singer",
+            "column": "singer_id"
+          }
+        }
+      ]
+    }
+  ],
+  "museum_visit": [
+    {
+      "name": "museum",
+      "normalized_name": "museum",
+      "columns": [
+        {
+          "name": "museum_id",
+          "normalized_name": "museum id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "visit",
+            "column": "museum_id"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "num_of_staff",
+          "normalized_name": "num of staff",
+          "type": "number"
+        },
+        {
+          "name": "open_year",
+          "normalized_name": "open year",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "visitor",
+      "normalized_name": "customer",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "customer id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "level_of_membership",
+          "normalized_name": "level of membership",
+          "type": "number"
+        },
+        {
+          "name": "age",
+          "normalized_name": "age",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "visit",
+      "normalized_name": "visit",
+      "columns": [
+        {
+          "name": "museum_id",
+          "normalized_name": "museum id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "museum",
+            "column": "museum_id"
+          }
+        },
+        {
+          "name": "visitor_id",
+          "normalized_name": "customer id",
+          "type": "text",
+          "foreign_key": {
+            "table": "visitor",
+            "column": "id"
+          }
+        },
+        {
+          "name": "num_of_ticket",
+          "normalized_name": "num of ticket",
+          "type": "number"
+        },
+        {
+          "name": "total_spent",
+          "normalized_name": "total spent",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "battle_death": [
+    {
+      "name": "battle",
+      "normalized_name": "battle",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "date",
+          "normalized_name": "date",
+          "type": "text"
+        },
+        {
+          "name": "bulgarian_commander",
+          "normalized_name": "bulgarian commander",
+          "type": "text"
+        },
+        {
+          "name": "latin_commander",
+          "normalized_name": "latin commander",
+          "type": "text"
+        },
+        {
+          "name": "result",
+          "normalized_name": "result",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "ship",
+      "normalized_name": "ship",
+      "columns": [
+        {
+          "name": "lost_in_battle",
+          "normalized_name": "lost in battle",
+          "type": "number",
+          "foreign_key": {
+            "table": "battle",
+            "column": "id"
+          }
+        },
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "tonnage",
+          "normalized_name": "tonnage",
+          "type": "text"
+        },
+        {
+          "name": "ship_type",
+          "normalized_name": "ship type",
+          "type": "text"
+        },
+        {
+          "name": "location",
+          "normalized_name": "location",
+          "type": "text"
+        },
+        {
+          "name": "disposition_of_ship",
+          "normalized_name": "disposition of ship",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "death",
+      "normalized_name": "death",
+      "columns": [
+        {
+          "name": "caused_by_ship_id",
+          "normalized_name": "caused by ship id",
+          "type": "number",
+          "foreign_key": {
+            "table": "ship",
+            "column": "id"
+          }
+        },
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "note",
+          "normalized_name": "note",
+          "type": "text"
+        },
+        {
+          "name": "killed",
+          "normalized_name": "killed",
+          "type": "number"
+        },
+        {
+          "name": "injured",
+          "normalized_name": "injured",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "student_transcripts_tracking": [
+    {
+      "name": "addresses",
+      "normalized_name": "addresses",
+      "columns": [
+        {
+          "name": "address_id",
+          "normalized_name": "address id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "line_1",
+          "normalized_name": "line 1",
+          "type": "text"
+        },
+        {
+          "name": "line_2",
+          "normalized_name": "line 2",
+          "type": "text"
+        },
+        {
+          "name": "line_3",
+          "normalized_name": "line 3",
+          "type": "text"
+        },
+        {
+          "name": "city",
+          "normalized_name": "city",
+          "type": "text"
+        },
+        {
+          "name": "zip_postcode",
+          "normalized_name": "zip postcode",
+          "type": "text"
+        },
+        {
+          "name": "state_province_county",
+          "normalized_name": "state province county",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        },
+        {
+          "name": "other_address_details",
+          "normalized_name": "other address details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "courses",
+      "normalized_name": "courses",
+      "columns": [
+        {
+          "name": "course_id",
+          "normalized_name": "course id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "course_name",
+          "normalized_name": "course name",
+          "type": "text"
+        },
+        {
+          "name": "course_description",
+          "normalized_name": "course description",
+          "type": "text"
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "departments",
+      "normalized_name": "departments",
+      "columns": [
+        {
+          "name": "department_id",
+          "normalized_name": "department id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "department_name",
+          "normalized_name": "department name",
+          "type": "text"
+        },
+        {
+          "name": "department_description",
+          "normalized_name": "department description",
+          "type": "text"
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "degree_programs",
+      "normalized_name": "degree programs",
+      "columns": [
+        {
+          "name": "degree_program_id",
+          "normalized_name": "degree program id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "department_id",
+          "normalized_name": "department id",
+          "type": "number",
+          "foreign_key": {
+            "table": "departments",
+            "column": "department_id"
+          }
+        },
+        {
+          "name": "degree_summary_name",
+          "normalized_name": "degree summary name",
+          "type": "text"
+        },
+        {
+          "name": "degree_summary_description",
+          "normalized_name": "degree summary description",
+          "type": "text"
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "sections",
+      "normalized_name": "sections",
+      "columns": [
+        {
+          "name": "section_id",
+          "normalized_name": "section id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "course_id",
+          "normalized_name": "course id",
+          "type": "number",
+          "foreign_key": {
+            "table": "courses",
+            "column": "course_id"
+          }
+        },
+        {
+          "name": "section_name",
+          "normalized_name": "section name",
+          "type": "text"
+        },
+        {
+          "name": "section_description",
+          "normalized_name": "section description",
+          "type": "text"
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "semesters",
+      "normalized_name": "semesters",
+      "columns": [
+        {
+          "name": "semester_id",
+          "normalized_name": "semester id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "semester_name",
+          "normalized_name": "semester name",
+          "type": "text"
+        },
+        {
+          "name": "semester_description",
+          "normalized_name": "semester description",
+          "type": "text"
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "students",
+      "normalized_name": "students",
+      "columns": [
+        {
+          "name": "student_id",
+          "normalized_name": "student id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "current_address_id",
+          "normalized_name": "current address id",
+          "type": "number",
+          "foreign_key": {
+            "table": "addresses",
+            "column": "address_id"
+          }
+        },
+        {
+          "name": "permanent_address_id",
+          "normalized_name": "permanent address id",
+          "type": "number",
+          "foreign_key": {
+            "table": "addresses",
+            "column": "address_id"
+          }
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "text"
+        },
+        {
+          "name": "middle_name",
+          "normalized_name": "middle name",
+          "type": "text"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "text"
+        },
+        {
+          "name": "cell_mobile_number",
+          "normalized_name": "cell mobile number",
+          "type": "text"
+        },
+        {
+          "name": "email_address",
+          "normalized_name": "email address",
+          "type": "text"
+        },
+        {
+          "name": "ssn",
+          "normalized_name": "ssn",
+          "type": "text"
+        },
+        {
+          "name": "date_first_registered",
+          "normalized_name": "date first registered",
+          "type": "time"
+        },
+        {
+          "name": "date_left",
+          "normalized_name": "date left",
+          "type": "time"
+        },
+        {
+          "name": "other_student_details",
+          "normalized_name": "other student details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "student_enrolment",
+      "normalized_name": "student enrolment",
+      "columns": [
+        {
+          "name": "student_enrolment_id",
+          "normalized_name": "student enrolment id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "degree_program_id",
+          "normalized_name": "degree program id",
+          "type": "number",
+          "foreign_key": {
+            "table": "degree_programs",
+            "column": "degree_program_id"
+          }
+        },
+        {
+          "name": "semester_id",
+          "normalized_name": "semester id",
+          "type": "number",
+          "foreign_key": {
+            "table": "semesters",
+            "column": "semester_id"
+          }
+        },
+        {
+          "name": "student_id",
+          "normalized_name": "student id",
+          "type": "number",
+          "foreign_key": {
+            "table": "students",
+            "column": "student_id"
+          }
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "student_enrolment_courses",
+      "normalized_name": "student enrolment courses",
+      "columns": [
+        {
+          "name": "student_course_id",
+          "normalized_name": "student course id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "course_id",
+          "normalized_name": "course id",
+          "type": "number",
+          "foreign_key": {
+            "table": "courses",
+            "column": "course_id"
+          }
+        },
+        {
+          "name": "student_enrolment_id",
+          "normalized_name": "student enrolment id",
+          "type": "number",
+          "foreign_key": {
+            "table": "student_enrolment",
+            "column": "student_enrolment_id"
+          }
+        }
+      ]
+    },
+    {
+      "name": "transcripts",
+      "normalized_name": "transcripts",
+      "columns": [
+        {
+          "name": "transcript_id",
+          "normalized_name": "transcript id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "transcript_date",
+          "normalized_name": "transcript date",
+          "type": "time"
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "transcript_contents",
+      "normalized_name": "transcript contents",
+      "columns": [
+        {
+          "name": "student_course_id",
+          "normalized_name": "student course id",
+          "type": "number",
+          "foreign_key": {
+            "table": "student_enrolment_courses",
+            "column": "student_course_id"
+          }
+        },
+        {
+          "name": "transcript_id",
+          "normalized_name": "transcript id",
+          "type": "number",
+          "foreign_key": {
+            "table": "transcripts",
+            "column": "transcript_id"
+          }
+        }
+      ]
+    }
+  ],
+  "singer": [
+    {
+      "name": "singer",
+      "normalized_name": "singer",
+      "columns": [
+        {
+          "name": "singer_id",
+          "normalized_name": "singer id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "birth_year",
+          "normalized_name": "birth year",
+          "type": "number"
+        },
+        {
+          "name": "net_worth_millions",
+          "normalized_name": "net worth millions",
+          "type": "number"
+        },
+        {
+          "name": "citizenship",
+          "normalized_name": "citizenship",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "song",
+      "normalized_name": "song",
+      "columns": [
+        {
+          "name": "song_id",
+          "normalized_name": "song id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "title",
+          "normalized_name": "title",
+          "type": "text"
+        },
+        {
+          "name": "singer_id",
+          "normalized_name": "singer id",
+          "type": "number",
+          "foreign_key": {
+            "table": "singer",
+            "column": "singer_id"
+          }
+        },
+        {
+          "name": "sales",
+          "normalized_name": "sales",
+          "type": "number"
+        },
+        {
+          "name": "highest_position",
+          "normalized_name": "highest position",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "cre_Doc_Template_Mgt": [
+    {
+      "name": "ref_template_types",
+      "normalized_name": "reference template types",
+      "columns": [
+        {
+          "name": "template_type_code",
+          "normalized_name": "template type code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "template_type_description",
+          "normalized_name": "template type description",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "templates",
+      "normalized_name": "templates",
+      "columns": [
+        {
+          "name": "template_id",
+          "normalized_name": "template id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "version_number",
+          "normalized_name": "version number",
+          "type": "number"
+        },
+        {
+          "name": "template_type_code",
+          "normalized_name": "template type code",
+          "type": "text",
+          "foreign_key": {
+            "table": "ref_template_types",
+            "column": "template_type_code"
+          }
+        },
+        {
+          "name": "date_effective_from",
+          "normalized_name": "date effective from",
+          "type": "time"
+        },
+        {
+          "name": "date_effective_to",
+          "normalized_name": "date effective to",
+          "type": "time"
+        },
+        {
+          "name": "template_details",
+          "normalized_name": "template details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "documents",
+      "normalized_name": "documents",
+      "columns": [
+        {
+          "name": "document_id",
+          "normalized_name": "document id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "template_id",
+          "normalized_name": "template id",
+          "type": "number",
+          "foreign_key": {
+            "table": "templates",
+            "column": "template_id"
+          }
+        },
+        {
+          "name": "document_name",
+          "normalized_name": "document name",
+          "type": "text"
+        },
+        {
+          "name": "document_description",
+          "normalized_name": "document description",
+          "type": "text"
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "paragraphs",
+      "normalized_name": "paragraphs",
+      "columns": [
+        {
+          "name": "paragraph_id",
+          "normalized_name": "paragraph id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "document_id",
+          "normalized_name": "document id",
+          "type": "number",
+          "foreign_key": {
+            "table": "documents",
+            "column": "document_id"
+          }
+        },
+        {
+          "name": "paragraph_text",
+          "normalized_name": "paragraph text",
+          "type": "text"
+        },
+        {
+          "name": "other_details",
+          "normalized_name": "other details",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "world_1": [
+    {
+      "name": "city",
+      "normalized_name": "city",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "countrycode",
+          "normalized_name": "country code",
+          "type": "text",
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "district",
+          "normalized_name": "district",
+          "type": "text"
+        },
+        {
+          "name": "population",
+          "normalized_name": "population",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "sqlite_sequence",
+      "normalized_name": "sqlite sequence",
+      "columns": [
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "seq",
+          "normalized_name": "seq",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "country",
+      "normalized_name": "country",
+      "columns": [
+        {
+          "name": "code",
+          "normalized_name": "code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "text"
+        },
+        {
+          "name": "region",
+          "normalized_name": "region",
+          "type": "text"
+        },
+        {
+          "name": "surfacearea",
+          "normalized_name": "surface area",
+          "type": "number"
+        },
+        {
+          "name": "indepyear",
+          "normalized_name": "indepdent year",
+          "type": "number"
+        },
+        {
+          "name": "population",
+          "normalized_name": "population",
+          "type": "number"
+        },
+        {
+          "name": "lifeexpectancy",
+          "normalized_name": "life expectancy",
+          "type": "number"
+        },
+        {
+          "name": "gnp",
+          "normalized_name": "gnp",
+          "type": "number"
+        },
+        {
+          "name": "gnpold",
+          "normalized_name": "gnp old",
+          "type": "number"
+        },
+        {
+          "name": "localname",
+          "normalized_name": "local name",
+          "type": "text"
+        },
+        {
+          "name": "governmentform",
+          "normalized_name": "government form",
+          "type": "text"
+        },
+        {
+          "name": "headofstate",
+          "normalized_name": "head of state",
+          "type": "text"
+        },
+        {
+          "name": "capital",
+          "normalized_name": "capital",
+          "type": "number"
+        },
+        {
+          "name": "code2",
+          "normalized_name": "code2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "countrylanguage",
+      "normalized_name": "countrylanguage",
+      "columns": [
+        {
+          "name": "countrycode",
+          "normalized_name": "countrycode",
+          "type": "text",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "language",
+          "normalized_name": "language",
+          "type": "text"
+        },
+        {
+          "name": "isofficial",
+          "normalized_name": "is official",
+          "type": "text"
+        },
+        {
+          "name": "percentage",
+          "normalized_name": "percentage",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "employee_hire_evaluation": [
+    {
+      "name": "employee",
+      "normalized_name": "employee",
+      "columns": [
+        {
+          "name": "employee_id",
+          "normalized_name": "employee id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "hiring",
+            "column": "employee_id"
+          }
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "age",
+          "normalized_name": "age",
+          "type": "number"
+        },
+        {
+          "name": "city",
+          "normalized_name": "city",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "shop",
+      "normalized_name": "shop",
+      "columns": [
+        {
+          "name": "shop_id",
+          "normalized_name": "shop id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "location",
+          "normalized_name": "location",
+          "type": "text"
+        },
+        {
+          "name": "district",
+          "normalized_name": "district",
+          "type": "text"
+        },
+        {
+          "name": "number_products",
+          "normalized_name": "number products",
+          "type": "number"
+        },
+        {
+          "name": "manager_name",
+          "normalized_name": "manager name",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "hiring",
+      "normalized_name": "hiring",
+      "columns": [
+        {
+          "name": "shop_id",
+          "normalized_name": "shop id",
+          "type": "number",
+          "foreign_key": {
+            "table": "shop",
+            "column": "shop_id"
+          }
+        },
+        {
+          "name": "employee_id",
+          "normalized_name": "employee id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "employee",
+            "column": "employee_id"
+          }
+        },
+        {
+          "name": "start_from",
+          "normalized_name": "start from",
+          "type": "text"
+        },
+        {
+          "name": "is_full_time",
+          "normalized_name": "is full time",
+          "type": "others"
+        }
+      ]
+    },
+    {
+      "name": "evaluation",
+      "normalized_name": "evaluation",
+      "columns": [
+        {
+          "name": "employee_id",
+          "normalized_name": "employee id",
+          "type": "text",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "employee",
+            "column": "employee_id"
+          }
+        },
+        {
+          "name": "year_awarded",
+          "normalized_name": "year awarded",
+          "type": "text"
+        },
+        {
+          "name": "bonus",
+          "normalized_name": "bonus",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "network_1": [
+    {
+      "name": "highschooler",
+      "normalized_name": "high schooler",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "grade",
+          "normalized_name": "grade",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "friend",
+      "normalized_name": "friend",
+      "columns": [
+        {
+          "name": "student_id",
+          "normalized_name": "student id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "highschooler",
+            "column": "id"
+          }
+        },
+        {
+          "name": "friend_id",
+          "normalized_name": "friend id",
+          "type": "number",
+          "foreign_key": {
+            "table": "highschooler",
+            "column": "id"
+          }
+        }
+      ]
+    },
+    {
+      "name": "likes",
+      "normalized_name": "likes",
+      "columns": [
+        {
+          "name": "student_id",
+          "normalized_name": "student id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "highschooler",
+            "column": "id"
+          }
+        },
+        {
+          "name": "liked_id",
+          "normalized_name": "liked id",
+          "type": "number",
+          "foreign_key": {
+            "table": "highschooler",
+            "column": "id"
+          }
+        }
+      ]
+    }
+  ],
+  "poker_player": [
+    {
+      "name": "poker_player",
+      "normalized_name": "poker player",
+      "columns": [
+        {
+          "name": "poker_player_id",
+          "normalized_name": "poker player id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "people_id",
+          "normalized_name": "people id",
+          "type": "number",
+          "foreign_key": {
+            "table": "people",
+            "column": "people_id"
+          }
+        },
+        {
+          "name": "final_table_made",
+          "normalized_name": "final table made",
+          "type": "number"
+        },
+        {
+          "name": "best_finish",
+          "normalized_name": "best finish",
+          "type": "number"
+        },
+        {
+          "name": "money_rank",
+          "normalized_name": "money rank",
+          "type": "number"
+        },
+        {
+          "name": "earnings",
+          "normalized_name": "earnings",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "people",
+      "normalized_name": "people",
+      "columns": [
+        {
+          "name": "people_id",
+          "normalized_name": "people id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "nationality",
+          "normalized_name": "nationality",
+          "type": "text"
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "birth_date",
+          "normalized_name": "birth date",
+          "type": "text"
+        },
+        {
+          "name": "height",
+          "normalized_name": "height",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "real_estate_properties": [
+    {
+      "name": "ref_feature_types",
+      "normalized_name": "reference feature types",
+      "columns": [
+        {
+          "name": "feature_type_code",
+          "normalized_name": "feature type code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "feature_type_name",
+          "normalized_name": "feature type name",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "ref_property_types",
+      "normalized_name": "reference property types",
+      "columns": [
+        {
+          "name": "property_type_code",
+          "normalized_name": "property type code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "property_type_description",
+          "normalized_name": "property type description",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "other_available_features",
+      "normalized_name": "other available features",
+      "columns": [
+        {
+          "name": "feature_id",
+          "normalized_name": "feature id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "feature_type_code",
+          "normalized_name": "feature type code",
+          "type": "text",
+          "foreign_key": {
+            "table": "ref_feature_types",
+            "column": "feature_type_code"
+          }
+        },
+        {
+          "name": "feature_name",
+          "normalized_name": "feature name",
+          "type": "text"
+        },
+        {
+          "name": "feature_description",
+          "normalized_name": "feature description",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "properties",
+      "normalized_name": "properties",
+      "columns": [
+        {
+          "name": "property_id",
+          "normalized_name": "property id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "property_type_code",
+          "normalized_name": "property type code",
+          "type": "text",
+          "foreign_key": {
+            "table": "ref_property_types",
+            "column": "property_type_code"
+          }
+        },
+        {
+          "name": "date_on_market",
+          "normalized_name": "date on market",
+          "type": "time"
+        },
+        {
+          "name": "date_sold",
+          "normalized_name": "date sold",
+          "type": "time"
+        },
+        {
+          "name": "property_name",
+          "normalized_name": "property name",
+          "type": "text"
+        },
+        {
+          "name": "property_address",
+          "normalized_name": "property address",
+          "type": "text"
+        },
+        {
+          "name": "room_count",
+          "normalized_name": "room count",
+          "type": "number"
+        },
+        {
+          "name": "vendor_requested_price",
+          "normalized_name": "vendor requested price",
+          "type": "number"
+        },
+        {
+          "name": "buyer_offered_price",
+          "normalized_name": "buyer offered price",
+          "type": "number"
+        },
+        {
+          "name": "agreed_selling_price",
+          "normalized_name": "agreed selling price",
+          "type": "number"
+        },
+        {
+          "name": "apt_feature_1",
+          "normalized_name": "apt feature 1",
+          "type": "text"
+        },
+        {
+          "name": "apt_feature_2",
+          "normalized_name": "apt feature 2",
+          "type": "text"
+        },
+        {
+          "name": "apt_feature_3",
+          "normalized_name": "apt feature 3",
+          "type": "text"
+        },
+        {
+          "name": "fld_feature_1",
+          "normalized_name": "fld feature 1",
+          "type": "text"
+        },
+        {
+          "name": "fld_feature_2",
+          "normalized_name": "fld feature 2",
+          "type": "text"
+        },
+        {
+          "name": "fld_feature_3",
+          "normalized_name": "fld feature 3",
+          "type": "text"
+        },
+        {
+          "name": "hse_feature_1",
+          "normalized_name": "hse feature 1",
+          "type": "text"
+        },
+        {
+          "name": "hse_feature_2",
+          "normalized_name": "hse feature 2",
+          "type": "text"
+        },
+        {
+          "name": "hse_feature_3",
+          "normalized_name": "hse feature 3",
+          "type": "text"
+        },
+        {
+          "name": "oth_feature_1",
+          "normalized_name": "oth feature 1",
+          "type": "text"
+        },
+        {
+          "name": "oth_feature_2",
+          "normalized_name": "oth feature 2",
+          "type": "text"
+        },
+        {
+          "name": "oth_feature_3",
+          "normalized_name": "oth feature 3",
+          "type": "text"
+        },
+        {
+          "name": "shp_feature_1",
+          "normalized_name": "shp feature 1",
+          "type": "text"
+        },
+        {
+          "name": "shp_feature_2",
+          "normalized_name": "shp feature 2",
+          "type": "text"
+        },
+        {
+          "name": "shp_feature_3",
+          "normalized_name": "shp feature 3",
+          "type": "text"
+        },
+        {
+          "name": "other_property_details",
+          "normalized_name": "other property details",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "other_property_features",
+      "normalized_name": "other property features",
+      "columns": [
+        {
+          "name": "property_id",
+          "normalized_name": "property id",
+          "type": "number",
+          "foreign_key": {
+            "table": "properties",
+            "column": "property_id"
+          }
+        },
+        {
+          "name": "feature_id",
+          "normalized_name": "feature id",
+          "type": "number",
+          "foreign_key": {
+            "table": "other_available_features",
+            "column": "feature_id"
+          }
+        },
+        {
+          "name": "property_feature_description",
+          "normalized_name": "property feature description",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "course_teach": [
+    {
+      "name": "course",
+      "normalized_name": "course",
+      "columns": [
+        {
+          "name": "course_id",
+          "normalized_name": "course id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "course_arrange",
+            "column": "course_id"
+          }
+        },
+        {
+          "name": "staring_date",
+          "normalized_name": "staring date",
+          "type": "text"
+        },
+        {
+          "name": "course",
+          "normalized_name": "course",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "teacher",
+      "normalized_name": "teacher",
+      "columns": [
+        {
+          "name": "teacher_id",
+          "normalized_name": "teacher id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "age",
+          "normalized_name": "age",
+          "type": "text"
+        },
+        {
+          "name": "hometown",
+          "normalized_name": "hometown",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "course_arrange",
+      "normalized_name": "course arrange",
+      "columns": [
+        {
+          "name": "course_id",
+          "normalized_name": "course id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "course",
+            "column": "course_id"
+          }
+        },
+        {
+          "name": "teacher_id",
+          "normalized_name": "teacher id",
+          "type": "number",
+          "foreign_key": {
+            "table": "teacher",
+            "column": "teacher_id"
+          }
+        },
+        {
+          "name": "grade",
+          "normalized_name": "grade",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "voter_1": [
+    {
+      "name": "area_code_state",
+      "normalized_name": "area code state",
+      "columns": [
+        {
+          "name": "area_code",
+          "normalized_name": "area code",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "state",
+          "normalized_name": "state",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "contestants",
+      "normalized_name": "contestants",
+      "columns": [
+        {
+          "name": "contestant_number",
+          "normalized_name": "contestant number",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "contestant_name",
+          "normalized_name": "contestant name",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "votes",
+      "normalized_name": "votes",
+      "columns": [
+        {
+          "name": "vote_id",
+          "normalized_name": "vote id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "phone_number",
+          "normalized_name": "phone number",
+          "type": "number"
+        },
+        {
+          "name": "state",
+          "normalized_name": "state",
+          "type": "text",
+          "foreign_key": {
+            "table": "area_code_state",
+            "column": "state"
+          }
+        },
+        {
+          "name": "contestant_number",
+          "normalized_name": "contestant number",
+          "type": "number",
+          "foreign_key": {
+            "table": "contestants",
+            "column": "contestant_number"
+          }
+        },
+        {
+          "name": "created",
+          "normalized_name": "created",
+          "type": "time"
+        }
+      ]
+    }
+  ],
+  "wta_1": [
+    {
+      "name": "players",
+      "normalized_name": "players",
+      "columns": [
+        {
+          "name": "player_id",
+          "normalized_name": "player id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "text"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "text"
+        },
+        {
+          "name": "hand",
+          "normalized_name": "hand",
+          "type": "text"
+        },
+        {
+          "name": "birth_date",
+          "normalized_name": "birth date",
+          "type": "time"
+        },
+        {
+          "name": "country_code",
+          "normalized_name": "country code",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "matches",
+      "normalized_name": "matches",
+      "columns": [
+        {
+          "name": "best_of",
+          "normalized_name": "best of",
+          "type": "number"
+        },
+        {
+          "name": "draw_size",
+          "normalized_name": "draw size",
+          "type": "number"
+        },
+        {
+          "name": "loser_age",
+          "normalized_name": "loser age",
+          "type": "number"
+        },
+        {
+          "name": "loser_entry",
+          "normalized_name": "loser entry",
+          "type": "text"
+        },
+        {
+          "name": "loser_hand",
+          "normalized_name": "loser hand",
+          "type": "text"
+        },
+        {
+          "name": "loser_ht",
+          "normalized_name": "loser ht",
+          "type": "number"
+        },
+        {
+          "name": "loser_id",
+          "normalized_name": "loser id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "loser_ioc",
+          "normalized_name": "loser ioc",
+          "type": "text"
+        },
+        {
+          "name": "loser_name",
+          "normalized_name": "loser name",
+          "type": "text"
+        },
+        {
+          "name": "loser_rank",
+          "normalized_name": "loser rank",
+          "type": "number"
+        },
+        {
+          "name": "loser_rank_points",
+          "normalized_name": "loser rank points",
+          "type": "number"
+        },
+        {
+          "name": "loser_seed",
+          "normalized_name": "loser seed",
+          "type": "number"
+        },
+        {
+          "name": "match_num",
+          "normalized_name": "match num",
+          "type": "number"
+        },
+        {
+          "name": "minutes",
+          "normalized_name": "minutes",
+          "type": "number"
+        },
+        {
+          "name": "round",
+          "normalized_name": "round",
+          "type": "text"
+        },
+        {
+          "name": "score",
+          "normalized_name": "score",
+          "type": "text"
+        },
+        {
+          "name": "surface",
+          "normalized_name": "surface",
+          "type": "text"
+        },
+        {
+          "name": "tourney_date",
+          "normalized_name": "tourney date",
+          "type": "time"
+        },
+        {
+          "name": "tourney_id",
+          "normalized_name": "tourney id",
+          "type": "text"
+        },
+        {
+          "name": "tourney_level",
+          "normalized_name": "tourney level",
+          "type": "text"
+        },
+        {
+          "name": "tourney_name",
+          "normalized_name": "tourney name",
+          "type": "text"
+        },
+        {
+          "name": "winner_age",
+          "normalized_name": "winner age",
+          "type": "number"
+        },
+        {
+          "name": "winner_entry",
+          "normalized_name": "winner entry",
+          "type": "text"
+        },
+        {
+          "name": "winner_hand",
+          "normalized_name": "winner hand",
+          "type": "text"
+        },
+        {
+          "name": "winner_ht",
+          "normalized_name": "winner ht",
+          "type": "number"
+        },
+        {
+          "name": "winner_id",
+          "normalized_name": "winner id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "winner_ioc",
+          "normalized_name": "winner ioc",
+          "type": "text"
+        },
+        {
+          "name": "winner_name",
+          "normalized_name": "winner name",
+          "type": "text"
+        },
+        {
+          "name": "winner_rank",
+          "normalized_name": "winner rank",
+          "type": "number"
+        },
+        {
+          "name": "winner_rank_points",
+          "normalized_name": "winner rank points",
+          "type": "number"
+        },
+        {
+          "name": "winner_seed",
+          "normalized_name": "winner seed",
+          "type": "number"
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "rankings",
+      "normalized_name": "rankings",
+      "columns": [
+        {
+          "name": "ranking_date",
+          "normalized_name": "ranking date",
+          "type": "time"
+        },
+        {
+          "name": "ranking",
+          "normalized_name": "ranking",
+          "type": "number"
+        },
+        {
+          "name": "player_id",
+          "normalized_name": "player id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "ranking_points",
+          "normalized_name": "ranking points",
+          "type": "number"
+        },
+        {
+          "name": "tours",
+          "normalized_name": "tours",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "orchestra": [
+    {
+      "name": "conductor",
+      "normalized_name": "conductor",
+      "columns": [
+        {
+          "name": "conductor_id",
+          "normalized_name": "conductor id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "age",
+          "normalized_name": "age",
+          "type": "number"
+        },
+        {
+          "name": "nationality",
+          "normalized_name": "nationality",
+          "type": "text"
+        },
+        {
+          "name": "year_of_work",
+          "normalized_name": "year of work",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "orchestra",
+      "normalized_name": "orchestra",
+      "columns": [
+        {
+          "name": "orchestra_id",
+          "normalized_name": "orchestra id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "orchestra",
+          "normalized_name": "orchestra",
+          "type": "text"
+        },
+        {
+          "name": "conductor_id",
+          "normalized_name": "conductor id",
+          "type": "number",
+          "foreign_key": {
+            "table": "conductor",
+            "column": "conductor_id"
+          }
+        },
+        {
+          "name": "record_company",
+          "normalized_name": "record company",
+          "type": "text"
+        },
+        {
+          "name": "year_of_founded",
+          "normalized_name": "year of founded",
+          "type": "number"
+        },
+        {
+          "name": "major_record_format",
+          "normalized_name": "major record format",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "performance",
+      "normalized_name": "performance",
+      "columns": [
+        {
+          "name": "performance_id",
+          "normalized_name": "performance id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "orchestra_id",
+          "normalized_name": "orchestra id",
+          "type": "number",
+          "foreign_key": {
+            "table": "orchestra",
+            "column": "orchestra_id"
+          }
+        },
+        {
+          "name": "type",
+          "normalized_name": "type",
+          "type": "text"
+        },
+        {
+          "name": "date",
+          "normalized_name": "date",
+          "type": "text"
+        },
+        {
+          "name": "official_ratings_(millions)",
+          "normalized_name": "official ratings (millions)",
+          "type": "number"
+        },
+        {
+          "name": "weekly_rank",
+          "normalized_name": "weekly rank",
+          "type": "text"
+        },
+        {
+          "name": "share",
+          "normalized_name": "share",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "show",
+      "normalized_name": "show",
+      "columns": [
+        {
+          "name": "show_id",
+          "normalized_name": "show id",
+          "type": "number"
+        },
+        {
+          "name": "performance_id",
+          "normalized_name": "performance id",
+          "type": "number",
+          "foreign_key": {
+            "table": "performance",
+            "column": "performance_id"
+          }
+        },
+        {
+          "name": "if_first_show",
+          "normalized_name": "if first show",
+          "type": "others"
+        },
+        {
+          "name": "result",
+          "normalized_name": "result",
+          "type": "text"
+        },
+        {
+          "name": "attendance",
+          "normalized_name": "attendance",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "car_1": [
+    {
+      "name": "continents",
+      "normalized_name": "continents",
+      "columns": [
+        {
+          "name": "contid",
+          "normalized_name": "cont id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "countries",
+      "normalized_name": "countries",
+      "columns": [
+        {
+          "name": "countryid",
+          "normalized_name": "country id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "countryname",
+          "normalized_name": "country name",
+          "type": "text"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "number",
+          "foreign_key": {
+            "table": "continents",
+            "column": "contid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "car_makers",
+      "normalized_name": "car makers",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "maker",
+          "normalized_name": "maker",
+          "type": "text"
+        },
+        {
+          "name": "fullname",
+          "normalized_name": "full name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text",
+          "foreign_key": {
+            "table": "countries",
+            "column": "countryid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "model_list",
+      "normalized_name": "model list",
+      "columns": [
+        {
+          "name": "modelid",
+          "normalized_name": "model id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "maker",
+          "normalized_name": "maker",
+          "type": "number",
+          "foreign_key": {
+            "table": "car_makers",
+            "column": "id"
+          }
+        },
+        {
+          "name": "model",
+          "normalized_name": "model",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "car_names",
+      "normalized_name": "car names",
+      "columns": [
+        {
+          "name": "makeid",
+          "normalized_name": "make id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "model",
+          "normalized_name": "model",
+          "type": "text",
+          "foreign_key": {
+            "table": "model_list",
+            "column": "model"
+          }
+        },
+        {
+          "name": "make",
+          "normalized_name": "make",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "cars_data",
+      "normalized_name": "cars data",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "car_names",
+            "column": "makeid"
+          }
+        },
+        {
+          "name": "mpg",
+          "normalized_name": "mpg",
+          "type": "text"
+        },
+        {
+          "name": "cylinders",
+          "normalized_name": "cylinders",
+          "type": "number"
+        },
+        {
+          "name": "edispl",
+          "normalized_name": "edispl",
+          "type": "number"
+        },
+        {
+          "name": "horsepower",
+          "normalized_name": "horsepower",
+          "type": "text"
+        },
+        {
+          "name": "weight",
+          "normalized_name": "weight",
+          "type": "number"
+        },
+        {
+          "name": "accelerate",
+          "normalized_name": "accelerate",
+          "type": "number"
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "tvshow": [
+    {
+      "name": "tv_channel",
+      "normalized_name": "tv channel",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "series_name",
+          "normalized_name": "series name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        },
+        {
+          "name": "language",
+          "normalized_name": "language",
+          "type": "text"
+        },
+        {
+          "name": "content",
+          "normalized_name": "content",
+          "type": "text"
+        },
+        {
+          "name": "pixel_aspect_ratio_par",
+          "normalized_name": "pixel aspect ratio par",
+          "type": "text"
+        },
+        {
+          "name": "hight_definition_tv",
+          "normalized_name": "hight definition tv",
+          "type": "text"
+        },
+        {
+          "name": "pay_per_view_ppv",
+          "normalized_name": "pay per view ppv",
+          "type": "text"
+        },
+        {
+          "name": "package_option",
+          "normalized_name": "package option",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "tv_series",
+      "normalized_name": "tv series",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "episode",
+          "normalized_name": "episode",
+          "type": "text"
+        },
+        {
+          "name": "air_date",
+          "normalized_name": "air date",
+          "type": "text"
+        },
+        {
+          "name": "rating",
+          "normalized_name": "rating",
+          "type": "text"
+        },
+        {
+          "name": "share",
+          "normalized_name": "share",
+          "type": "number"
+        },
+        {
+          "name": "18_49_rating_share",
+          "normalized_name": "18 49 rating share",
+          "type": "text"
+        },
+        {
+          "name": "viewers_m",
+          "normalized_name": "viewers m",
+          "type": "text"
+        },
+        {
+          "name": "weekly_rank",
+          "normalized_name": "weekly rank",
+          "type": "number"
+        },
+        {
+          "name": "channel",
+          "normalized_name": "channel",
+          "type": "text",
+          "foreign_key": {
+            "table": "tv_channel",
+            "column": "id"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cartoon",
+      "normalized_name": "cartoon",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "title",
+          "normalized_name": "title",
+          "type": "text"
+        },
+        {
+          "name": "directed_by",
+          "normalized_name": "directed by",
+          "type": "text"
+        },
+        {
+          "name": "written_by",
+          "normalized_name": "written by",
+          "type": "text"
+        },
+        {
+          "name": "original_air_date",
+          "normalized_name": "original air date",
+          "type": "text"
+        },
+        {
+          "name": "production_code",
+          "normalized_name": "production code",
+          "type": "number"
+        },
+        {
+          "name": "channel",
+          "normalized_name": "channel",
+          "type": "text",
+          "foreign_key": {
+            "table": "tv_channel",
+            "column": "id"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿dataset,wording,db_candidates,synthetic_questions,epochs,questioner_trained_on_source_workload,db_recall_at_1,db_recall_at_5,correct,questions,family_accuracy,checkpoint_sha256,audit_verified
+ARCHER-ambiguous,original,18,64,1,False,0.0,0.6428571428571429,0,28,0.14285714285714285,0f7144451861dd6cbc32992c551767f59b9ede88a348e7915a447cdb96d41d72,True
+ARCHER-ambiguous,paraphrase,18,64,1,False,0.0,0.7142857142857143,0,28,0.14285714285714285,0f7144451861dd6cbc32992c551767f59b9ede88a348e7915a447cdb96d41d72,True

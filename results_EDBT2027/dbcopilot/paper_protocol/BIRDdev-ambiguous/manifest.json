@@ -1,0 +1,44 @@
+{
+  "dataset": "BIRDdev-ambiguous",
+  "upstream_revision": "17a75d46008e1935854b4f03bece8cf6079797ab",
+  "schema_sha256": "cad2f5b4171dc47c7c24fe268f76d6d0244b647149697770b4c0fd0e574bf474",
+  "converted_schema_sha256": "899220b665754b77e7e7501b3994243fe57e2510e9e3b6667ec4224ebc824636",
+  "candidate_database_ids": [
+    "california_schools_1",
+    "california_schools_2",
+    "california_schools_3",
+    "card_games_1",
+    "card_games_2",
+    "card_games_3",
+    "codebase_community_1",
+    "codebase_community_2",
+    "codebase_community_3",
+    "debit_card_specializing_1",
+    "debit_card_specializing_2",
+    "debit_card_specializing_3",
+    "european_football_2_1",
+    "european_football_2_2",
+    "european_football_2_3",
+    "financial_1",
+    "financial_2",
+    "financial_3",
+    "formula_1_1",
+    "formula_1_2",
+    "formula_1_3",
+    "student_club_1",
+    "student_club_2",
+    "student_club_3",
+    "thrombosis_prediction_1",
+    "thrombosis_prediction_2",
+    "thrombosis_prediction_3"
+  ],
+  "candidate_tables": 183,
+  "test_questions": {
+    "original": 126
+  },
+  "test_inputs": {
+    "questions_sha256": "b64b03e041d1564d9039d4362efc266fc4888fe4369949f0eb277913d7540230"
+  },
+  "graph_source": "upstream prepare_data.py and schema2graph",
+  "questioner_trained_on_source_workload": false
+}

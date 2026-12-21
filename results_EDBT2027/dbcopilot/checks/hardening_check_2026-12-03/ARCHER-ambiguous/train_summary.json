@@ -1,0 +1,35 @@
+{
+  "training_questions": 57,
+  "validation_questions": 7,
+  "global_step": 2,
+  "epochs": 1.0,
+  "model_sha256": "0f7144451861dd6cbc32992c551767f59b9ede88a348e7915a447cdb96d41d72",
+  "elapsed_seconds": 5.486091700000543,
+  "metrics": {
+    "train_runtime": 3.029,
+    "train_samples_per_second": 18.818,
+    "train_steps_per_second": 0.66,
+    "train_loss": 11.281000137329102,
+    "epoch": 1.0
+  },
+  "peak_cuda_reserved_bytes": 4966055936,
+  "log": [
+    {
+      "eval_loss": 11.547867774963379,
+      "eval_runtime": 0.06,
+      "eval_samples_per_second": 116.587,
+      "eval_steps_per_second": 16.655,
+      "epoch": 1.0,
+      "step": 2
+    },
+    {
+      "train_runtime": 3.029,
+      "train_samples_per_second": 18.818,
+      "train_steps_per_second": 0.66,
+      "total_flos": 2305000765440.0,
+      "train_loss": 11.281000137329102,
+      "epoch": 1.0,
+      "step": 2
+    }
+  ]
+}

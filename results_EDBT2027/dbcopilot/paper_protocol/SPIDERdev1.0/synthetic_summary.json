@@ -1,0 +1,31 @@
+{
+  "questions": 100000,
+  "distinct_schema_prompts": 62094,
+  "distinct_synthetic_questions": 47173,
+  "db_samples": {
+    "course_teach": 4996,
+    "singer": 5069,
+    "concert_singer": 5005,
+    "wta_1": 5005,
+    "voter_1": 4945,
+    "real_estate_properties": 4946,
+    "cre_Doc_Template_Mgt": 4990,
+    "world_1": 5067,
+    "dog_kennels": 5027,
+    "employee_hire_evaluation": 4962,
+    "car_1": 4907,
+    "tvshow": 5048,
+    "poker_player": 4938,
+    "pets_1": 5050,
+    "network_1": 4969,
+    "student_transcripts_tracking": 4902,
+    "flight_2": 5005,
+    "museum_visit": 5042,
+    "battle_death": 5103,
+    "orchestra": 5024
+  },
+  "covered_tables": 81,
+  "total_tables": 81,
+  "sha256": "8d25cc912933dc41ec3b8440c120d02fb74234226f8d2ec4801ddf3d6c56d599",
+  "last_session_seconds": 0.02440549999846553
+}

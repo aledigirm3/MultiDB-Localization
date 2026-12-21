@@ -1,0 +1,18 @@
+{
+  "base_model": "google-t5/t5-base",
+  "base_revision": "a9723ea7f1b39c1eae772870f3b547bf6ef7e6c1",
+  "base_weights_sha256": "a90903540cc02cbeb7ff9f823f1a80eb778c7e22426a0e620b01c77a5ec8f5b4",
+  "synthetic_sha256": "72e07971e562b8c9a2103e703c1d4d2e47de378b02fd6af9c73bbf7a3b3539f5",
+  "seed": 123,
+  "validation_fraction": 0.1,
+  "epochs": 1,
+  "microbatch": 32,
+  "gradient_accumulation": 1,
+  "learning_rate": 5e-05,
+  "optimizer": "AdamW",
+  "scheduler": "linear",
+  "precision": "bf16",
+  "device": "cuda",
+  "torch": "2.6.0+cu118",
+  "transformers": "4.50.3"
+}

@@ -1,0 +1,24 @@
+{
+  "dataset": "BEAVER-ambiguous",
+  "checkpoint_sha256": "6e6a8aa2f5ec6d44c8ec62279eb687870d32d26180ec081c9db4f363f21103b8",
+  "workloads": {
+    "original": {
+      "questions": 499,
+      "correct": 143,
+      "db_recall_at_1": 0.2865731462925852,
+      "top5_correct": 498,
+      "db_recall_at_5": 0.9979959919839679,
+      "queries_with_five_candidates": 73,
+      "family_correct": 499,
+      "family_accuracy": 1.0,
+      "invalid_database_predictions": 0,
+      "invalid_schema_sequences": 605
+    }
+  },
+  "hybrid_original_reference": {
+    "status": "aligned",
+    "correct": 380,
+    "db_recall_at_1": 0.7615230460921844,
+    "sha256": "c700f6a4713d9a2502164abe8edbcfd1a5522f653b893a271138b3d5754b2a28"
+  }
+}

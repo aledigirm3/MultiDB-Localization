@@ -1,0 +1,41 @@
+{
+  "dataset": "SPIDERdev1.0-ambiguous",
+  "checkpoint_sha256": "767ba8af9f227b496b1130b4ef58d704a44d53fa74bdc2a8ebdd4b37685d1b07",
+  "workloads": {
+    "original": {
+      "questions": 34,
+      "correct": 8,
+      "db_recall_at_1": 0.23529411764705882,
+      "top5_correct": 33,
+      "db_recall_at_5": 0.9705882352941176,
+      "queries_with_five_candidates": 15,
+      "family_correct": 33,
+      "family_accuracy": 0.9705882352941176,
+      "invalid_database_predictions": 0,
+      "invalid_schema_sequences": 0
+    },
+    "paraphrase": {
+      "questions": 34,
+      "correct": 3,
+      "db_recall_at_1": 0.08823529411764706,
+      "top5_correct": 32,
+      "db_recall_at_5": 0.9411764705882353,
+      "queries_with_five_candidates": 21,
+      "family_correct": 31,
+      "family_accuracy": 0.9117647058823529,
+      "invalid_database_predictions": 0,
+      "invalid_schema_sequences": 0
+    }
+  },
+  "hybrid_original_reference": {
+    "status": "aligned",
+    "correct": 34,
+    "db_recall_at_1": 1.0,
+    "sha256": "9c0c98aa3e91d04164a1b06e84a2d62baf76c09e2cd8cf70e96fffdcb698e9a7"
+  },
+  "paired": {
+    "correct_to_wrong": 5,
+    "wrong_to_correct": 0,
+    "changed_db": 13
+  }
+}

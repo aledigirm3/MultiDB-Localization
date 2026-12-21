@@ -1,0 +1,20 @@
+{
+  "questions": 100000,
+  "distinct_schema_prompts": 81149,
+  "distinct_synthetic_questions": 69767,
+  "db_samples": {
+    "dw_2": 11005,
+    "nova_3": 11235,
+    "dw_3": 11251,
+    "neutron_2": 11145,
+    "nova_2": 11075,
+    "nova_1": 11139,
+    "neutron_1": 11047,
+    "dw_1": 11083,
+    "neutron_3": 11020
+  },
+  "covered_tables": 1143,
+  "total_tables": 1143,
+  "sha256": "ebcd9da0d146c7ca7316c16d633823a7f019e475fc9d4d552ce6731e456c7406",
+  "last_session_seconds": 1982.4632595000148
+}

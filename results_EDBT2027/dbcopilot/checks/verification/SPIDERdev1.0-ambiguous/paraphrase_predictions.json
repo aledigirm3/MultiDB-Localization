@@ -1,0 +1,1995 @@
+[
+  {
+    "question_id": 0,
+    "db_id": "car_1_1",
+    "question": "What is the mean edispl for the vehicles listed as Volvo models?",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "wta_1_2",
+      "tvshow_2",
+      "car_1_1",
+      "wta_1_3",
+      "car_1_2",
+      "tvshow_3",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 1,
+    "db_id": "car_1_1",
+    "question": "Across all Volvo cars, what is the average value of edispl?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_2",
+      "car_1_2",
+      "wta_1_3",
+      "car_1_1",
+      "tvshow_3",
+      "car_1_3",
+      "world_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 2,
+    "db_id": "car_1_1",
+    "question": "Within the Volvo models, take the car with the lowest acceleration value. How many cylinders does it have?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "car_1_2",
+      "tvshow_3",
+      "wta_1_3",
+      "car_1_1",
+      "tvshow_2",
+      "car_1_3",
+      "world_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 3,
+    "db_id": "car_1_1",
+    "question": "How many cylinders are in the Volvo version with the smallest recorded acceleration value?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_3",
+      "car_1_2",
+      "wta_1_3",
+      "car_1_1",
+      "tvshow_2",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 4,
+    "db_id": "wta_1_1",
+    "question": "Who is the winner with the greatest ranking-point total among those who competed in the Grand Slam tennis tournament in Australia?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "world_1_2",
+      "wta_1_3",
+      "tvshow_2",
+      "world_1_1",
+      "tvshow_3",
+      "world_1_3",
+      "car_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 5,
+    "db_id": "wta_1_1",
+    "question": "Give the name of the winner with the most ranking points among participants in Australia's Grand Slam tennis event.",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "wta_1_2",
+      "tvshow_1",
+      "world_1_2",
+      "wta_1_3",
+      "tvshow_3",
+      "world_1_1",
+      "tvshow_2",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 6,
+    "db_id": "wta_1_2",
+    "question": "How many distinct left-handed winners competed in the WTA's end-of-season finals?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_3",
+      "wta_1_1",
+      "tvshow_3",
+      "world_1_2",
+      "tvshow_2",
+      "car_1_1",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 7,
+    "db_id": "wta_1_2",
+    "question": "Count the left-handed winners who took part in the WTA season finale.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_1",
+      "wta_1_3",
+      "world_1_2",
+      "tvshow_3",
+      "world_1_1",
+      "tvshow_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 8,
+    "db_id": "tvshow_2",
+    "question": "Give the titles of every cartoon whose director was Ben Jones.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "tvshow_1",
+      "wta_1_1",
+      "car_1_2",
+      "wta_1_3",
+      "world_1_1",
+      "tvshow_3",
+      "tvshow_2",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 9,
+    "db_id": "tvshow_2",
+    "question": "Which cartoon titles have Ben Jones credited as director?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_3",
+      "wta_1_3",
+      "car_1_2",
+      "tvshow_2",
+      "car_1_1",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 10,
+    "db_id": "tvshow_2",
+    "question": "Which television channel IDs belong to channels that air zero Ben Jones-directed cartoons?",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "tvshow_1",
+      "wta_1_2",
+      "wta_1_3",
+      "tvshow_3",
+      "car_1_2",
+      "world_1_1",
+      "tvshow_2",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 11,
+    "db_id": "tvshow_2",
+    "question": "Return the IDs of television channels with no Ben Jones-directed cartoons in their programming.",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "tvshow_1",
+      "wta_1_2",
+      "tvshow_3",
+      "world_1_1",
+      "wta_1_3",
+      "tvshow_2",
+      "car_1_2",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 12,
+    "db_id": "tvshow_2",
+    "question": "Give the package option for each channel that carries no cartoons directed by Ben Jones.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "tvshow_1",
+      "wta_1_1",
+      "wta_1_3",
+      "tvshow_2",
+      "car_1_2",
+      "world_1_1",
+      "tvshow_3",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 13,
+    "db_id": "tvshow_2",
+    "question": "Which package options are offered by channels whose schedules contain no cartoons directed by Ben Jones?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_2",
+      "wta_1_3",
+      "car_1_2",
+      "tvshow_3",
+      "world_1_1",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 14,
+    "db_id": "world_1_3",
+    "question": "Among the countries on the continent containing China, India, and Japan, which has the lowest life expectancy? Give its name.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "world_1_2",
+      "tvshow_3",
+      "wta_1_3",
+      "world_1_1",
+      "tvshow_2",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 15,
+    "db_id": "world_1_3",
+    "question": "Name the country with the shortest life expectancy on the continent that includes China, India, and Japan.",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "wta_1_2",
+      "tvshow_1",
+      "world_1_1",
+      "wta_1_3",
+      "world_1_2",
+      "tvshow_3",
+      "tvshow_2",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 16,
+    "db_id": "world_1_3",
+    "question": "Add up the populations of countries on the continent containing China, India, and Japan, and report the highest national GNP there.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "world_1_2",
+      "tvshow_1",
+      "wta_1_3",
+      "world_1_1",
+      "tvshow_2",
+      "tvshow_3",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 17,
+    "db_id": "world_1_3",
+    "question": "For the continent that includes China, India, and Japan, what are the combined population and the greatest GNP of any country?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "world_1_2",
+      "tvshow_2",
+      "wta_1_3",
+      "car_1_1",
+      "tvshow_3",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 18,
+    "db_id": "world_1_1",
+    "question": "What is the mean life expectancy across republics on the continent that contains Kenya, Nigeria, and Ghana?",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "wta_1_2",
+      "wta_1_3",
+      "tvshow_3",
+      "car_1_1",
+      "world_1_2",
+      "tvshow_2",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 19,
+    "db_id": "world_1_1",
+    "question": "Among countries on the continent containing Kenya, Nigeria, and Ghana, average the life expectancies of those governed as republics.",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "wta_1_2",
+      "world_1_2",
+      "tvshow_1",
+      "wta_1_3",
+      "world_1_1",
+      "tvshow_3",
+      "car_1_3",
+      "tvshow_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 20,
+    "db_id": "world_1_1",
+    "question": "Count the distinct government types across countries on the continent containing Kenya, Nigeria, and Ghana.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_1",
+      "world_1_1",
+      "wta_1_3",
+      "tvshow_2",
+      "car_1_2",
+      "tvshow_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 21,
+    "db_id": "world_1_1",
+    "question": "How many unique forms of government are represented on the continent that includes Kenya, Nigeria, and Ghana?",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "wta_1_2",
+      "tvshow_1",
+      "world_1_1",
+      "wta_1_3",
+      "tvshow_3",
+      "car_1_2",
+      "world_1_3",
+      "tvshow_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 22,
+    "db_id": "world_1_3",
+    "question": "On the continent containing China, India, and Japan, which language is most widely used?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "world_1_2",
+      "tvshow_3",
+      "wta_1_3",
+      "tvshow_2",
+      "car_1_1",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 23,
+    "db_id": "world_1_3",
+    "question": "Which language is used by the greatest number of countries on the continent that includes China, India, and Japan?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "world_1_1",
+      "tvshow_2",
+      "wta_1_3",
+      "car_1_2",
+      "tvshow_3",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 24,
+    "db_id": "world_1_3",
+    "question": "For the country with the greatest area on the continent containing China, India, and Japan, give its name, population, and life expectancy.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_1",
+      "world_1_2",
+      "wta_1_3",
+      "tvshow_2",
+      "car_1_1",
+      "world_1_3",
+      "tvshow_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 25,
+    "db_id": "world_1_3",
+    "question": "Give the name, population, and life expectancy of the country that ranks first in land area on the continent that includes China, India, and Japan.",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "wta_1_2",
+      "tvshow_1",
+      "world_1_1",
+      "wta_1_3",
+      "world_1_2",
+      "tvshow_2",
+      "car_1_3",
+      "tvshow_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 26,
+    "db_id": "world_1_2",
+    "question": "Name the cities in countries on the continent containing France, Germany, and Poland where English has no official status.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "tvshow_1",
+      "wta_1_1",
+      "world_1_2",
+      "wta_1_3",
+      "tvshow_2",
+      "world_1_1",
+      "car_1_3",
+      "tvshow_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 27,
+    "db_id": "world_1_2",
+    "question": "List city names from the continent that includes France, Germany, and Poland, restricting the list to countries where English lacks official status.",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "tvshow_1",
+      "wta_1_2",
+      "world_1_2",
+      "tvshow_2",
+      "wta_1_3",
+      "world_1_1",
+      "tvshow_3",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 28,
+    "db_id": "world_1_3",
+    "question": "Return distinct city names from countries on the continent containing China, India, and Japan where Chinese has official-language status.",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "tvshow_1",
+      "wta_1_2",
+      "world_1_2",
+      "tvshow_2",
+      "wta_1_3",
+      "world_1_1",
+      "tvshow_3",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 29,
+    "db_id": "world_1_3",
+    "question": "Give the unique names of cities in the countries on the continent that includes China, India, and Japan that designate Chinese as an official language.",
+    "DB_result": "wta_1_1",
+    "candidate_DBs": [
+      "wta_1_1",
+      "tvshow_1",
+      "wta_1_2",
+      "world_1_1",
+      "wta_1_3",
+      "tvshow_3",
+      "car_1_2",
+      "world_1_3",
+      "tvshow_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 30,
+    "db_id": "world_1_3",
+    "question": "How many countries belong to the continent containing China, India, and Japan?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "world_1_2",
+      "tvshow_3",
+      "wta_1_3",
+      "car_1_1",
+      "tvshow_2",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 31,
+    "db_id": "world_1_3",
+    "question": "Give the count of countries on the continent that includes China, India, and Japan.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_1",
+      "world_1_1",
+      "wta_1_3",
+      "world_1_2",
+      "tvshow_2",
+      "car_1_3",
+      "tvshow_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 32,
+    "db_id": "world_1_2",
+    "question": "For countries on the continent containing Canada, Mexico, and the United States whose area exceeds 3,000, what are the combined population and mean area?",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "wta_1_1",
+      "tvshow_1",
+      "world_1_2",
+      "wta_1_3",
+      "tvshow_2",
+      "car_1_1",
+      "world_1_3",
+      "tvshow_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "car_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 33,
+    "db_id": "world_1_2",
+    "question": "Sum the populations and average the surface areas of countries with a surface area greater than 3,000 on the continent that includes Canada, Mexico, and the United States.",
+    "DB_result": "wta_1_2",
+    "candidate_DBs": [
+      "wta_1_2",
+      "tvshow_1",
+      "wta_1_1",
+      "world_1_2",
+      "tvshow_2",
+      "wta_1_3",
+      "world_1_1",
+      "tvshow_3",
+      "car_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "wta_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_1",
+        "tables": []
+      },
+      {
+        "database": "wta_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      },
+      {
+        "database": "wta_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "tvshow_3",
+        "tables": []
+      },
+      {
+        "database": "car_1_3",
+        "tables": []
+      },
+      {
+        "database": "tvshow_2",
+        "tables": []
+      }
+    ]
+  }
+]

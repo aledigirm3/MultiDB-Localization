@@ -1,0 +1,15 @@
+{
+  "checkpoint_sha256": "4a0e2aa66ad035ffd5402a8ce54f366d2456abc3edf54dee88eaf42293a81eb8",
+  "workloads": {
+    "original": {
+      "file": "original_predictions.json",
+      "sha256": "7d19f3e9efbedf4f2c340cb959618078165b47277441c1d82b738657f251fd6e",
+      "verified_questions": 28
+    },
+    "paraphrase": {
+      "file": "paraphrase_predictions.json",
+      "sha256": "9d24b5ff3d4d9b507d8621fc01bfda666a8088d4753072236717bfd73c09f560",
+      "verified_questions": 28
+    }
+  }
+}

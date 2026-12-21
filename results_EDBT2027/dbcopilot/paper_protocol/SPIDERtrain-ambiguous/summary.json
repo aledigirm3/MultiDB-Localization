@@ -1,0 +1,24 @@
+{
+  "dataset": "SPIDERtrain-ambiguous",
+  "checkpoint_sha256": "560ce103346871fe0eda7e84009de3387221ea02f4a635ef3507d3f767a9079f",
+  "workloads": {
+    "original": {
+      "questions": 151,
+      "correct": 52,
+      "db_recall_at_1": 0.3443708609271523,
+      "top5_correct": 135,
+      "db_recall_at_5": 0.8940397350993378,
+      "queries_with_five_candidates": 76,
+      "family_correct": 137,
+      "family_accuracy": 0.9072847682119205,
+      "invalid_database_predictions": 0,
+      "invalid_schema_sequences": 10
+    }
+  },
+  "hybrid_original_reference": {
+    "status": "aligned",
+    "correct": 115,
+    "db_recall_at_1": 0.7615894039735099,
+    "sha256": "e4a0b23291c5a50934cff3eaa01ab8f3e53d93278f923d0aac575ebf1431cf4f"
+  }
+}

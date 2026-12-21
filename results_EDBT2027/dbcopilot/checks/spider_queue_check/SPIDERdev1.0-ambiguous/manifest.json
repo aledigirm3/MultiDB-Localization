@@ -1,0 +1,31 @@
+{
+  "dataset": "SPIDERdev1.0-ambiguous",
+  "upstream_revision": "17a75d46008e1935854b4f03bece8cf6079797ab",
+  "schema_sha256": "bdfea16d521e6a5e3ee7e079ca54c1d1489534388c084427e4f09a11d6567199",
+  "converted_schema_sha256": "a3a464cdf33cbb027580b5ba6b6b98f068a54f565efe8d1cc371e75e4c930a3c",
+  "candidate_database_ids": [
+    "car_1_1",
+    "car_1_2",
+    "car_1_3",
+    "tvshow_1",
+    "tvshow_2",
+    "tvshow_3",
+    "world_1_1",
+    "world_1_2",
+    "world_1_3",
+    "wta_1_1",
+    "wta_1_2",
+    "wta_1_3"
+  ],
+  "candidate_tables": 48,
+  "test_questions": {
+    "original": 34,
+    "paraphrase": 34
+  },
+  "test_inputs": {
+    "questions_sha256": "b8c2a510595e73aeb56015ee0759726c5bde2708843b98d50d07ef1f6a1a9563",
+    "paraphrases_sha256": "70aa7f990458e5780db77f6f022dea981f197b85975aef561a3c6ecfb4c06ed2"
+  },
+  "graph_source": "upstream prepare_data.py and schema2graph",
+  "questioner_trained_on_source_workload": false
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "BEAVER",
+  "upstream_revision": "17a75d46008e1935854b4f03bece8cf6079797ab",
+  "schema_sha256": "c7f159d540dc6438277cb0a236eed4c18ae89804780a75c7dedcf3c570b8f95c",
+  "converted_schema_sha256": "59af08dc894e0fc7567298d8990b3a06c59a6bb8c3909591ac0880b8d02aa278",
+  "candidate_database_ids": [
+    "dw",
+    "neutron",
+    "nova"
+  ],
+  "candidate_tables": 381,
+  "test_questions": {
+    "original": 3693
+  },
+  "test_inputs": {
+    "questions_sha256": "808a12d60f5a4e19436dd49d7df7f028920b053b9ed54338a053d77f06472f0f"
+  },
+  "graph_source": "upstream prepare_data.py and schema2graph",
+  "questioner_trained_on_source_workload": false
+}

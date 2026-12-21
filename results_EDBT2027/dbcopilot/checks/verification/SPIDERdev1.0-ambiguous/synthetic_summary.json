@@ -1,0 +1,23 @@
+{
+  "questions": 320,
+  "distinct_schema_prompts": 312,
+  "distinct_synthetic_questions": 286,
+  "db_samples": {
+    "wta_1_2": 31,
+    "car_1_1": 17,
+    "wta_1_1": 20,
+    "world_1_1": 31,
+    "car_1_2": 21,
+    "world_1_3": 35,
+    "world_1_2": 30,
+    "wta_1_3": 35,
+    "tvshow_2": 26,
+    "tvshow_3": 30,
+    "car_1_3": 25,
+    "tvshow_1": 19
+  },
+  "covered_tables": 48,
+  "total_tables": 48,
+  "sha256": "af83a35a0d6ff696de5abc810cc1acfb505d89fd2f50fb8f679792571b3a28a3",
+  "last_session_seconds": 10.150247700001273
+}

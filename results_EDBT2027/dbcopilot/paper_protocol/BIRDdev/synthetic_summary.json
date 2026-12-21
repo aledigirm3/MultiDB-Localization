@@ -1,0 +1,22 @@
+{
+  "questions": 100000,
+  "distinct_schema_prompts": 74246,
+  "distinct_synthetic_questions": 60155,
+  "db_samples": {
+    "toxicology": 9289,
+    "superhero": 9136,
+    "financial": 9027,
+    "debit_card_specializing": 9143,
+    "thrombosis_prediction": 9005,
+    "card_games": 9029,
+    "california_schools": 9170,
+    "european_football_2": 9095,
+    "formula_1": 9009,
+    "codebase_community": 9118,
+    "student_club": 8979
+  },
+  "covered_tables": 75,
+  "total_tables": 75,
+  "sha256": "f67103867207efdc237f831ef77f57b5c5f16c0bab826d0e93c137b221607a73",
+  "last_session_seconds": 1452.6308312000037
+}

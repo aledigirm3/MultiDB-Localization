@@ -1,0 +1,2252 @@
+{
+  "world_1_1": [
+    {
+      "name": "city",
+      "normalized_name": "city",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "countrycode",
+          "normalized_name": "country code",
+          "type": "text",
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "district",
+          "normalized_name": "district",
+          "type": "text"
+        },
+        {
+          "name": "population",
+          "normalized_name": "population",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "sqlite_sequence",
+      "normalized_name": "sqlite sequence",
+      "columns": [
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "seq",
+          "normalized_name": "seq",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "country",
+      "normalized_name": "country",
+      "columns": [
+        {
+          "name": "code",
+          "normalized_name": "code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "text"
+        },
+        {
+          "name": "region",
+          "normalized_name": "region",
+          "type": "text"
+        },
+        {
+          "name": "surfacearea",
+          "normalized_name": "surface area",
+          "type": "number"
+        },
+        {
+          "name": "indepyear",
+          "normalized_name": "indepdent year",
+          "type": "number"
+        },
+        {
+          "name": "population",
+          "normalized_name": "population",
+          "type": "number"
+        },
+        {
+          "name": "lifeexpectancy",
+          "normalized_name": "life expectancy",
+          "type": "number"
+        },
+        {
+          "name": "gnp",
+          "normalized_name": "gnp",
+          "type": "number"
+        },
+        {
+          "name": "gnpold",
+          "normalized_name": "gnp old",
+          "type": "number"
+        },
+        {
+          "name": "localname",
+          "normalized_name": "local name",
+          "type": "text"
+        },
+        {
+          "name": "governmentform",
+          "normalized_name": "government form",
+          "type": "text"
+        },
+        {
+          "name": "headofstate",
+          "normalized_name": "head of state",
+          "type": "text"
+        },
+        {
+          "name": "capital",
+          "normalized_name": "capital",
+          "type": "number"
+        },
+        {
+          "name": "code2",
+          "normalized_name": "code2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "countrylanguage",
+      "normalized_name": "countrylanguage",
+      "columns": [
+        {
+          "name": "countrycode",
+          "normalized_name": "countrycode",
+          "type": "text",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "language",
+          "normalized_name": "language",
+          "type": "text"
+        },
+        {
+          "name": "isofficial",
+          "normalized_name": "is official",
+          "type": "text"
+        },
+        {
+          "name": "percentage",
+          "normalized_name": "percentage",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "world_1_2": [
+    {
+      "name": "city",
+      "normalized_name": "city",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "countrycode",
+          "normalized_name": "country code",
+          "type": "text",
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "district",
+          "normalized_name": "district",
+          "type": "text"
+        },
+        {
+          "name": "population",
+          "normalized_name": "population",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "sqlite_sequence",
+      "normalized_name": "sqlite sequence",
+      "columns": [
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "seq",
+          "normalized_name": "seq",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "country",
+      "normalized_name": "country",
+      "columns": [
+        {
+          "name": "code",
+          "normalized_name": "code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "text"
+        },
+        {
+          "name": "region",
+          "normalized_name": "region",
+          "type": "text"
+        },
+        {
+          "name": "surfacearea",
+          "normalized_name": "surface area",
+          "type": "number"
+        },
+        {
+          "name": "indepyear",
+          "normalized_name": "indepdent year",
+          "type": "number"
+        },
+        {
+          "name": "population",
+          "normalized_name": "population",
+          "type": "number"
+        },
+        {
+          "name": "lifeexpectancy",
+          "normalized_name": "life expectancy",
+          "type": "number"
+        },
+        {
+          "name": "gnp",
+          "normalized_name": "gnp",
+          "type": "number"
+        },
+        {
+          "name": "gnpold",
+          "normalized_name": "gnp old",
+          "type": "number"
+        },
+        {
+          "name": "localname",
+          "normalized_name": "local name",
+          "type": "text"
+        },
+        {
+          "name": "governmentform",
+          "normalized_name": "government form",
+          "type": "text"
+        },
+        {
+          "name": "headofstate",
+          "normalized_name": "head of state",
+          "type": "text"
+        },
+        {
+          "name": "capital",
+          "normalized_name": "capital",
+          "type": "number"
+        },
+        {
+          "name": "code2",
+          "normalized_name": "code2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "countrylanguage",
+      "normalized_name": "countrylanguage",
+      "columns": [
+        {
+          "name": "countrycode",
+          "normalized_name": "countrycode",
+          "type": "text",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "language",
+          "normalized_name": "language",
+          "type": "text"
+        },
+        {
+          "name": "isofficial",
+          "normalized_name": "is official",
+          "type": "text"
+        },
+        {
+          "name": "percentage",
+          "normalized_name": "percentage",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "world_1_3": [
+    {
+      "name": "city",
+      "normalized_name": "city",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "countrycode",
+          "normalized_name": "country code",
+          "type": "text",
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "district",
+          "normalized_name": "district",
+          "type": "text"
+        },
+        {
+          "name": "population",
+          "normalized_name": "population",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "sqlite_sequence",
+      "normalized_name": "sqlite sequence",
+      "columns": [
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "seq",
+          "normalized_name": "seq",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "country",
+      "normalized_name": "country",
+      "columns": [
+        {
+          "name": "code",
+          "normalized_name": "code",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "name",
+          "normalized_name": "name",
+          "type": "text"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "text"
+        },
+        {
+          "name": "region",
+          "normalized_name": "region",
+          "type": "text"
+        },
+        {
+          "name": "surfacearea",
+          "normalized_name": "surface area",
+          "type": "number"
+        },
+        {
+          "name": "indepyear",
+          "normalized_name": "indepdent year",
+          "type": "number"
+        },
+        {
+          "name": "population",
+          "normalized_name": "population",
+          "type": "number"
+        },
+        {
+          "name": "lifeexpectancy",
+          "normalized_name": "life expectancy",
+          "type": "number"
+        },
+        {
+          "name": "gnp",
+          "normalized_name": "gnp",
+          "type": "number"
+        },
+        {
+          "name": "gnpold",
+          "normalized_name": "gnp old",
+          "type": "number"
+        },
+        {
+          "name": "localname",
+          "normalized_name": "local name",
+          "type": "text"
+        },
+        {
+          "name": "governmentform",
+          "normalized_name": "government form",
+          "type": "text"
+        },
+        {
+          "name": "headofstate",
+          "normalized_name": "head of state",
+          "type": "text"
+        },
+        {
+          "name": "capital",
+          "normalized_name": "capital",
+          "type": "number"
+        },
+        {
+          "name": "code2",
+          "normalized_name": "code2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "countrylanguage",
+      "normalized_name": "countrylanguage",
+      "columns": [
+        {
+          "name": "countrycode",
+          "normalized_name": "countrycode",
+          "type": "text",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "country",
+            "column": "code"
+          }
+        },
+        {
+          "name": "language",
+          "normalized_name": "language",
+          "type": "text"
+        },
+        {
+          "name": "isofficial",
+          "normalized_name": "is official",
+          "type": "text"
+        },
+        {
+          "name": "percentage",
+          "normalized_name": "percentage",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "wta_1_1": [
+    {
+      "name": "players",
+      "normalized_name": "players",
+      "columns": [
+        {
+          "name": "player_id",
+          "normalized_name": "player id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "text"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "text"
+        },
+        {
+          "name": "hand",
+          "normalized_name": "hand",
+          "type": "text"
+        },
+        {
+          "name": "birth_date",
+          "normalized_name": "birth date",
+          "type": "time"
+        },
+        {
+          "name": "country_code",
+          "normalized_name": "country code",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "matches",
+      "normalized_name": "matches",
+      "columns": [
+        {
+          "name": "best_of",
+          "normalized_name": "best of",
+          "type": "number"
+        },
+        {
+          "name": "draw_size",
+          "normalized_name": "draw size",
+          "type": "number"
+        },
+        {
+          "name": "loser_age",
+          "normalized_name": "loser age",
+          "type": "number"
+        },
+        {
+          "name": "loser_entry",
+          "normalized_name": "loser entry",
+          "type": "text"
+        },
+        {
+          "name": "loser_hand",
+          "normalized_name": "loser hand",
+          "type": "text"
+        },
+        {
+          "name": "loser_ht",
+          "normalized_name": "loser ht",
+          "type": "number"
+        },
+        {
+          "name": "loser_id",
+          "normalized_name": "loser id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "loser_ioc",
+          "normalized_name": "loser ioc",
+          "type": "text"
+        },
+        {
+          "name": "loser_name",
+          "normalized_name": "loser name",
+          "type": "text"
+        },
+        {
+          "name": "loser_rank",
+          "normalized_name": "loser rank",
+          "type": "number"
+        },
+        {
+          "name": "loser_rank_points",
+          "normalized_name": "loser rank points",
+          "type": "number"
+        },
+        {
+          "name": "loser_seed",
+          "normalized_name": "loser seed",
+          "type": "number"
+        },
+        {
+          "name": "match_num",
+          "normalized_name": "match num",
+          "type": "number"
+        },
+        {
+          "name": "minutes",
+          "normalized_name": "minutes",
+          "type": "number"
+        },
+        {
+          "name": "round",
+          "normalized_name": "round",
+          "type": "text"
+        },
+        {
+          "name": "score",
+          "normalized_name": "score",
+          "type": "text"
+        },
+        {
+          "name": "surface",
+          "normalized_name": "surface",
+          "type": "text"
+        },
+        {
+          "name": "tourney_date",
+          "normalized_name": "tourney date",
+          "type": "time"
+        },
+        {
+          "name": "tourney_id",
+          "normalized_name": "tourney id",
+          "type": "text"
+        },
+        {
+          "name": "tourney_level",
+          "normalized_name": "tourney level",
+          "type": "text"
+        },
+        {
+          "name": "tourney_name",
+          "normalized_name": "tourney name",
+          "type": "text"
+        },
+        {
+          "name": "winner_age",
+          "normalized_name": "winner age",
+          "type": "number"
+        },
+        {
+          "name": "winner_entry",
+          "normalized_name": "winner entry",
+          "type": "text"
+        },
+        {
+          "name": "winner_hand",
+          "normalized_name": "winner hand",
+          "type": "text"
+        },
+        {
+          "name": "winner_ht",
+          "normalized_name": "winner ht",
+          "type": "number"
+        },
+        {
+          "name": "winner_id",
+          "normalized_name": "winner id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "winner_ioc",
+          "normalized_name": "winner ioc",
+          "type": "text"
+        },
+        {
+          "name": "winner_name",
+          "normalized_name": "winner name",
+          "type": "text"
+        },
+        {
+          "name": "winner_rank",
+          "normalized_name": "winner rank",
+          "type": "number"
+        },
+        {
+          "name": "winner_rank_points",
+          "normalized_name": "winner rank points",
+          "type": "number"
+        },
+        {
+          "name": "winner_seed",
+          "normalized_name": "winner seed",
+          "type": "number"
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "rankings",
+      "normalized_name": "rankings",
+      "columns": [
+        {
+          "name": "ranking_date",
+          "normalized_name": "ranking date",
+          "type": "time"
+        },
+        {
+          "name": "ranking",
+          "normalized_name": "ranking",
+          "type": "number"
+        },
+        {
+          "name": "player_id",
+          "normalized_name": "player id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "ranking_points",
+          "normalized_name": "ranking points",
+          "type": "number"
+        },
+        {
+          "name": "tours",
+          "normalized_name": "tours",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "wta_1_2": [
+    {
+      "name": "players",
+      "normalized_name": "players",
+      "columns": [
+        {
+          "name": "player_id",
+          "normalized_name": "player id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "text"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "text"
+        },
+        {
+          "name": "hand",
+          "normalized_name": "hand",
+          "type": "text"
+        },
+        {
+          "name": "birth_date",
+          "normalized_name": "birth date",
+          "type": "time"
+        },
+        {
+          "name": "country_code",
+          "normalized_name": "country code",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "matches",
+      "normalized_name": "matches",
+      "columns": [
+        {
+          "name": "best_of",
+          "normalized_name": "best of",
+          "type": "number"
+        },
+        {
+          "name": "draw_size",
+          "normalized_name": "draw size",
+          "type": "number"
+        },
+        {
+          "name": "loser_age",
+          "normalized_name": "loser age",
+          "type": "number"
+        },
+        {
+          "name": "loser_entry",
+          "normalized_name": "loser entry",
+          "type": "text"
+        },
+        {
+          "name": "loser_hand",
+          "normalized_name": "loser hand",
+          "type": "text"
+        },
+        {
+          "name": "loser_ht",
+          "normalized_name": "loser ht",
+          "type": "number"
+        },
+        {
+          "name": "loser_id",
+          "normalized_name": "loser id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "loser_ioc",
+          "normalized_name": "loser ioc",
+          "type": "text"
+        },
+        {
+          "name": "loser_name",
+          "normalized_name": "loser name",
+          "type": "text"
+        },
+        {
+          "name": "loser_rank",
+          "normalized_name": "loser rank",
+          "type": "number"
+        },
+        {
+          "name": "loser_rank_points",
+          "normalized_name": "loser rank points",
+          "type": "number"
+        },
+        {
+          "name": "loser_seed",
+          "normalized_name": "loser seed",
+          "type": "number"
+        },
+        {
+          "name": "match_num",
+          "normalized_name": "match num",
+          "type": "number"
+        },
+        {
+          "name": "minutes",
+          "normalized_name": "minutes",
+          "type": "number"
+        },
+        {
+          "name": "round",
+          "normalized_name": "round",
+          "type": "text"
+        },
+        {
+          "name": "score",
+          "normalized_name": "score",
+          "type": "text"
+        },
+        {
+          "name": "surface",
+          "normalized_name": "surface",
+          "type": "text"
+        },
+        {
+          "name": "tourney_date",
+          "normalized_name": "tourney date",
+          "type": "time"
+        },
+        {
+          "name": "tourney_id",
+          "normalized_name": "tourney id",
+          "type": "text"
+        },
+        {
+          "name": "tourney_level",
+          "normalized_name": "tourney level",
+          "type": "text"
+        },
+        {
+          "name": "tourney_name",
+          "normalized_name": "tourney name",
+          "type": "text"
+        },
+        {
+          "name": "winner_age",
+          "normalized_name": "winner age",
+          "type": "number"
+        },
+        {
+          "name": "winner_entry",
+          "normalized_name": "winner entry",
+          "type": "text"
+        },
+        {
+          "name": "winner_hand",
+          "normalized_name": "winner hand",
+          "type": "text"
+        },
+        {
+          "name": "winner_ht",
+          "normalized_name": "winner ht",
+          "type": "number"
+        },
+        {
+          "name": "winner_id",
+          "normalized_name": "winner id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "winner_ioc",
+          "normalized_name": "winner ioc",
+          "type": "text"
+        },
+        {
+          "name": "winner_name",
+          "normalized_name": "winner name",
+          "type": "text"
+        },
+        {
+          "name": "winner_rank",
+          "normalized_name": "winner rank",
+          "type": "number"
+        },
+        {
+          "name": "winner_rank_points",
+          "normalized_name": "winner rank points",
+          "type": "number"
+        },
+        {
+          "name": "winner_seed",
+          "normalized_name": "winner seed",
+          "type": "number"
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "rankings",
+      "normalized_name": "rankings",
+      "columns": [
+        {
+          "name": "ranking_date",
+          "normalized_name": "ranking date",
+          "type": "time"
+        },
+        {
+          "name": "ranking",
+          "normalized_name": "ranking",
+          "type": "number"
+        },
+        {
+          "name": "player_id",
+          "normalized_name": "player id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "ranking_points",
+          "normalized_name": "ranking points",
+          "type": "number"
+        },
+        {
+          "name": "tours",
+          "normalized_name": "tours",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "wta_1_3": [
+    {
+      "name": "players",
+      "normalized_name": "players",
+      "columns": [
+        {
+          "name": "player_id",
+          "normalized_name": "player id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "first_name",
+          "normalized_name": "first name",
+          "type": "text"
+        },
+        {
+          "name": "last_name",
+          "normalized_name": "last name",
+          "type": "text"
+        },
+        {
+          "name": "hand",
+          "normalized_name": "hand",
+          "type": "text"
+        },
+        {
+          "name": "birth_date",
+          "normalized_name": "birth date",
+          "type": "time"
+        },
+        {
+          "name": "country_code",
+          "normalized_name": "country code",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "matches",
+      "normalized_name": "matches",
+      "columns": [
+        {
+          "name": "best_of",
+          "normalized_name": "best of",
+          "type": "number"
+        },
+        {
+          "name": "draw_size",
+          "normalized_name": "draw size",
+          "type": "number"
+        },
+        {
+          "name": "loser_age",
+          "normalized_name": "loser age",
+          "type": "number"
+        },
+        {
+          "name": "loser_entry",
+          "normalized_name": "loser entry",
+          "type": "text"
+        },
+        {
+          "name": "loser_hand",
+          "normalized_name": "loser hand",
+          "type": "text"
+        },
+        {
+          "name": "loser_ht",
+          "normalized_name": "loser ht",
+          "type": "number"
+        },
+        {
+          "name": "loser_id",
+          "normalized_name": "loser id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "loser_ioc",
+          "normalized_name": "loser ioc",
+          "type": "text"
+        },
+        {
+          "name": "loser_name",
+          "normalized_name": "loser name",
+          "type": "text"
+        },
+        {
+          "name": "loser_rank",
+          "normalized_name": "loser rank",
+          "type": "number"
+        },
+        {
+          "name": "loser_rank_points",
+          "normalized_name": "loser rank points",
+          "type": "number"
+        },
+        {
+          "name": "loser_seed",
+          "normalized_name": "loser seed",
+          "type": "number"
+        },
+        {
+          "name": "match_num",
+          "normalized_name": "match num",
+          "type": "number"
+        },
+        {
+          "name": "minutes",
+          "normalized_name": "minutes",
+          "type": "number"
+        },
+        {
+          "name": "round",
+          "normalized_name": "round",
+          "type": "text"
+        },
+        {
+          "name": "score",
+          "normalized_name": "score",
+          "type": "text"
+        },
+        {
+          "name": "surface",
+          "normalized_name": "surface",
+          "type": "text"
+        },
+        {
+          "name": "tourney_date",
+          "normalized_name": "tourney date",
+          "type": "time"
+        },
+        {
+          "name": "tourney_id",
+          "normalized_name": "tourney id",
+          "type": "text"
+        },
+        {
+          "name": "tourney_level",
+          "normalized_name": "tourney level",
+          "type": "text"
+        },
+        {
+          "name": "tourney_name",
+          "normalized_name": "tourney name",
+          "type": "text"
+        },
+        {
+          "name": "winner_age",
+          "normalized_name": "winner age",
+          "type": "number"
+        },
+        {
+          "name": "winner_entry",
+          "normalized_name": "winner entry",
+          "type": "text"
+        },
+        {
+          "name": "winner_hand",
+          "normalized_name": "winner hand",
+          "type": "text"
+        },
+        {
+          "name": "winner_ht",
+          "normalized_name": "winner ht",
+          "type": "number"
+        },
+        {
+          "name": "winner_id",
+          "normalized_name": "winner id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "winner_ioc",
+          "normalized_name": "winner ioc",
+          "type": "text"
+        },
+        {
+          "name": "winner_name",
+          "normalized_name": "winner name",
+          "type": "text"
+        },
+        {
+          "name": "winner_rank",
+          "normalized_name": "winner rank",
+          "type": "number"
+        },
+        {
+          "name": "winner_rank_points",
+          "normalized_name": "winner rank points",
+          "type": "number"
+        },
+        {
+          "name": "winner_seed",
+          "normalized_name": "winner seed",
+          "type": "number"
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "number"
+        }
+      ]
+    },
+    {
+      "name": "rankings",
+      "normalized_name": "rankings",
+      "columns": [
+        {
+          "name": "ranking_date",
+          "normalized_name": "ranking date",
+          "type": "time"
+        },
+        {
+          "name": "ranking",
+          "normalized_name": "ranking",
+          "type": "number"
+        },
+        {
+          "name": "player_id",
+          "normalized_name": "player id",
+          "type": "number",
+          "foreign_key": {
+            "table": "players",
+            "column": "player_id"
+          }
+        },
+        {
+          "name": "ranking_points",
+          "normalized_name": "ranking points",
+          "type": "number"
+        },
+        {
+          "name": "tours",
+          "normalized_name": "tours",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "car_1_1": [
+    {
+      "name": "continents",
+      "normalized_name": "continents",
+      "columns": [
+        {
+          "name": "contid",
+          "normalized_name": "cont id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "countries",
+      "normalized_name": "countries",
+      "columns": [
+        {
+          "name": "countryid",
+          "normalized_name": "country id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "countryname",
+          "normalized_name": "country name",
+          "type": "text"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "number",
+          "foreign_key": {
+            "table": "continents",
+            "column": "contid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "car_makers",
+      "normalized_name": "car makers",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "maker",
+          "normalized_name": "maker",
+          "type": "text"
+        },
+        {
+          "name": "fullname",
+          "normalized_name": "full name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text",
+          "foreign_key": {
+            "table": "countries",
+            "column": "countryid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "model_list",
+      "normalized_name": "model list",
+      "columns": [
+        {
+          "name": "modelid",
+          "normalized_name": "model id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "maker",
+          "normalized_name": "maker",
+          "type": "number",
+          "foreign_key": {
+            "table": "car_makers",
+            "column": "id"
+          }
+        },
+        {
+          "name": "model",
+          "normalized_name": "model",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "car_names",
+      "normalized_name": "car names",
+      "columns": [
+        {
+          "name": "makeid",
+          "normalized_name": "make id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "model",
+          "normalized_name": "model",
+          "type": "text",
+          "foreign_key": {
+            "table": "model_list",
+            "column": "model"
+          }
+        },
+        {
+          "name": "make",
+          "normalized_name": "make",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "cars_data",
+      "normalized_name": "cars data",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "car_names",
+            "column": "makeid"
+          }
+        },
+        {
+          "name": "mpg",
+          "normalized_name": "mpg",
+          "type": "text"
+        },
+        {
+          "name": "cylinders",
+          "normalized_name": "cylinders",
+          "type": "number"
+        },
+        {
+          "name": "edispl",
+          "normalized_name": "edispl",
+          "type": "number"
+        },
+        {
+          "name": "horsepower",
+          "normalized_name": "horsepower",
+          "type": "text"
+        },
+        {
+          "name": "weight",
+          "normalized_name": "weight",
+          "type": "number"
+        },
+        {
+          "name": "accelerate",
+          "normalized_name": "accelerate",
+          "type": "number"
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "car_1_2": [
+    {
+      "name": "continents",
+      "normalized_name": "continents",
+      "columns": [
+        {
+          "name": "contid",
+          "normalized_name": "cont id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "countries",
+      "normalized_name": "countries",
+      "columns": [
+        {
+          "name": "countryid",
+          "normalized_name": "country id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "countryname",
+          "normalized_name": "country name",
+          "type": "text"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "number",
+          "foreign_key": {
+            "table": "continents",
+            "column": "contid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "car_makers",
+      "normalized_name": "car makers",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "maker",
+          "normalized_name": "maker",
+          "type": "text"
+        },
+        {
+          "name": "fullname",
+          "normalized_name": "full name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text",
+          "foreign_key": {
+            "table": "countries",
+            "column": "countryid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "model_list",
+      "normalized_name": "model list",
+      "columns": [
+        {
+          "name": "modelid",
+          "normalized_name": "model id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "maker",
+          "normalized_name": "maker",
+          "type": "number",
+          "foreign_key": {
+            "table": "car_makers",
+            "column": "id"
+          }
+        },
+        {
+          "name": "model",
+          "normalized_name": "model",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "car_names",
+      "normalized_name": "car names",
+      "columns": [
+        {
+          "name": "makeid",
+          "normalized_name": "make id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "model",
+          "normalized_name": "model",
+          "type": "text",
+          "foreign_key": {
+            "table": "model_list",
+            "column": "model"
+          }
+        },
+        {
+          "name": "make",
+          "normalized_name": "make",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "cars_data",
+      "normalized_name": "cars data",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "car_names",
+            "column": "makeid"
+          }
+        },
+        {
+          "name": "mpg",
+          "normalized_name": "mpg",
+          "type": "text"
+        },
+        {
+          "name": "cylinders",
+          "normalized_name": "cylinders",
+          "type": "number"
+        },
+        {
+          "name": "edispl",
+          "normalized_name": "edispl",
+          "type": "number"
+        },
+        {
+          "name": "horsepower",
+          "normalized_name": "horsepower",
+          "type": "text"
+        },
+        {
+          "name": "weight",
+          "normalized_name": "weight",
+          "type": "number"
+        },
+        {
+          "name": "accelerate",
+          "normalized_name": "accelerate",
+          "type": "number"
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "car_1_3": [
+    {
+      "name": "continents",
+      "normalized_name": "continents",
+      "columns": [
+        {
+          "name": "contid",
+          "normalized_name": "cont id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "countries",
+      "normalized_name": "countries",
+      "columns": [
+        {
+          "name": "countryid",
+          "normalized_name": "country id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "countryname",
+          "normalized_name": "country name",
+          "type": "text"
+        },
+        {
+          "name": "continent",
+          "normalized_name": "continent",
+          "type": "number",
+          "foreign_key": {
+            "table": "continents",
+            "column": "contid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "car_makers",
+      "normalized_name": "car makers",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "maker",
+          "normalized_name": "maker",
+          "type": "text"
+        },
+        {
+          "name": "fullname",
+          "normalized_name": "full name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text",
+          "foreign_key": {
+            "table": "countries",
+            "column": "countryid"
+          }
+        }
+      ]
+    },
+    {
+      "name": "model_list",
+      "normalized_name": "model list",
+      "columns": [
+        {
+          "name": "modelid",
+          "normalized_name": "model id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "maker",
+          "normalized_name": "maker",
+          "type": "number",
+          "foreign_key": {
+            "table": "car_makers",
+            "column": "id"
+          }
+        },
+        {
+          "name": "model",
+          "normalized_name": "model",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "car_names",
+      "normalized_name": "car names",
+      "columns": [
+        {
+          "name": "makeid",
+          "normalized_name": "make id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "model",
+          "normalized_name": "model",
+          "type": "text",
+          "foreign_key": {
+            "table": "model_list",
+            "column": "model"
+          }
+        },
+        {
+          "name": "make",
+          "normalized_name": "make",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "cars_data",
+      "normalized_name": "cars data",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true,
+          "foreign_key": {
+            "table": "car_names",
+            "column": "makeid"
+          }
+        },
+        {
+          "name": "mpg",
+          "normalized_name": "mpg",
+          "type": "text"
+        },
+        {
+          "name": "cylinders",
+          "normalized_name": "cylinders",
+          "type": "number"
+        },
+        {
+          "name": "edispl",
+          "normalized_name": "edispl",
+          "type": "number"
+        },
+        {
+          "name": "horsepower",
+          "normalized_name": "horsepower",
+          "type": "text"
+        },
+        {
+          "name": "weight",
+          "normalized_name": "weight",
+          "type": "number"
+        },
+        {
+          "name": "accelerate",
+          "normalized_name": "accelerate",
+          "type": "number"
+        },
+        {
+          "name": "year",
+          "normalized_name": "year",
+          "type": "number"
+        }
+      ]
+    }
+  ],
+  "tvshow_1": [
+    {
+      "name": "tv_channel",
+      "normalized_name": "tv channel",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "series_name",
+          "normalized_name": "series name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        },
+        {
+          "name": "language",
+          "normalized_name": "language",
+          "type": "text"
+        },
+        {
+          "name": "content",
+          "normalized_name": "content",
+          "type": "text"
+        },
+        {
+          "name": "pixel_aspect_ratio_par",
+          "normalized_name": "pixel aspect ratio par",
+          "type": "text"
+        },
+        {
+          "name": "hight_definition_tv",
+          "normalized_name": "hight definition tv",
+          "type": "text"
+        },
+        {
+          "name": "pay_per_view_ppv",
+          "normalized_name": "pay per view ppv",
+          "type": "text"
+        },
+        {
+          "name": "package_option",
+          "normalized_name": "package option",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "tv_series",
+      "normalized_name": "tv series",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "episode",
+          "normalized_name": "episode",
+          "type": "text"
+        },
+        {
+          "name": "air_date",
+          "normalized_name": "air date",
+          "type": "text"
+        },
+        {
+          "name": "rating",
+          "normalized_name": "rating",
+          "type": "text"
+        },
+        {
+          "name": "share",
+          "normalized_name": "share",
+          "type": "number"
+        },
+        {
+          "name": "18_49_rating_share",
+          "normalized_name": "18 49 rating share",
+          "type": "text"
+        },
+        {
+          "name": "viewers_m",
+          "normalized_name": "viewers m",
+          "type": "text"
+        },
+        {
+          "name": "weekly_rank",
+          "normalized_name": "weekly rank",
+          "type": "number"
+        },
+        {
+          "name": "channel",
+          "normalized_name": "channel",
+          "type": "text",
+          "foreign_key": {
+            "table": "tv_channel",
+            "column": "id"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cartoon",
+      "normalized_name": "cartoon",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "title",
+          "normalized_name": "title",
+          "type": "text"
+        },
+        {
+          "name": "directed_by",
+          "normalized_name": "directed by",
+          "type": "text"
+        },
+        {
+          "name": "written_by",
+          "normalized_name": "written by",
+          "type": "text"
+        },
+        {
+          "name": "original_air_date",
+          "normalized_name": "original air date",
+          "type": "text"
+        },
+        {
+          "name": "production_code",
+          "normalized_name": "production code",
+          "type": "number"
+        },
+        {
+          "name": "channel",
+          "normalized_name": "channel",
+          "type": "text",
+          "foreign_key": {
+            "table": "tv_channel",
+            "column": "id"
+          }
+        }
+      ]
+    }
+  ],
+  "tvshow_2": [
+    {
+      "name": "tv_channel",
+      "normalized_name": "tv channel",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "series_name",
+          "normalized_name": "series name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        },
+        {
+          "name": "language",
+          "normalized_name": "language",
+          "type": "text"
+        },
+        {
+          "name": "content",
+          "normalized_name": "content",
+          "type": "text"
+        },
+        {
+          "name": "pixel_aspect_ratio_par",
+          "normalized_name": "pixel aspect ratio par",
+          "type": "text"
+        },
+        {
+          "name": "hight_definition_tv",
+          "normalized_name": "hight definition tv",
+          "type": "text"
+        },
+        {
+          "name": "pay_per_view_ppv",
+          "normalized_name": "pay per view ppv",
+          "type": "text"
+        },
+        {
+          "name": "package_option",
+          "normalized_name": "package option",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "tv_series",
+      "normalized_name": "tv series",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "episode",
+          "normalized_name": "episode",
+          "type": "text"
+        },
+        {
+          "name": "air_date",
+          "normalized_name": "air date",
+          "type": "text"
+        },
+        {
+          "name": "rating",
+          "normalized_name": "rating",
+          "type": "text"
+        },
+        {
+          "name": "share",
+          "normalized_name": "share",
+          "type": "number"
+        },
+        {
+          "name": "18_49_rating_share",
+          "normalized_name": "18 49 rating share",
+          "type": "text"
+        },
+        {
+          "name": "viewers_m",
+          "normalized_name": "viewers m",
+          "type": "text"
+        },
+        {
+          "name": "weekly_rank",
+          "normalized_name": "weekly rank",
+          "type": "number"
+        },
+        {
+          "name": "channel",
+          "normalized_name": "channel",
+          "type": "text",
+          "foreign_key": {
+            "table": "tv_channel",
+            "column": "id"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cartoon",
+      "normalized_name": "cartoon",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "title",
+          "normalized_name": "title",
+          "type": "text"
+        },
+        {
+          "name": "directed_by",
+          "normalized_name": "directed by",
+          "type": "text"
+        },
+        {
+          "name": "written_by",
+          "normalized_name": "written by",
+          "type": "text"
+        },
+        {
+          "name": "original_air_date",
+          "normalized_name": "original air date",
+          "type": "text"
+        },
+        {
+          "name": "production_code",
+          "normalized_name": "production code",
+          "type": "number"
+        },
+        {
+          "name": "channel",
+          "normalized_name": "channel",
+          "type": "text",
+          "foreign_key": {
+            "table": "tv_channel",
+            "column": "id"
+          }
+        }
+      ]
+    }
+  ],
+  "tvshow_3": [
+    {
+      "name": "tv_channel",
+      "normalized_name": "tv channel",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "text",
+          "primary_key": true
+        },
+        {
+          "name": "series_name",
+          "normalized_name": "series name",
+          "type": "text"
+        },
+        {
+          "name": "country",
+          "normalized_name": "country",
+          "type": "text"
+        },
+        {
+          "name": "language",
+          "normalized_name": "language",
+          "type": "text"
+        },
+        {
+          "name": "content",
+          "normalized_name": "content",
+          "type": "text"
+        },
+        {
+          "name": "pixel_aspect_ratio_par",
+          "normalized_name": "pixel aspect ratio par",
+          "type": "text"
+        },
+        {
+          "name": "hight_definition_tv",
+          "normalized_name": "hight definition tv",
+          "type": "text"
+        },
+        {
+          "name": "pay_per_view_ppv",
+          "normalized_name": "pay per view ppv",
+          "type": "text"
+        },
+        {
+          "name": "package_option",
+          "normalized_name": "package option",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "tv_series",
+      "normalized_name": "tv series",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "episode",
+          "normalized_name": "episode",
+          "type": "text"
+        },
+        {
+          "name": "air_date",
+          "normalized_name": "air date",
+          "type": "text"
+        },
+        {
+          "name": "rating",
+          "normalized_name": "rating",
+          "type": "text"
+        },
+        {
+          "name": "share",
+          "normalized_name": "share",
+          "type": "number"
+        },
+        {
+          "name": "18_49_rating_share",
+          "normalized_name": "18 49 rating share",
+          "type": "text"
+        },
+        {
+          "name": "viewers_m",
+          "normalized_name": "viewers m",
+          "type": "text"
+        },
+        {
+          "name": "weekly_rank",
+          "normalized_name": "weekly rank",
+          "type": "number"
+        },
+        {
+          "name": "channel",
+          "normalized_name": "channel",
+          "type": "text",
+          "foreign_key": {
+            "table": "tv_channel",
+            "column": "id"
+          }
+        }
+      ]
+    },
+    {
+      "name": "cartoon",
+      "normalized_name": "cartoon",
+      "columns": [
+        {
+          "name": "id",
+          "normalized_name": "id",
+          "type": "number",
+          "primary_key": true
+        },
+        {
+          "name": "title",
+          "normalized_name": "title",
+          "type": "text"
+        },
+        {
+          "name": "directed_by",
+          "normalized_name": "directed by",
+          "type": "text"
+        },
+        {
+          "name": "written_by",
+          "normalized_name": "written by",
+          "type": "text"
+        },
+        {
+          "name": "original_air_date",
+          "normalized_name": "original air date",
+          "type": "text"
+        },
+        {
+          "name": "production_code",
+          "normalized_name": "production code",
+          "type": "number"
+        },
+        {
+          "name": "channel",
+          "normalized_name": "channel",
+          "type": "text",
+          "foreign_key": {
+            "table": "tv_channel",
+            "column": "id"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "questions": 100000,
+  "distinct_schema_prompts": 69554,
+  "distinct_synthetic_questions": 61775,
+  "db_samples": {
+    "nova": 33244,
+    "dw": 33443,
+    "neutron": 33313
+  },
+  "covered_tables": 381,
+  "total_tables": 381,
+  "sha256": "7f16c1df947f8fe0e9b50d089306c6bcd1d17e039502e6e9cac840c0577cc6d4",
+  "last_session_seconds": 1650.6779858999944
+}

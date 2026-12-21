@@ -1,0 +1,1637 @@
+[
+  {
+    "question_id": 0,
+    "db_id": "bike_1_3",
+    "question": "Once the government's four planned new stations are built in California's third-largest city by population, how many stations will the city have altogether?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "wine_1_1",
+      "world_1_3",
+      "bike_1_2",
+      "soccer_1_1",
+      "formula_1_3",
+      "world_1_1",
+      "wine_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "bike_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wine_1_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 1,
+    "db_id": "bike_1_3",
+    "question": "Add four stations to the current count for the city ranked third by population in California. What is the new total?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "formula_1_1",
+      "world_1_3",
+      "wine_1_2",
+      "bike_1_1",
+      "soccer_1_3",
+      "formula_1_2",
+      "world_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_2",
+        "tables": []
+      },
+      {
+        "database": "bike_1_1",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 2,
+    "db_id": "bike_1_1",
+    "question": "In the California city known as the City by the Bay, what share of all stations have over 25 docks, expressed as a percentage?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "formula_1_1",
+      "world_1_3",
+      "soccer_1_2",
+      "bike_1_1",
+      "wine_1_3",
+      "formula_1_2",
+      "world_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "bike_1_1",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 3,
+    "db_id": "bike_1_1",
+    "question": "Express the number of stations with more than 25 docks as a percentage of all stations in the California city nicknamed the City by the Bay.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "world_1_2",
+      "world_1_1",
+      "bike_1_3",
+      "formula_1_2",
+      "wine_1_1",
+      "soccer_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "bike_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 4,
+    "db_id": "customers_and_products_contacts_3",
+    "question": "Suppose each product sold under the Gucci label costs 600 per unit. What is the total amount Sterling has spent to date?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "world_1_2",
+      "formula_1_1",
+      "world_1_3",
+      "wine_1_1",
+      "formula_1_2",
+      "soccer_1_3",
+      "bike_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "bike_1_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 5,
+    "db_id": "customers_and_products_contacts_3",
+    "question": "How much has Sterling spent in total up to now if every item from Gucci is priced at 600 per unit?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "world_1_1",
+      "world_1_2",
+      "wine_1_3",
+      "formula_1_2",
+      "soccer_1_1",
+      "bike_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      },
+      {
+        "database": "bike_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 6,
+    "db_id": "customers_and_products_contacts_2",
+    "question": "For products made by the company behind the iPhone, what are the maximum price, the minimum price, and the price variance?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "world_1_1",
+      "formula_1_2",
+      "wine_1_3",
+      "bike_1_2",
+      "formula_1_3",
+      "soccer_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      },
+      {
+        "database": "bike_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 7,
+    "db_id": "customers_and_products_contacts_2",
+    "question": "Restrict the results to the product range of the company that makes the iPhone and report the two price extremes and the variance in prices.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "world_1_1",
+      "formula_1_2",
+      "world_1_3",
+      "wine_1_1",
+      "bike_1_2",
+      "formula_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "bike_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 8,
+    "db_id": "formula_1_1",
+    "question": "Among drivers qualifying for the 2009 Formula One race in Australia, take the highest-ranked driver and find their mean lap time across all three sessions.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "formula_1_1",
+      "formula_1_2",
+      "world_1_3",
+      "world_1_2",
+      "bike_1_3",
+      "wine_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "bike_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "wine_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 9,
+    "db_id": "formula_1_1",
+    "question": "For the driver ranked first in qualifying for Australia's 2009 Formula One race, how long was their average lap across the three qualifying sessions?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "formula_1_1",
+      "formula_1_2",
+      "world_1_3",
+      "world_1_2",
+      "bike_1_3",
+      "wine_1_1",
+      "soccer_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "bike_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 10,
+    "db_id": "formula_1_1",
+    "question": "If the best-ranked driver in qualifying for the 2009 Formula One race in Australia had set a first-session time of 1:26.026, what would that driver's mean lap time be across the three sessions?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "formula_1_1",
+      "formula_1_2",
+      "world_1_3",
+      "world_1_2",
+      "formula_1_3",
+      "world_1_1",
+      "bike_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "bike_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 11,
+    "db_id": "formula_1_1",
+    "question": "Treat 1:26.026 as the opening qualifying lap time of the top-ranked driver for Australia's 2009 Formula One race. What is that driver's average time over the three rounds?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "formula_1_1",
+      "world_1_2",
+      "formula_1_3",
+      "world_1_1",
+      "formula_1_2",
+      "wine_1_3",
+      "bike_1_1",
+      "soccer_1_2",
+      "world_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      },
+      {
+        "database": "bike_1_1",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 12,
+    "db_id": "formula_1_3",
+    "question": "In the opening qualifying round of the 2006 Formula One race in Britain, who set the quickest lap and who set the slowest? Give both drivers' first and last names and the difference in their lap times.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "formula_1_1",
+      "formula_1_2",
+      "world_1_1",
+      "formula_1_3",
+      "bike_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "bike_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "bike_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 13,
+    "db_id": "formula_1_3",
+    "question": "Identify the quickest and slowest drivers at Britain's 2006 Formula One race by first and last name, and report the gap between their lap times.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "formula_1_1",
+      "customers_and_products_contacts_2",
+      "formula_1_2",
+      "formula_1_3",
+      "world_1_1",
+      "bike_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "bike_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 14,
+    "db_id": "formula_1_2",
+    "question": "Among drivers with Cristiano Ronaldo's nationality, how many times as many took part in the 2006 Formula One race in the US as did not participate?",
+    "DB_result": "formula_1_1",
+    "candidate_DBs": [
+      "formula_1_1",
+      "formula_1_2",
+      "soccer_1_3",
+      "world_1_1",
+      "wine_1_2",
+      "formula_1_3",
+      "soccer_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wine_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 15,
+    "db_id": "formula_1_2",
+    "question": "For professional drivers of the same nationality as Cristiano Ronaldo, what is the ratio of those who participated in the 2006 Formula One race held in the US to those who did not?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "formula_1_1",
+      "soccer_1_2",
+      "formula_1_3",
+      "world_1_1",
+      "wine_1_2",
+      "soccer_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wine_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 16,
+    "db_id": "soccer_1_1",
+    "question": "For players whose attack rating falls in the middle category, what is the maximum physical-strength score divided by the minimum?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "soccer_1_1",
+      "formula_1_2",
+      "world_1_3",
+      "wine_1_3",
+      "bike_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      },
+      {
+        "database": "bike_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 17,
+    "db_id": "soccer_1_1",
+    "question": "Among players in the midrange attack-rating category, divide the highest physical-strength score by the lowest. What ratio do you get?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_1",
+      "soccer_1_2",
+      "formula_1_3",
+      "wine_1_2",
+      "bike_1_3",
+      "formula_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "wine_1_2",
+        "tables": []
+      },
+      {
+        "database": "bike_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 18,
+    "db_id": "world_1_2",
+    "question": "Suppose the current GNP rises by 1,000,000 in every country in the region that includes Australia, New Zealand, and Fiji. Among countries that gained independence after 1979, which country then has the greatest GNP growth rate?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_1",
+      "world_1_2",
+      "formula_1_2",
+      "wine_1_3",
+      "soccer_1_3",
+      "bike_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "bike_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 19,
+    "db_id": "world_1_2",
+    "question": "Add 1,000,000 to the current gross national product of every country in the region containing Australia, New Zealand, and Fiji. Which country that gained independence after 1979 has the largest GNP growth rate under that assumption?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "formula_1_1",
+      "world_1_3",
+      "wine_1_3",
+      "soccer_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 20,
+    "db_id": "world_1_2",
+    "question": "Suppose the previous GNP increases by 9,999.0 in each country on the continent containing Brazil, Argentina, and Peru. Of the countries where Arabic is not official, which would then have the highest GNP growth rate?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "world_1_1",
+      "formula_1_3",
+      "soccer_1_2",
+      "wine_1_1",
+      "world_1_3",
+      "formula_1_2",
+      "soccer_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 21,
+    "db_id": "world_1_2",
+    "question": "Raise the past gross national product of all countries on the continent that includes Brazil, Argentina, and Peru by 9,999.0. Which country whose official language is other than Arabic would have the greatest GNP growth rate?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_1",
+      "world_1_2",
+      "formula_1_3",
+      "soccer_1_2",
+      "wine_1_1",
+      "world_1_3",
+      "bike_1_2",
+      "formula_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "bike_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 22,
+    "db_id": "world_1_2",
+    "question": "For every country on the continent containing China, India, and Japan, report its name and its earlier and current GNP. Project its future GNP at the same growth rate.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "world_1_1",
+      "formula_1_3",
+      "soccer_1_1",
+      "wine_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 23,
+    "db_id": "world_1_2",
+    "question": "For each country on the continent that includes China, India, and Japan, give its name, previous gross national product, and current gross national product. Estimate the future figure assuming its growth rate stays constant.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "world_1_1",
+      "formula_1_2",
+      "soccer_1_3",
+      "wine_1_1",
+      "world_1_3",
+      "bike_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "bike_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 24,
+    "db_id": "world_1_2",
+    "question": "Suppose a country whose main language is Chinese has a current GNP of 1,000,000.0. For every country on the continent containing China, India, and Japan, give its name, past and current GNP, and an estimate of its future GNP at an unchanged growth rate.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "world_1_1",
+      "formula_1_2",
+      "world_1_3",
+      "formula_1_1",
+      "soccer_1_3",
+      "wine_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_3",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 25,
+    "db_id": "world_1_2",
+    "question": "Assume the country with Chinese as its primary language now has a GNP of 1,000,000.0. For each country on the continent that includes China, India, and Japan, report its name and previous and current GNP, and forecast its future GNP at the same growth rate.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "customers_and_products_contacts_3",
+      "world_1_2",
+      "formula_1_1",
+      "formula_1_3",
+      "soccer_1_1",
+      "wine_1_3"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 26,
+    "db_id": "world_1_1",
+    "question": "Given 0.4% annual population growth in the United Kingdom and a population of 103,000 for countries on the continent containing France, Germany, and Poland with life expectancy above 75, what is the United Kingdom's population after one year?",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_2",
+      "world_1_1",
+      "formula_1_3",
+      "formula_1_1",
+      "wine_1_3",
+      "soccer_1_2"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "formula_1_1",
+        "tables": []
+      },
+      {
+        "database": "wine_1_3",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      }
+    ]
+  },
+  {
+    "question_id": 27,
+    "db_id": "world_1_1",
+    "question": "Project the United Kingdom's population one year ahead at 0.4% annual growth, assuming each country on the continent that includes France, Germany, and Poland with life expectancy above 75 has 103,000 inhabitants.",
+    "DB_result": "customers_and_products_contacts_1",
+    "candidate_DBs": [
+      "customers_and_products_contacts_1",
+      "customers_and_products_contacts_2",
+      "world_1_1",
+      "world_1_2",
+      "soccer_1_3",
+      "formula_1_2",
+      "wine_1_1"
+    ],
+    "candidate_schemas": [
+      {
+        "database": "customers_and_products_contacts_1",
+        "tables": []
+      },
+      {
+        "database": "customers_and_products_contacts_2",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "world_1_1",
+        "tables": []
+      },
+      {
+        "database": "formula_1_2",
+        "tables": []
+      },
+      {
+        "database": "soccer_1_3",
+        "tables": []
+      },
+      {
+        "database": "wine_1_1",
+        "tables": []
+      },
+      {
+        "database": "world_1_2",
+        "tables": []
+      }
+    ]
+  }
+]

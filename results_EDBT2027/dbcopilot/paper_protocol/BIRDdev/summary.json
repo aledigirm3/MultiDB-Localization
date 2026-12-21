@@ -1,0 +1,22 @@
+{
+  "dataset": "BIRDdev",
+  "checkpoint_sha256": "527c4a983cf1ea2aa1db8f5112e98d925a530e5e1224bfb9cb8151880595a7ab",
+  "workloads": {
+    "original": {
+      "questions": 1534,
+      "correct": 1476,
+      "db_recall_at_1": 0.9621903520208605,
+      "top5_correct": 1529,
+      "db_recall_at_5": 0.9967405475880052,
+      "queries_with_five_candidates": 22,
+      "invalid_database_predictions": 0,
+      "invalid_schema_sequences": 2
+    }
+  },
+  "hybrid_original_reference": {
+    "status": "aligned",
+    "correct": 1514,
+    "db_recall_at_1": 0.9869621903520208,
+    "sha256": "84eec16367fee73c929186b9f064e5a79faa52589ef1ede6db4cef8d1ece69c3"
+  }
+}
