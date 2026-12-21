@@ -1,0 +1,36 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_bytes": 34278871040,
+    "model": "BAAI/bge-large-en-v1.5",
+    "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+  },
+  "inputs": {
+    "SPIDERdev1.0": {
+      "datasets\\SPIDERdev1.0\\dev.json": "7770d539e4093291a9e7dc383deeb6c09410be566b5542c044b65a291c28eb0e",
+      "datasets\\SPIDERdev1.0\\doc.json": "881f4698a24ac94212c08026e1ee5ecedb7eb91a1bcacd436ff0c4a6b05c60ff",
+      "src\\DB_retrieval\\DB_descriptions\\SPIDERdev1_DB_descriptions.json": "6e24517f9ccc2747ea439b354f4c9016c53ed3facf1ea46a28f1a6207424a2c9",
+      "results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\SPIDERdev1_DB_extractor.json": "3dfe2461cc7937f40018a2c471e11a7d543dc0a1cd18f263a24dc9e00efb9141"
+    },
+    "BIRDdev": {
+      "datasets\\BIRDdev\\dev.json": "507a3aef3ca16fc7a54a0f99fe03f35f7990439932916e84756a398303786032",
+      "datasets\\BIRDdev\\doc.json": "39cf42f67ea9ff85138864be6cf17b2c1aea48e3f6633bbd51f8d9cb5e24f98b",
+      "src\\DB_retrieval\\DB_descriptions\\BIRDdev_DB_descriptions.json": "ea101e518d186ffed39dbc23e4cd6f70fe11b9491f77a49f43a48e19f635f685",
+      "results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\BIRDdev_DB_extractor.json": "84eec16367fee73c929186b9f064e5a79faa52589ef1ede6db4cef8d1ece69c3"
+    },
+    "SPIDERtrain-ambiguous": {
+      "datasets\\SPIDERtrain-ambiguous\\dev.json": "5b1dffac776fd03bcc0abc3179bb0c46887f480e94b67e5617f9b609e0994bb4",
+      "datasets\\SPIDERtrain-ambiguous\\doc.json": "a5de57adbcb707b1f5a9d89981f8ee226ef09a728e9fae166e76339de7c4ae89",
+      "src\\DB_retrieval\\DB_descriptions\\SPIDERtrain_DB_descriptions_ambiguous.json": "25a6a694b75361b0e4697cdbb99ea975cd8898e8d7fdc9c993a931050e4ec55b",
+      "results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\SPIDERtrain_DB_extractor_ambiguous.json": "e4a0b23291c5a50934cff3eaa01ab8f3e53d93278f923d0aac575ebf1431cf4f"
+    }
+  },
+  "llm_journal_sha256": "f5fc06cf3c637830ca2009c66361cd7fdd03119b61e97c48fca1065152261a86",
+  "previous_hybrid_sha256": "799c835384e9c0f5aa7ae1bff55a433003f27d4e0b853d2d5cf5a819e6410add"
+}

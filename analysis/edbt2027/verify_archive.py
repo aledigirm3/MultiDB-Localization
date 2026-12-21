@@ -124,9 +124,33 @@ def verify_sensitivity():
     print("Verified archived sensitivity weight grids from their cached channel scores.")
 
 
+def verify_optimized_efficiency():
+    efficiency = ARCHIVE / "efficiency"
+    directory = efficiency / "optimized_followup"
+    original = efficiency / "initial" / "spidertrain_retrieval_2026-11-27"
+    for size in (20, 50, 100, 140):
+        measured = read_json(directory / "curve" / f"catalog_{size}.json")
+        expected = [r["predicted_db_id"] for r in read_json(original / f"catalog_{size}.json")["predictions"]]
+        rows = measured["observations"]
+        require(len(expected) == 128 and len(rows) == 384 and len({(r["repeat"], r["position"]) for r in rows}) == 384,
+                f"Incorrect optimized curve workload: {size}")
+        require(all(r["prediction"] == expected[r["position"]] for r in rows), f"Optimized curve predictions differ: {size}")
+    original_pairs = {(r["catalog"], r["row"]): r for r in read_csv(efficiency / "priority2" / "catalog_hybrid_requests.csv")}
+    llm_calls = {(r["catalog"], str(r["row"])): r for r in read_jsonl(efficiency / "priority2" / "catalog_llm_requests.jsonl")}
+    paired = read_csv(directory / "paired" / "requests.csv")
+    require(len(paired) == 450 and len({(r["catalog"], r["row"], r["repeat"]) for r in paired}) == 450,
+            "Incorrect optimized paired workload")
+    for row in paired:
+        key = row["catalog"], row["row"]
+        require(row["prediction"] == original_pairs[key]["prediction"] and row["llm_prediction"] == llm_calls[key]["prediction"]
+                and float(row["llm_latency_s"]) == llm_calls[key]["latency_s"], f"Paired comparison differs: {key}")
+    print("Verified optimized scalability and LLM comparison on 662 distinct catalog-question pairs.")
+
+
 if __name__ == "__main__":
     verify_hashes()
     verify_sqale()
     verify_paraphrases()
     verify_sql()
     verify_sensitivity()
+    verify_optimized_efficiency()

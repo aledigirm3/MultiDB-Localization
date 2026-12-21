@@ -484,6 +484,15 @@ python -B analysis/edbt2027/hybrid_optimization_comparison.py --output-dir resul
 The [optimization report](../../results_EDBT2027/sqale/optimization/report.md)
 includes the agreement with the archived predictions for all eleven catalogs.
 
+For the final optimized 20–140 database curve and the paired catalog-wide LLM
+comparison, use the same archived workloads and LLM requests:
+
+```powershell
+python -B analysis/edbt2027/optimized_efficiency.py --output-dir results/edbt2027/optimized_efficiency_followup_replay --repeats 3
+```
+
+See the [follow-up report](../../results_EDBT2027/efficiency/optimized_followup/report.md).
+
 ### Downstream SQL generation
 
 See [the downstream protocol](downstream/README.md) and its

@@ -1,0 +1,10 @@
+{
+  "curve_distinct_catalog_question_pairs": 512,
+  "curve_latency_observations": 1536,
+  "curve_prediction_agreement": 512,
+  "paired_distinct_catalog_question_pairs": 150,
+  "paired_latency_observations": 450,
+  "paired_prediction_agreement": 150,
+  "llm_archived_requests_reused": 150,
+  "new_llm_requests": 0
+}

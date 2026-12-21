@@ -1012,6 +1012,46 @@
       "bytes": 33419,
       "sha256": "4759d64fe56491e68c3e8bbe03dbd927705aeffe8e3b13465ebfed449ff9ff79"
     },
+    "efficiency/optimized_followup/curve/catalog_100.json": {
+      "bytes": 88665,
+      "sha256": "61e9b05e153d7801520631dc568694b334ab67bf84122bbd097d2f2719027890"
+    },
+    "efficiency/optimized_followup/curve/catalog_140.json": {
+      "bytes": 89395,
+      "sha256": "713956b802d232a0212ffaaae3a3f8355cd5ee9555e3f5af0c58d815140213fa"
+    },
+    "efficiency/optimized_followup/curve/catalog_20.json": {
+      "bytes": 87163,
+      "sha256": "e532023e62d3b10a4d038ddb6459a3462c57515bf53a3c498fa57bfae3229d7a"
+    },
+    "efficiency/optimized_followup/curve/catalog_50.json": {
+      "bytes": 87784,
+      "sha256": "0683feeaa7e1fb368350f3ea354d387e9a5f8a30adcc79a00f332d1ef2de4ad8"
+    },
+    "efficiency/optimized_followup/curve/summary.csv": {
+      "bytes": 1001,
+      "sha256": "402d75b9a354e936c2c338514c6f13dd7dcfd75294f6f2aed18ddfa81c870a3e"
+    },
+    "efficiency/optimized_followup/paired/manifest.json": {
+      "bytes": 2324,
+      "sha256": "74235a5eb136917ed86fbccf560ccada4e152b8ce2c458edbb9684d099b66b2a"
+    },
+    "efficiency/optimized_followup/paired/requests.csv": {
+      "bytes": 57044,
+      "sha256": "4581cbbc0b035f38eb8581b1c05e17a7ea76e45a07565b161d0c5c1a3dfa5530"
+    },
+    "efficiency/optimized_followup/paired/summary.csv": {
+      "bytes": 625,
+      "sha256": "f61c1d160ca1a2c6c2b7e38dadcb0f3d96feb78d900b280ddcbcbc9bb36bbc56"
+    },
+    "efficiency/optimized_followup/report.md": {
+      "bytes": 3248,
+      "sha256": "e80dd91187c3d932e1b955acc3c14e819f1cdb6cc0d99388d3ce391d74b4f79e"
+    },
+    "efficiency/optimized_followup/verification.json": {
+      "bytes": 325,
+      "sha256": "5e42aeefb303a8e08a103d7a3262e6af6d3ca705282ae3ebfc4b1aa5b882a341"
+    },
     "efficiency/priority2/catalog_hybrid_requests.csv": {
       "bytes": 13346,
       "sha256": "799c835384e9c0f5aa7ae1bff55a433003f27d4e0b853d2d5cf5a819e6410add"
@@ -1477,12 +1517,12 @@
       "sha256": "7870ab46ca83f900075d0ae39575bc394340fcdb73e3a398178d2f1b006f0a11"
     },
     "priority2_report.md": {
-      "bytes": 12381,
-      "sha256": "c155831fc1b1e0891ce98bb2d5ef67a061b1e2128abba1cd10e204421610a303"
+      "bytes": 12639,
+      "sha256": "b482c6a33804df61f0d230bd58bd9d4b95a38edab9040721a64679aedab2ec3a"
     },
     "README.md": {
-      "bytes": 6487,
-      "sha256": "8f25fc1624a26446313ed7fe6e25d1faf8b5d7551cc66ed443996d8af6bd09aa"
+      "bytes": 6553,
+      "sha256": "3da799f2c9dace0e4a81eeb5d4e94a032a9962a398606bd8027be18de17e3512"
     },
     "sensitivity/birdtrain_validation/dataset/ambiguity_metadata.json": {
       "bytes": 408989,

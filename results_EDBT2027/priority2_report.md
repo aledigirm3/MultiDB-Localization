@@ -22,6 +22,8 @@ Il run storico include il caricamento, la preparazione e l’intero workload. Il
 
 ### Latenza del baseline LLM sull’intero catalogo
 
+**Aggiornamento:** le misure sotto usano Hybrid-DB originale. Il [nuovo confronto ottimizzato](efficiency/optimized_followup/report.md) usa gli stessi input e le stesse richieste LLM ed è il risultato finale da riportare insieme alla nuova curva 20–140.
+
 Per ciascuno dei tre cataloghi abbiamo misurato Hybrid-DB su RTX 3080 e GPT-OSS-120B su Bedrock Francoforte sulle stesse 50 domande. Il baseline riceve il catalogo intero a ogni richiesta. Le misure usano una domanda per volta e includono il tempo dalla domanda al DB ID. L’indice Hybrid-DB è già pronto. Le 150 predizioni Hybrid-DB coincidono con l’archivio.
 
 | Catalogo | DB / tabelle | Domande | Token input mediani LLM | Hybrid-DB mediana / p95 | LLM mediana / p95 | DB corretto Hybrid-DB / LLM |

@@ -6,7 +6,7 @@ paper results remain in their original `results_*` directories.
 
 | Study | Archived evidence |
 | --- | --- |
-| Retrieval latency and preparation costs | [Initial Hybrid-DB and Iterative-JAR runs](efficiency/initial/), [catalog-wide LLM comparison and database-description estimates](efficiency/priority2/), [table-description costs](efficiency/table_descriptions/report.md) |
+| Retrieval latency and preparation costs | [Optimized scalability and catalog-wide LLM comparison](efficiency/optimized_followup/report.md), [initial Hybrid-DB and Iterative-JAR runs](efficiency/initial/), [database-description estimates](efficiency/priority2/), [table-description costs](efficiency/table_descriptions/report.md) |
 | Fusion weights and BM25 | [Cached channel scores and all 231 weight combinations](sensitivity/weight_grid/), [BIRD validation inputs](sensitivity/birdtrain_validation/) |
 | Paraphrases | [Final results on all 838 pairs](paraphrases/point2/report.md), [per-run predictions, prompts and decompositions](paraphrases/runs/) |
 | DBCopilot | [Ten catalogs and twelve evaluation conditions](dbcopilot/paper_protocol/verified_comparison.csv), [predictions, training manifests and synthetic corpora](dbcopilot/paper_protocol/), [clone routing and timing audit](dbcopilot/clone_audit/) |

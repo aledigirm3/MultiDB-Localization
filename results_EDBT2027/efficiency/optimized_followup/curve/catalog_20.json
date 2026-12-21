@@ -1,0 +1,3296 @@
+{
+  "summary": {
+    "databases": 20,
+    "tables": 145,
+    "questions": 128,
+    "repeats": 3,
+    "unique_dense_texts": 145,
+    "index_build_s": 2.1677260999986174,
+    "index_bytes_est": 838528,
+    "setup_peak_cpu_bytes": 1999839232,
+    "setup_peak_gpu_torch_bytes": 2122133504,
+    "query_peak_cpu_bytes": 836218880,
+    "query_peak_gpu_torch_bytes": 1408489472,
+    "p50_ms": 22.743849999642407,
+    "p95_ms": 32.29271500049429,
+    "qps_batch_1": 35.965240606463354,
+    "qps_batch_16": 396.99930556184336,
+    "qps_batch_64": 479.5566498753928,
+    "original_prediction_agreement": 128
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_bytes": 34278871040,
+    "model": "BAAI/bge-large-en-v1.5",
+    "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+  },
+  "candidate_ids": [
+    "company_employee",
+    "debate",
+    "flight_4",
+    "baseball_1",
+    "insurance_policies",
+    "gas_company",
+    "film_rank",
+    "cre_Doc_Control_Systems",
+    "tracking_share_transactions",
+    "cre_Docs_and_Epenses",
+    "company_office",
+    "performance_attendance",
+    "customers_and_invoices",
+    "school_finance",
+    "formula_1",
+    "bike_1",
+    "cre_Drama_Workshop_Groups",
+    "behavior_monitoring",
+    "cre_Doc_Tracking_DB",
+    "election_representative"
+  ],
+  "inputs": {
+    "documents": {
+      "path": "datasets/SPIDERtrain/doc.json",
+      "sha256": "74afb628bdc9600443cdbffa2d256dfdc2512454dd10a793a7e37fad052449e3"
+    },
+    "descriptions": {
+      "path": "src/DB_retrieval/DB_descriptions/SPIDERtrain_DB_descriptions.json",
+      "sha256": "96ea96e2484deba58952819e58fc507b333dabee0cad9687e1cb21b08d7e9f51"
+    },
+    "questions": {
+      "path": "datasets/SPIDERtrain/dev.json",
+      "sha256": "c43d0d72e59e1a9e1a60837da9bf70d5a6277226bdb7f634d544f380646f527a"
+    },
+    "reference": {
+      "path": "results_DB_retrieval_tune_BIRDtrain/DB_retrieval/SPIDERtrain_DB_extractor.json",
+      "sha256": "42cfb44bcf061a1c2c4eb9922ea273ddcd8cbc86c222acab9c1d2c6748671078"
+    }
+  },
+  "samples": [
+    {
+      "question_id": 5160,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "question": "What is the most frequent status of bookings?",
+      "archived_db_id": "products_for_hire"
+    },
+    {
+      "question_id": 5091,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "question": "Count the total number of bookings made.",
+      "archived_db_id": "products_for_hire"
+    },
+    {
+      "question_id": 5104,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "question": "What are the distinct payment method codes in all the invoices?",
+      "archived_db_id": "cre_Drama_Workshop_Groups"
+    },
+    {
+      "question_id": 5158,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "question": "Show all cities where at least one customer lives in but no performer lives in.",
+      "archived_db_id": "cre_Drama_Workshop_Groups"
+    },
+    {
+      "question_id": 5124,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "question": "What is the name of the marketing region that the store Rob Dinning belongs to?",
+      "archived_db_id": "cre_Drama_Workshop_Groups"
+    },
+    {
+      "question_id": 5133,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "question": "Give me all the phone numbers and email addresses of the workshop groups where services are performed.",
+      "archived_db_id": "cre_Drama_Workshop_Groups"
+    },
+    {
+      "question_id": 5169,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "question": "Find the id of the product ordered the most often on invoices.",
+      "archived_db_id": "customers_and_invoices"
+    },
+    {
+      "question_id": 5127,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "question": "Give me the descriptions of the service types that cost more than 100.",
+      "archived_db_id": "cre_Drama_Workshop_Groups"
+    },
+    {
+      "question_id": 3649,
+      "db_id": "baseball_1",
+      "question": "List three countries which are the origins of the least players.",
+      "archived_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3687,
+      "db_id": "baseball_1",
+      "question": "How many parks are there in Atlanta city?",
+      "archived_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3629,
+      "db_id": "baseball_1",
+      "question": "what is the full name and id of the college with the largest number of baseball players?",
+      "archived_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3662,
+      "db_id": "baseball_1",
+      "question": "Which players won awards in both 1960 and 1961? Return their first names and last names.",
+      "archived_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3693,
+      "db_id": "baseball_1",
+      "question": "What is the total home game attendance of team Boston Red Stockings from 2000 to 2010?",
+      "archived_db_id": "game_injury"
+    },
+    {
+      "question_id": 3651,
+      "db_id": "baseball_1",
+      "question": "Find all the players' first name and last name who have empty death record.",
+      "archived_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3706,
+      "db_id": "baseball_1",
+      "question": "Find the number of team franchises that are active (have 'Y' as \"active\" information).",
+      "archived_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3642,
+      "db_id": "baseball_1",
+      "question": "Find the id and rank of the team that has the highest average attendance rate in 2014.",
+      "archived_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3890,
+      "db_id": "insurance_policies",
+      "question": "Which Payments were processed with Visa? List the payment Id, the date and the amount.",
+      "archived_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3882,
+      "db_id": "insurance_policies",
+      "question": "What is the total amount of payment?",
+      "archived_db_id": "products_for_hire"
+    },
+    {
+      "question_id": 3888,
+      "db_id": "insurance_policies",
+      "question": "How many settlements are there in total?",
+      "archived_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3862,
+      "db_id": "insurance_policies",
+      "question": "Among all the claims, which settlements have a claimed amount that is no more than the average? List the claim start date.",
+      "archived_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3859,
+      "db_id": "insurance_policies",
+      "question": "Find the claimed amount in the claim with the least amount settled. Show both the settlement amount and claim amount.",
+      "archived_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3873,
+      "db_id": "insurance_policies",
+      "question": "Compute the total amount of settlement across all the settlements.",
+      "archived_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3860,
+      "db_id": "insurance_policies",
+      "question": "Among all the claims, which claims have a claimed amount larger than the average? List the date the claim was made and the date it was settled.",
+      "archived_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3884,
+      "db_id": "insurance_policies",
+      "question": "What are all the distinct details of the customers?",
+      "archived_db_id": "tracking_orders"
+    },
+    {
+      "question_id": 1993,
+      "db_id": "gas_company",
+      "question": "How many gas companies are there?",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 2031,
+      "db_id": "gas_company",
+      "question": "Show the manager name with most number of gas stations opened after 2000.",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 2013,
+      "db_id": "gas_company",
+      "question": "Show gas station id, location, and manager_name for all gas stations ordered by open year.",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 2024,
+      "db_id": "gas_company",
+      "question": "For each company id, what are the companies and how many gas stations does each one operate?",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 1994,
+      "db_id": "gas_company",
+      "question": "What is the total number of companies?",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 2000,
+      "db_id": "gas_company",
+      "question": "What are the names and headquarters of all companies ordered by descending market value?",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 2016,
+      "db_id": "gas_company",
+      "question": "What is the total number of gas stations that opened between 2000 and 2005?",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 2012,
+      "db_id": "gas_company",
+      "question": "What are the headquarters with at least two companies in the banking industry?",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 6810,
+      "db_id": "flight_4",
+      "question": "What is the number of airlines based in Russia?",
+      "archived_db_id": "flight_4"
+    },
+    {
+      "question_id": 6833,
+      "db_id": "flight_4",
+      "question": "Find the name and city of the airport which is the destination of the most number of routes.",
+      "archived_db_id": "flight_company"
+    },
+    {
+      "question_id": 6875,
+      "db_id": "flight_4",
+      "question": "Find the number of routes from the United States to Canada.",
+      "archived_db_id": "flight_4"
+    },
+    {
+      "question_id": 6813,
+      "db_id": "flight_4",
+      "question": "Find the name of the airports located in Cuba or Argentina.",
+      "archived_db_id": "flight_company"
+    },
+    {
+      "question_id": 6881,
+      "db_id": "flight_4",
+      "question": "Find the busiest source airport that runs most number of routes in China.",
+      "archived_db_id": "flight_4"
+    },
+    {
+      "question_id": 6865,
+      "db_id": "flight_4",
+      "question": "Find the cities which have exactly two airports.",
+      "archived_db_id": "flight_company"
+    },
+    {
+      "question_id": 6811,
+      "db_id": "flight_4",
+      "question": "What is the maximum elevation of all airports in the country of Iceland?",
+      "archived_db_id": "flight_4"
+    },
+    {
+      "question_id": 6871,
+      "db_id": "flight_4",
+      "question": "Return the number of routes with destination airport in Italy operated by the airline with name 'American Airlines'.",
+      "archived_db_id": "flight_4"
+    },
+    {
+      "question_id": 1563,
+      "db_id": "customers_and_invoices",
+      "question": "Show customer ids who don't have an account.",
+      "archived_db_id": "small_bank_1"
+    },
+    {
+      "question_id": 1607,
+      "db_id": "customers_and_invoices",
+      "question": "Show the order ids and the number of invoices for each order.",
+      "archived_db_id": "customers_and_invoices"
+    },
+    {
+      "question_id": 1617,
+      "db_id": "customers_and_invoices",
+      "question": "Show the order ids and the number of items in each order.",
+      "archived_db_id": "tracking_orders"
+    },
+    {
+      "question_id": 1568,
+      "db_id": "customers_and_invoices",
+      "question": "Return the id and full name of the customer with the most accounts.",
+      "archived_db_id": "small_bank_1"
+    },
+    {
+      "question_id": 1580,
+      "db_id": "customers_and_invoices",
+      "question": "Count the number of financial transactions that correspond to each account id.",
+      "archived_db_id": "customers_card_transactions"
+    },
+    {
+      "question_id": 1614,
+      "db_id": "customers_and_invoices",
+      "question": "What are the names of products that have never been ordered?",
+      "archived_db_id": "tracking_orders"
+    },
+    {
+      "question_id": 1601,
+      "db_id": "customers_and_invoices",
+      "question": "What is the invoice number and invoice date for the invoice with most number of transactions?",
+      "archived_db_id": "customers_and_invoices"
+    },
+    {
+      "question_id": 1574,
+      "db_id": "customers_and_invoices",
+      "question": "Count the number of customers.",
+      "archived_db_id": "small_bank_1"
+    },
+    {
+      "question_id": 4248,
+      "db_id": "cre_Doc_Tracking_DB",
+      "question": "Show the ids of all employees who have either destroyed a document or made an authorization to do this.",
+      "archived_db_id": "cre_Doc_Tracking_DB"
+    },
+    {
+      "question_id": 4185,
+      "db_id": "cre_Doc_Tracking_DB",
+      "question": "Give me the name and description of the location with code x.",
+      "archived_db_id": "cre_Doc_Tracking_DB"
+    },
+    {
+      "question_id": 4199,
+      "db_id": "cre_Doc_Tracking_DB",
+      "question": "What are the name, role code, and date of birth of the employee named 'Armani'?",
+      "archived_db_id": "cre_Doc_Control_Systems"
+    },
+    {
+      "question_id": 4211,
+      "db_id": "cre_Doc_Tracking_DB",
+      "question": "What is the role with the smallest number of employees? Find the role codes.",
+      "archived_db_id": "cre_Doc_Control_Systems"
+    },
+    {
+      "question_id": 4245,
+      "db_id": "cre_Doc_Tracking_DB",
+      "question": "What are the ids of all the employees who have destroyed documents?",
+      "archived_db_id": "cre_Doc_Tracking_DB"
+    },
+    {
+      "question_id": 4243,
+      "db_id": "cre_Doc_Tracking_DB",
+      "question": "What are the ids of all the employees who authorize document destruction?",
+      "archived_db_id": "cre_Doc_Tracking_DB"
+    },
+    {
+      "question_id": 4207,
+      "db_id": "cre_Doc_Tracking_DB",
+      "question": "Find the code of the role that have the most employees.",
+      "archived_db_id": "cre_Doc_Control_Systems"
+    },
+    {
+      "question_id": 4216,
+      "db_id": "cre_Doc_Tracking_DB",
+      "question": "Show the employee ids for all employees with role name \"Human Resource\" or \"Manager\".",
+      "archived_db_id": "hr_1"
+    },
+    {
+      "question_id": 4110,
+      "db_id": "company_employee",
+      "question": "List the names of people that are not employed by any company",
+      "archived_db_id": "company_employee"
+    },
+    {
+      "question_id": 4097,
+      "db_id": "company_employee",
+      "question": "List the names of companies by ascending number of sales.",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 4099,
+      "db_id": "company_employee",
+      "question": "Show the names of companies in the banking or retailing industry?",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 4109,
+      "db_id": "company_employee",
+      "question": "Show the names of companies and the number of employees they have",
+      "archived_db_id": "company_employee"
+    },
+    {
+      "question_id": 4111,
+      "db_id": "company_employee",
+      "question": "list the names of the companies with more than 200 sales in the descending order of sales and profits.",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 4101,
+      "db_id": "company_employee",
+      "question": "What is the headquarter of the company with the largest sales?",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 4096,
+      "db_id": "company_employee",
+      "question": "How many companies are headquartered in the US?",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 4104,
+      "db_id": "company_employee",
+      "question": "Show the headquarters that have at least two companies.",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 1902,
+      "db_id": "school_finance",
+      "question": "Show each school name, its budgeted amount, and invested amount in year 2002 or after.",
+      "archived_db_id": "school_finance"
+    },
+    {
+      "question_id": 1891,
+      "db_id": "school_finance",
+      "question": "Show the average, maximum, minimum enrollment of all schools.",
+      "archived_db_id": "school_finance"
+    },
+    {
+      "question_id": 1884,
+      "db_id": "school_finance",
+      "question": "How many schools are there?",
+      "archived_db_id": "school_player"
+    },
+    {
+      "question_id": 1886,
+      "db_id": "school_finance",
+      "question": "Show all school names in alphabetical order.",
+      "archived_db_id": "school_finance"
+    },
+    {
+      "question_id": 1904,
+      "db_id": "school_finance",
+      "question": "How many budget record has a budget amount smaller than the invested amount?",
+      "archived_db_id": "school_finance"
+    },
+    {
+      "question_id": 1885,
+      "db_id": "school_finance",
+      "question": "Count the number of schools.",
+      "archived_db_id": "school_bus"
+    },
+    {
+      "question_id": 1908,
+      "db_id": "school_finance",
+      "question": "Find the number of schools that have more than one donator whose donation amount is less than 8.5.",
+      "archived_db_id": "school_finance"
+    },
+    {
+      "question_id": 1906,
+      "db_id": "school_finance",
+      "question": "Show the names of schools with a total budget amount greater than 100 or a total endowment greater than 10.",
+      "archived_db_id": "school_finance"
+    },
+    {
+      "question_id": 151,
+      "db_id": "bike_1",
+      "question": "What is the average longitude of stations that never had bike availability more than 10?",
+      "archived_db_id": "bike_1"
+    },
+    {
+      "question_id": 118,
+      "db_id": "bike_1",
+      "question": "What is the average latitude and longitude in San Jose?",
+      "archived_db_id": "bike_1"
+    },
+    {
+      "question_id": 174,
+      "db_id": "bike_1",
+      "question": "What is the name, latitude, and city of the station that is located the furthest South?",
+      "archived_db_id": "bike_1"
+    },
+    {
+      "question_id": 139,
+      "db_id": "bike_1",
+      "question": "What is the latitude, longitude, city of the station from which the shortest trip started?",
+      "archived_db_id": "bike_1"
+    },
+    {
+      "question_id": 144,
+      "db_id": "bike_1",
+      "question": "What are the names and ids of all stations that have more than 14 bikes available on average or had bikes installed in December?",
+      "archived_db_id": "bike_1"
+    },
+    {
+      "question_id": 194,
+      "db_id": "bike_1",
+      "question": "What are all the different start station names for a trip that lasted less than 100?",
+      "archived_db_id": "bike_1"
+    },
+    {
+      "question_id": 171,
+      "db_id": "bike_1",
+      "question": "What are names of stations that have average bike availability above 10 and are not located in San Jose city?",
+      "archived_db_id": "bike_1"
+    },
+    {
+      "question_id": 136,
+      "db_id": "bike_1",
+      "question": "What is the id of the bike that traveled the most in 94002?",
+      "archived_db_id": "bike_1"
+    },
+    {
+      "question_id": 3094,
+      "db_id": "behavior_monitoring",
+      "question": "What is the email of the student with first name \"Emma\" and last name \"Rohan\"?",
+      "archived_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3122,
+      "db_id": "behavior_monitoring",
+      "question": "What are the email addresses of teachers whose address has zip code \"918\"?",
+      "archived_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3124,
+      "db_id": "behavior_monitoring",
+      "question": "Find the last names of teachers who are not involved in any detention.",
+      "archived_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3116,
+      "db_id": "behavior_monitoring",
+      "question": "What are the id and zip code of the address with the highest monthly rental?",
+      "archived_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3101,
+      "db_id": "behavior_monitoring",
+      "question": "List all cities of addresses in alphabetical order.",
+      "archived_db_id": "customers_and_products_contacts"
+    },
+    {
+      "question_id": 3123,
+      "db_id": "behavior_monitoring",
+      "question": "How many students are not involved in any behavior incident?",
+      "archived_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3112,
+      "db_id": "behavior_monitoring",
+      "question": "Find the dates of assessment notes for students with first name \"Fanny\".",
+      "archived_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3098,
+      "db_id": "behavior_monitoring",
+      "question": "Find the maximum and minimum monthly rental for all student addresses.",
+      "archived_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 4549,
+      "db_id": "company_office",
+      "question": "What are the name and assets of each company, sorted in ascending order of company name?",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 4570,
+      "db_id": "company_office",
+      "question": "Whah are the name of each industry and the number of companies in that industry?",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 4565,
+      "db_id": "company_office",
+      "question": "Show the name of the building that has the most company offices.",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 4581,
+      "db_id": "company_office",
+      "question": "Show the headquarters shared by more than two companies.",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 4569,
+      "db_id": "company_office",
+      "question": "Please show each industry and the corresponding number of companies in that industry.",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 4572,
+      "db_id": "company_office",
+      "question": "Sort all the industries in descending order of the count of companies in each industry",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 4546,
+      "db_id": "company_office",
+      "question": "Sort the company names in descending order of the company's market value.",
+      "archived_db_id": "gas_company"
+    },
+    {
+      "question_id": 4582,
+      "db_id": "company_office",
+      "question": "Which headquarter locations are used by more than 2 companies?",
+      "archived_db_id": "company_office"
+    },
+    {
+      "question_id": 4137,
+      "db_id": "film_rank",
+      "question": "What are the countries of markets and their corresponding years of market estimation?",
+      "archived_db_id": "film_rank"
+    },
+    {
+      "question_id": 4158,
+      "db_id": "film_rank",
+      "question": "What are the titles and directors of the films were never presented in China?",
+      "archived_db_id": "film_rank"
+    },
+    {
+      "question_id": 4133,
+      "db_id": "film_rank",
+      "question": "Who are the different directors of films which had market estimation in 1995?",
+      "archived_db_id": "film_rank"
+    },
+    {
+      "question_id": 4118,
+      "db_id": "film_rank",
+      "question": "What are the low and high estimates of film markets?",
+      "archived_db_id": "film_rank"
+    },
+    {
+      "question_id": 4127,
+      "db_id": "film_rank",
+      "question": "What are the countries for each market, ordered alphabetically?",
+      "archived_db_id": "film_rank"
+    },
+    {
+      "question_id": 4124,
+      "db_id": "film_rank",
+      "question": "How many markets have number of cities smaller than 300?",
+      "archived_db_id": "film_rank"
+    },
+    {
+      "question_id": 4154,
+      "db_id": "film_rank",
+      "question": "List the studios which average gross is above 4500000.",
+      "archived_db_id": "film_rank"
+    },
+    {
+      "question_id": 4146,
+      "db_id": "film_rank",
+      "question": "List the title of films that do not have any market estimation.",
+      "archived_db_id": "film_rank"
+    },
+    {
+      "question_id": 2170,
+      "db_id": "formula_1",
+      "question": "What is the id, first name, and last name of the driver who was in the first position for laptime at least twice?",
+      "archived_db_id": "formula_1"
+    },
+    {
+      "question_id": 2207,
+      "db_id": "formula_1",
+      "question": "What are the drivers' first, last names and id who had more than 8 pit stops or participated in more than 5 race results?",
+      "archived_db_id": "formula_1"
+    },
+    {
+      "question_id": 2176,
+      "db_id": "formula_1",
+      "question": "What are the names and years of all races that had a driver with the last name Lewis?",
+      "archived_db_id": "formula_1"
+    },
+    {
+      "question_id": 2188,
+      "db_id": "formula_1",
+      "question": "For each nationality, how many different constructors are there?",
+      "archived_db_id": "formula_1"
+    },
+    {
+      "question_id": 2212,
+      "db_id": "formula_1",
+      "question": "What is the id and last name of the driver who participated in the most races after 2010?",
+      "archived_db_id": "formula_1"
+    },
+    {
+      "question_id": 2184,
+      "db_id": "formula_1",
+      "question": "What are all the different first names of the drivers who are in position as standing and won?",
+      "archived_db_id": "formula_1"
+    },
+    {
+      "question_id": 2162,
+      "db_id": "formula_1",
+      "question": "What are the forenames and surnames of all unique drivers who had a lap time of less than 93000 milliseconds?",
+      "archived_db_id": "formula_1"
+    },
+    {
+      "question_id": 2209,
+      "db_id": "formula_1",
+      "question": "What are the drivers' last names and id who had 11 pit stops and participated in more than 5 race results?",
+      "archived_db_id": "formula_1"
+    },
+    {
+      "question_id": 5850,
+      "db_id": "tracking_share_transactions",
+      "question": "Show all transaction ids with transaction code 'PUR'.",
+      "archived_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5847,
+      "db_id": "tracking_share_transactions",
+      "question": "Show the maximum amount of transaction.",
+      "archived_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5878,
+      "db_id": "tracking_share_transactions",
+      "question": "Show the id and details of the investor that has the largest number of transactions.",
+      "archived_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5844,
+      "db_id": "tracking_share_transactions",
+      "question": "Find the number of investors in total.",
+      "archived_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5849,
+      "db_id": "tracking_share_transactions",
+      "question": "What is the total share of transactions?",
+      "archived_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5859,
+      "db_id": "tracking_share_transactions",
+      "question": "How many distinct transaction types are used in the transactions?",
+      "archived_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5854,
+      "db_id": "tracking_share_transactions",
+      "question": "Show the minimum amount of transactions whose type code is \"PUR\" and whose share count is bigger than 50.",
+      "archived_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5870,
+      "db_id": "tracking_share_transactions",
+      "question": "Show the average amount of transactions for different investors.",
+      "archived_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 1189,
+      "db_id": "election_representative",
+      "question": "What parties have at least three representatives?",
+      "archived_db_id": "election_representative"
+    },
+    {
+      "question_id": 1180,
+      "db_id": "election_representative",
+      "question": "What are the life spans of representatives from New York state or Indiana state?",
+      "archived_db_id": "election_representative"
+    },
+    {
+      "question_id": 1186,
+      "db_id": "election_representative",
+      "question": "What is the average number of votes of representatives from party \"Republican\"?",
+      "archived_db_id": "election_representative"
+    },
+    {
+      "question_id": 1175,
+      "db_id": "election_representative",
+      "question": "List the votes of elections in descending order.",
+      "archived_db_id": "election_representative"
+    },
+    {
+      "question_id": 1179,
+      "db_id": "election_representative",
+      "question": "What are the names of representatives whose party is not \"Republican\"?",
+      "archived_db_id": "election_representative"
+    },
+    {
+      "question_id": 1192,
+      "db_id": "election_representative",
+      "question": "Show the parties that have both representatives in New York state and representatives in Pennsylvania state.",
+      "archived_db_id": "election_representative"
+    },
+    {
+      "question_id": 1174,
+      "db_id": "election_representative",
+      "question": "How many elections are there?",
+      "archived_db_id": "election"
+    },
+    {
+      "question_id": 1188,
+      "db_id": "election_representative",
+      "question": "What is the party that has the largest number of representatives?",
+      "archived_db_id": "election_representative"
+    }
+  ],
+  "expected_predictions": [
+    "cre_Drama_Workshop_Groups",
+    "cre_Drama_Workshop_Groups",
+    "cre_Drama_Workshop_Groups",
+    "cre_Drama_Workshop_Groups",
+    "cre_Drama_Workshop_Groups",
+    "cre_Drama_Workshop_Groups",
+    "customers_and_invoices",
+    "cre_Drama_Workshop_Groups",
+    "baseball_1",
+    "baseball_1",
+    "baseball_1",
+    "baseball_1",
+    "baseball_1",
+    "baseball_1",
+    "baseball_1",
+    "baseball_1",
+    "insurance_policies",
+    "insurance_policies",
+    "insurance_policies",
+    "insurance_policies",
+    "insurance_policies",
+    "insurance_policies",
+    "insurance_policies",
+    "cre_Drama_Workshop_Groups",
+    "gas_company",
+    "gas_company",
+    "gas_company",
+    "gas_company",
+    "company_office",
+    "company_office",
+    "gas_company",
+    "company_office",
+    "flight_4",
+    "flight_4",
+    "flight_4",
+    "flight_4",
+    "flight_4",
+    "flight_4",
+    "flight_4",
+    "flight_4",
+    "customers_and_invoices",
+    "customers_and_invoices",
+    "customers_and_invoices",
+    "customers_and_invoices",
+    "customers_and_invoices",
+    "customers_and_invoices",
+    "customers_and_invoices",
+    "customers_and_invoices",
+    "cre_Doc_Tracking_DB",
+    "cre_Doc_Tracking_DB",
+    "cre_Doc_Tracking_DB",
+    "cre_Doc_Control_Systems",
+    "cre_Doc_Tracking_DB",
+    "cre_Doc_Tracking_DB",
+    "cre_Doc_Control_Systems",
+    "cre_Doc_Control_Systems",
+    "company_employee",
+    "gas_company",
+    "company_office",
+    "company_employee",
+    "company_office",
+    "gas_company",
+    "company_office",
+    "company_office",
+    "school_finance",
+    "school_finance",
+    "school_finance",
+    "school_finance",
+    "school_finance",
+    "school_finance",
+    "school_finance",
+    "school_finance",
+    "bike_1",
+    "bike_1",
+    "bike_1",
+    "bike_1",
+    "bike_1",
+    "bike_1",
+    "bike_1",
+    "bike_1",
+    "behavior_monitoring",
+    "behavior_monitoring",
+    "behavior_monitoring",
+    "behavior_monitoring",
+    "behavior_monitoring",
+    "behavior_monitoring",
+    "behavior_monitoring",
+    "behavior_monitoring",
+    "gas_company",
+    "company_office",
+    "company_office",
+    "company_office",
+    "company_office",
+    "gas_company",
+    "gas_company",
+    "company_office",
+    "film_rank",
+    "film_rank",
+    "film_rank",
+    "film_rank",
+    "film_rank",
+    "film_rank",
+    "film_rank",
+    "film_rank",
+    "formula_1",
+    "formula_1",
+    "formula_1",
+    "formula_1",
+    "formula_1",
+    "formula_1",
+    "formula_1",
+    "formula_1",
+    "tracking_share_transactions",
+    "tracking_share_transactions",
+    "tracking_share_transactions",
+    "tracking_share_transactions",
+    "tracking_share_transactions",
+    "tracking_share_transactions",
+    "tracking_share_transactions",
+    "tracking_share_transactions",
+    "election_representative",
+    "election_representative",
+    "election_representative",
+    "election_representative",
+    "election_representative",
+    "election_representative",
+    "election_representative",
+    "election_representative"
+  ],
+  "observations": [
+    {
+      "repeat": 1,
+      "position": 0,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.0283225000002858
+    },
+    {
+      "repeat": 1,
+      "position": 1,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.027835000000777654
+    },
+    {
+      "repeat": 1,
+      "position": 2,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.027496400000018184
+    },
+    {
+      "repeat": 1,
+      "position": 3,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.028326100000413135
+    },
+    {
+      "repeat": 1,
+      "position": 4,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.028009399999064044
+    },
+    {
+      "repeat": 1,
+      "position": 5,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.027073299999756273
+    },
+    {
+      "repeat": 1,
+      "position": 6,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.021572900001046946
+    },
+    {
+      "repeat": 1,
+      "position": 7,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.027450099998532096
+    },
+    {
+      "repeat": 1,
+      "position": 8,
+      "prediction": "baseball_1",
+      "latency_s": 0.026899199998297263
+    },
+    {
+      "repeat": 1,
+      "position": 9,
+      "prediction": "baseball_1",
+      "latency_s": 0.02770530000088911
+    },
+    {
+      "repeat": 1,
+      "position": 10,
+      "prediction": "baseball_1",
+      "latency_s": 0.027955699999438366
+    },
+    {
+      "repeat": 1,
+      "position": 11,
+      "prediction": "baseball_1",
+      "latency_s": 0.02787949999947159
+    },
+    {
+      "repeat": 1,
+      "position": 12,
+      "prediction": "baseball_1",
+      "latency_s": 0.028602599999430822
+    },
+    {
+      "repeat": 1,
+      "position": 13,
+      "prediction": "baseball_1",
+      "latency_s": 0.02860529999998107
+    },
+    {
+      "repeat": 1,
+      "position": 14,
+      "prediction": "baseball_1",
+      "latency_s": 0.028219100000569597
+    },
+    {
+      "repeat": 1,
+      "position": 15,
+      "prediction": "baseball_1",
+      "latency_s": 0.028575399999681395
+    },
+    {
+      "repeat": 1,
+      "position": 16,
+      "prediction": "insurance_policies",
+      "latency_s": 0.02843849999953818
+    },
+    {
+      "repeat": 1,
+      "position": 17,
+      "prediction": "insurance_policies",
+      "latency_s": 0.02803239999957441
+    },
+    {
+      "repeat": 1,
+      "position": 18,
+      "prediction": "insurance_policies",
+      "latency_s": 0.027933500001381617
+    },
+    {
+      "repeat": 1,
+      "position": 19,
+      "prediction": "insurance_policies",
+      "latency_s": 0.027418600000601145
+    },
+    {
+      "repeat": 1,
+      "position": 20,
+      "prediction": "insurance_policies",
+      "latency_s": 0.027658200000587385
+    },
+    {
+      "repeat": 1,
+      "position": 21,
+      "prediction": "insurance_policies",
+      "latency_s": 0.027518399998371024
+    },
+    {
+      "repeat": 1,
+      "position": 22,
+      "prediction": "insurance_policies",
+      "latency_s": 0.02850849999958882
+    },
+    {
+      "repeat": 1,
+      "position": 23,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.027450899999166722
+    },
+    {
+      "repeat": 1,
+      "position": 24,
+      "prediction": "gas_company",
+      "latency_s": 0.02695529999982682
+    },
+    {
+      "repeat": 1,
+      "position": 25,
+      "prediction": "gas_company",
+      "latency_s": 0.027530100000149105
+    },
+    {
+      "repeat": 1,
+      "position": 26,
+      "prediction": "gas_company",
+      "latency_s": 0.027412100000219652
+    },
+    {
+      "repeat": 1,
+      "position": 27,
+      "prediction": "gas_company",
+      "latency_s": 0.027673000000504544
+    },
+    {
+      "repeat": 1,
+      "position": 28,
+      "prediction": "company_office",
+      "latency_s": 0.023514399999839952
+    },
+    {
+      "repeat": 1,
+      "position": 29,
+      "prediction": "company_office",
+      "latency_s": 0.022615500000028987
+    },
+    {
+      "repeat": 1,
+      "position": 30,
+      "prediction": "gas_company",
+      "latency_s": 0.02775159999873722
+    },
+    {
+      "repeat": 1,
+      "position": 31,
+      "prediction": "company_office",
+      "latency_s": 0.02794530000028317
+    },
+    {
+      "repeat": 1,
+      "position": 32,
+      "prediction": "flight_4",
+      "latency_s": 0.02720960000078776
+    },
+    {
+      "repeat": 1,
+      "position": 33,
+      "prediction": "flight_4",
+      "latency_s": 0.027748099999371334
+    },
+    {
+      "repeat": 1,
+      "position": 34,
+      "prediction": "flight_4",
+      "latency_s": 0.027488400000947877
+    },
+    {
+      "repeat": 1,
+      "position": 35,
+      "prediction": "flight_4",
+      "latency_s": 0.027285199999823817
+    },
+    {
+      "repeat": 1,
+      "position": 36,
+      "prediction": "flight_4",
+      "latency_s": 0.027685300001394353
+    },
+    {
+      "repeat": 1,
+      "position": 37,
+      "prediction": "flight_4",
+      "latency_s": 0.027819900000395137
+    },
+    {
+      "repeat": 1,
+      "position": 38,
+      "prediction": "flight_4",
+      "latency_s": 0.02804459999970277
+    },
+    {
+      "repeat": 1,
+      "position": 39,
+      "prediction": "flight_4",
+      "latency_s": 0.028406499999618973
+    },
+    {
+      "repeat": 1,
+      "position": 40,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.027484500000355183
+    },
+    {
+      "repeat": 1,
+      "position": 41,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.027952999998888117
+    },
+    {
+      "repeat": 1,
+      "position": 42,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.027496700000483543
+    },
+    {
+      "repeat": 1,
+      "position": 43,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.027790699999968638
+    },
+    {
+      "repeat": 1,
+      "position": 44,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.028069099998901947
+    },
+    {
+      "repeat": 1,
+      "position": 45,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.027717099999790662
+    },
+    {
+      "repeat": 1,
+      "position": 46,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.027188599999135477
+    },
+    {
+      "repeat": 1,
+      "position": 47,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02910630000042147
+    },
+    {
+      "repeat": 1,
+      "position": 48,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.02734260000033828
+    },
+    {
+      "repeat": 1,
+      "position": 49,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.0272822000006272
+    },
+    {
+      "repeat": 1,
+      "position": 50,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.02574850000019069
+    },
+    {
+      "repeat": 1,
+      "position": 51,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.0274148000007699
+    },
+    {
+      "repeat": 1,
+      "position": 52,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.02748799999972107
+    },
+    {
+      "repeat": 1,
+      "position": 53,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.027747800000724965
+    },
+    {
+      "repeat": 1,
+      "position": 54,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.027646700000332203
+    },
+    {
+      "repeat": 1,
+      "position": 55,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.027810800000224845
+    },
+    {
+      "repeat": 1,
+      "position": 56,
+      "prediction": "company_employee",
+      "latency_s": 0.027388000000428292
+    },
+    {
+      "repeat": 1,
+      "position": 57,
+      "prediction": "gas_company",
+      "latency_s": 0.026352200000474113
+    },
+    {
+      "repeat": 1,
+      "position": 58,
+      "prediction": "company_office",
+      "latency_s": 0.024697099999684724
+    },
+    {
+      "repeat": 1,
+      "position": 59,
+      "prediction": "company_employee",
+      "latency_s": 0.02706709999984014
+    },
+    {
+      "repeat": 1,
+      "position": 60,
+      "prediction": "company_office",
+      "latency_s": 0.027633400000922848
+    },
+    {
+      "repeat": 1,
+      "position": 61,
+      "prediction": "gas_company",
+      "latency_s": 0.027483200001370278
+    },
+    {
+      "repeat": 1,
+      "position": 62,
+      "prediction": "company_office",
+      "latency_s": 0.027012900000045192
+    },
+    {
+      "repeat": 1,
+      "position": 63,
+      "prediction": "company_office",
+      "latency_s": 0.02704019999873708
+    },
+    {
+      "repeat": 1,
+      "position": 64,
+      "prediction": "school_finance",
+      "latency_s": 0.027474499998788815
+    },
+    {
+      "repeat": 1,
+      "position": 65,
+      "prediction": "school_finance",
+      "latency_s": 0.02725989999999001
+    },
+    {
+      "repeat": 1,
+      "position": 66,
+      "prediction": "school_finance",
+      "latency_s": 0.027380799998354632
+    },
+    {
+      "repeat": 1,
+      "position": 67,
+      "prediction": "school_finance",
+      "latency_s": 0.02730390000033367
+    },
+    {
+      "repeat": 1,
+      "position": 68,
+      "prediction": "school_finance",
+      "latency_s": 0.027537300000403775
+    },
+    {
+      "repeat": 1,
+      "position": 69,
+      "prediction": "school_finance",
+      "latency_s": 0.026179999998930725
+    },
+    {
+      "repeat": 1,
+      "position": 70,
+      "prediction": "school_finance",
+      "latency_s": 0.02674509999997099
+    },
+    {
+      "repeat": 1,
+      "position": 71,
+      "prediction": "school_finance",
+      "latency_s": 0.027023900000131107
+    },
+    {
+      "repeat": 1,
+      "position": 72,
+      "prediction": "bike_1",
+      "latency_s": 0.027095299999928102
+    },
+    {
+      "repeat": 1,
+      "position": 73,
+      "prediction": "bike_1",
+      "latency_s": 0.02730610000071465
+    },
+    {
+      "repeat": 1,
+      "position": 74,
+      "prediction": "bike_1",
+      "latency_s": 0.027300600000671693
+    },
+    {
+      "repeat": 1,
+      "position": 75,
+      "prediction": "bike_1",
+      "latency_s": 0.024256999999124673
+    },
+    {
+      "repeat": 1,
+      "position": 76,
+      "prediction": "bike_1",
+      "latency_s": 0.021805600001243874
+    },
+    {
+      "repeat": 1,
+      "position": 77,
+      "prediction": "bike_1",
+      "latency_s": 0.021850900000572437
+    },
+    {
+      "repeat": 1,
+      "position": 78,
+      "prediction": "bike_1",
+      "latency_s": 0.02169049999974959
+    },
+    {
+      "repeat": 1,
+      "position": 79,
+      "prediction": "bike_1",
+      "latency_s": 0.021631800000250223
+    },
+    {
+      "repeat": 1,
+      "position": 80,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.021674899999197805
+    },
+    {
+      "repeat": 1,
+      "position": 81,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.021972000000459957
+    },
+    {
+      "repeat": 1,
+      "position": 82,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.02175820000047679
+    },
+    {
+      "repeat": 1,
+      "position": 83,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.021829299999808427
+    },
+    {
+      "repeat": 1,
+      "position": 84,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.021254199999020784
+    },
+    {
+      "repeat": 1,
+      "position": 85,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.021392699998614262
+    },
+    {
+      "repeat": 1,
+      "position": 86,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.03020990000004531
+    },
+    {
+      "repeat": 1,
+      "position": 87,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.03403640000033192
+    },
+    {
+      "repeat": 1,
+      "position": 88,
+      "prediction": "gas_company",
+      "latency_s": 0.03427230000124837
+    },
+    {
+      "repeat": 1,
+      "position": 89,
+      "prediction": "company_office",
+      "latency_s": 0.029814800000167452
+    },
+    {
+      "repeat": 1,
+      "position": 90,
+      "prediction": "company_office",
+      "latency_s": 0.021577499999693828
+    },
+    {
+      "repeat": 1,
+      "position": 91,
+      "prediction": "company_office",
+      "latency_s": 0.021556300000156625
+    },
+    {
+      "repeat": 1,
+      "position": 92,
+      "prediction": "company_office",
+      "latency_s": 0.021471400001246366
+    },
+    {
+      "repeat": 1,
+      "position": 93,
+      "prediction": "gas_company",
+      "latency_s": 0.02192769999965094
+    },
+    {
+      "repeat": 1,
+      "position": 94,
+      "prediction": "gas_company",
+      "latency_s": 0.021733199999289354
+    },
+    {
+      "repeat": 1,
+      "position": 95,
+      "prediction": "company_office",
+      "latency_s": 0.022305800001049647
+    },
+    {
+      "repeat": 1,
+      "position": 96,
+      "prediction": "film_rank",
+      "latency_s": 0.022250400001212256
+    },
+    {
+      "repeat": 1,
+      "position": 97,
+      "prediction": "film_rank",
+      "latency_s": 0.0226901000005455
+    },
+    {
+      "repeat": 1,
+      "position": 98,
+      "prediction": "film_rank",
+      "latency_s": 0.022488099999463884
+    },
+    {
+      "repeat": 1,
+      "position": 99,
+      "prediction": "film_rank",
+      "latency_s": 0.026143000000956818
+    },
+    {
+      "repeat": 1,
+      "position": 100,
+      "prediction": "film_rank",
+      "latency_s": 0.021807200000694138
+    },
+    {
+      "repeat": 1,
+      "position": 101,
+      "prediction": "film_rank",
+      "latency_s": 0.02191839999977674
+    },
+    {
+      "repeat": 1,
+      "position": 102,
+      "prediction": "film_rank",
+      "latency_s": 0.02191579999998794
+    },
+    {
+      "repeat": 1,
+      "position": 103,
+      "prediction": "film_rank",
+      "latency_s": 0.02213349999874481
+    },
+    {
+      "repeat": 1,
+      "position": 104,
+      "prediction": "formula_1",
+      "latency_s": 0.022651799999948707
+    },
+    {
+      "repeat": 1,
+      "position": 105,
+      "prediction": "formula_1",
+      "latency_s": 0.02202949999991688
+    },
+    {
+      "repeat": 1,
+      "position": 106,
+      "prediction": "formula_1",
+      "latency_s": 0.02191829999901529
+    },
+    {
+      "repeat": 1,
+      "position": 107,
+      "prediction": "formula_1",
+      "latency_s": 0.021863699999812525
+    },
+    {
+      "repeat": 1,
+      "position": 108,
+      "prediction": "formula_1",
+      "latency_s": 0.02190119999977469
+    },
+    {
+      "repeat": 1,
+      "position": 109,
+      "prediction": "formula_1",
+      "latency_s": 0.022475899999335525
+    },
+    {
+      "repeat": 1,
+      "position": 110,
+      "prediction": "formula_1",
+      "latency_s": 0.021612599999571103
+    },
+    {
+      "repeat": 1,
+      "position": 111,
+      "prediction": "formula_1",
+      "latency_s": 0.021490200000698678
+    },
+    {
+      "repeat": 1,
+      "position": 112,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021975000001475564
+    },
+    {
+      "repeat": 1,
+      "position": 113,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.02226130000053672
+    },
+    {
+      "repeat": 1,
+      "position": 114,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.024396599999818136
+    },
+    {
+      "repeat": 1,
+      "position": 115,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.02422130000013567
+    },
+    {
+      "repeat": 1,
+      "position": 116,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.023514100001193583
+    },
+    {
+      "repeat": 1,
+      "position": 117,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.023341100000834558
+    },
+    {
+      "repeat": 1,
+      "position": 118,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021572999999989406
+    },
+    {
+      "repeat": 1,
+      "position": 119,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.022118200000477373
+    },
+    {
+      "repeat": 1,
+      "position": 120,
+      "prediction": "election_representative",
+      "latency_s": 0.021884900001168717
+    },
+    {
+      "repeat": 1,
+      "position": 121,
+      "prediction": "election_representative",
+      "latency_s": 0.021666900000127498
+    },
+    {
+      "repeat": 1,
+      "position": 122,
+      "prediction": "election_representative",
+      "latency_s": 0.021749600000475766
+    },
+    {
+      "repeat": 1,
+      "position": 123,
+      "prediction": "election_representative",
+      "latency_s": 0.027827500000057626
+    },
+    {
+      "repeat": 1,
+      "position": 124,
+      "prediction": "election_representative",
+      "latency_s": 0.033164899999974295
+    },
+    {
+      "repeat": 1,
+      "position": 125,
+      "prediction": "election_representative",
+      "latency_s": 0.030694799999764655
+    },
+    {
+      "repeat": 1,
+      "position": 126,
+      "prediction": "election_representative",
+      "latency_s": 0.021949900001345668
+    },
+    {
+      "repeat": 1,
+      "position": 127,
+      "prediction": "election_representative",
+      "latency_s": 0.02257359999930486
+    },
+    {
+      "repeat": 2,
+      "position": 0,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.02896370000053139
+    },
+    {
+      "repeat": 2,
+      "position": 1,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.034602599998834194
+    },
+    {
+      "repeat": 2,
+      "position": 2,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.0355851000003895
+    },
+    {
+      "repeat": 2,
+      "position": 3,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.035247899999376386
+    },
+    {
+      "repeat": 2,
+      "position": 4,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.023508700000093086
+    },
+    {
+      "repeat": 2,
+      "position": 5,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.022286200000962708
+    },
+    {
+      "repeat": 2,
+      "position": 6,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.0231112999990728
+    },
+    {
+      "repeat": 2,
+      "position": 7,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.02253280000149971
+    },
+    {
+      "repeat": 2,
+      "position": 8,
+      "prediction": "baseball_1",
+      "latency_s": 0.02206810000097903
+    },
+    {
+      "repeat": 2,
+      "position": 9,
+      "prediction": "baseball_1",
+      "latency_s": 0.023639699998966535
+    },
+    {
+      "repeat": 2,
+      "position": 10,
+      "prediction": "baseball_1",
+      "latency_s": 0.023102600000129314
+    },
+    {
+      "repeat": 2,
+      "position": 11,
+      "prediction": "baseball_1",
+      "latency_s": 0.022400900001230184
+    },
+    {
+      "repeat": 2,
+      "position": 12,
+      "prediction": "baseball_1",
+      "latency_s": 0.02630989999852318
+    },
+    {
+      "repeat": 2,
+      "position": 13,
+      "prediction": "baseball_1",
+      "latency_s": 0.02217449999989185
+    },
+    {
+      "repeat": 2,
+      "position": 14,
+      "prediction": "baseball_1",
+      "latency_s": 0.021702000000004773
+    },
+    {
+      "repeat": 2,
+      "position": 15,
+      "prediction": "baseball_1",
+      "latency_s": 0.02498099999866099
+    },
+    {
+      "repeat": 2,
+      "position": 16,
+      "prediction": "insurance_policies",
+      "latency_s": 0.021982700000080513
+    },
+    {
+      "repeat": 2,
+      "position": 17,
+      "prediction": "insurance_policies",
+      "latency_s": 0.02160569999978179
+    },
+    {
+      "repeat": 2,
+      "position": 18,
+      "prediction": "insurance_policies",
+      "latency_s": 0.02162790000147652
+    },
+    {
+      "repeat": 2,
+      "position": 19,
+      "prediction": "insurance_policies",
+      "latency_s": 0.021795399999973597
+    },
+    {
+      "repeat": 2,
+      "position": 20,
+      "prediction": "insurance_policies",
+      "latency_s": 0.025933000000804896
+    },
+    {
+      "repeat": 2,
+      "position": 21,
+      "prediction": "insurance_policies",
+      "latency_s": 0.032574700000623125
+    },
+    {
+      "repeat": 2,
+      "position": 22,
+      "prediction": "insurance_policies",
+      "latency_s": 0.021877799999856506
+    },
+    {
+      "repeat": 2,
+      "position": 23,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.021786100000099395
+    },
+    {
+      "repeat": 2,
+      "position": 24,
+      "prediction": "gas_company",
+      "latency_s": 0.02128429999902437
+    },
+    {
+      "repeat": 2,
+      "position": 25,
+      "prediction": "gas_company",
+      "latency_s": 0.021947999999611056
+    },
+    {
+      "repeat": 2,
+      "position": 26,
+      "prediction": "gas_company",
+      "latency_s": 0.022018900001057773
+    },
+    {
+      "repeat": 2,
+      "position": 27,
+      "prediction": "gas_company",
+      "latency_s": 0.02207540000017616
+    },
+    {
+      "repeat": 2,
+      "position": 28,
+      "prediction": "company_office",
+      "latency_s": 0.021355300001232536
+    },
+    {
+      "repeat": 2,
+      "position": 29,
+      "prediction": "company_office",
+      "latency_s": 0.021720999999160995
+    },
+    {
+      "repeat": 2,
+      "position": 30,
+      "prediction": "gas_company",
+      "latency_s": 0.022440099999585073
+    },
+    {
+      "repeat": 2,
+      "position": 31,
+      "prediction": "company_office",
+      "latency_s": 0.022073899999668356
+    },
+    {
+      "repeat": 2,
+      "position": 32,
+      "prediction": "flight_4",
+      "latency_s": 0.021935900000244146
+    },
+    {
+      "repeat": 2,
+      "position": 33,
+      "prediction": "flight_4",
+      "latency_s": 0.02232220000041707
+    },
+    {
+      "repeat": 2,
+      "position": 34,
+      "prediction": "flight_4",
+      "latency_s": 0.021656199998687953
+    },
+    {
+      "repeat": 2,
+      "position": 35,
+      "prediction": "flight_4",
+      "latency_s": 0.021968499999275082
+    },
+    {
+      "repeat": 2,
+      "position": 36,
+      "prediction": "flight_4",
+      "latency_s": 0.021625800000037998
+    },
+    {
+      "repeat": 2,
+      "position": 37,
+      "prediction": "flight_4",
+      "latency_s": 0.022102699998868047
+    },
+    {
+      "repeat": 2,
+      "position": 38,
+      "prediction": "flight_4",
+      "latency_s": 0.02273310000055062
+    },
+    {
+      "repeat": 2,
+      "position": 39,
+      "prediction": "flight_4",
+      "latency_s": 0.022616500000367523
+    },
+    {
+      "repeat": 2,
+      "position": 40,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02229089999855205
+    },
+    {
+      "repeat": 2,
+      "position": 41,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02208710000013525
+    },
+    {
+      "repeat": 2,
+      "position": 42,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02213569999912579
+    },
+    {
+      "repeat": 2,
+      "position": 43,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.022398200000679935
+    },
+    {
+      "repeat": 2,
+      "position": 44,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02268489999914891
+    },
+    {
+      "repeat": 2,
+      "position": 45,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02220089999900665
+    },
+    {
+      "repeat": 2,
+      "position": 46,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02258079999955953
+    },
+    {
+      "repeat": 2,
+      "position": 47,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02369919999910053
+    },
+    {
+      "repeat": 2,
+      "position": 48,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.022930600000108825
+    },
+    {
+      "repeat": 2,
+      "position": 49,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.022567099998923368
+    },
+    {
+      "repeat": 2,
+      "position": 50,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.024217100000896608
+    },
+    {
+      "repeat": 2,
+      "position": 51,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.02419929999996384
+    },
+    {
+      "repeat": 2,
+      "position": 52,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.023416400001224247
+    },
+    {
+      "repeat": 2,
+      "position": 53,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.028203099998791004
+    },
+    {
+      "repeat": 2,
+      "position": 54,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.025821200000791578
+    },
+    {
+      "repeat": 2,
+      "position": 55,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.02355089999946358
+    },
+    {
+      "repeat": 2,
+      "position": 56,
+      "prediction": "company_employee",
+      "latency_s": 0.02240899999924295
+    },
+    {
+      "repeat": 2,
+      "position": 57,
+      "prediction": "gas_company",
+      "latency_s": 0.029499500000383705
+    },
+    {
+      "repeat": 2,
+      "position": 58,
+      "prediction": "company_office",
+      "latency_s": 0.0350244000001112
+    },
+    {
+      "repeat": 2,
+      "position": 59,
+      "prediction": "company_employee",
+      "latency_s": 0.026003799999671173
+    },
+    {
+      "repeat": 2,
+      "position": 60,
+      "prediction": "company_office",
+      "latency_s": 0.023985100000572857
+    },
+    {
+      "repeat": 2,
+      "position": 61,
+      "prediction": "gas_company",
+      "latency_s": 0.023691099999268772
+    },
+    {
+      "repeat": 2,
+      "position": 62,
+      "prediction": "company_office",
+      "latency_s": 0.023264299999937066
+    },
+    {
+      "repeat": 2,
+      "position": 63,
+      "prediction": "company_office",
+      "latency_s": 0.022942699999475735
+    },
+    {
+      "repeat": 2,
+      "position": 64,
+      "prediction": "school_finance",
+      "latency_s": 0.03346389999933308
+    },
+    {
+      "repeat": 2,
+      "position": 65,
+      "prediction": "school_finance",
+      "latency_s": 0.03616389999842795
+    },
+    {
+      "repeat": 2,
+      "position": 66,
+      "prediction": "school_finance",
+      "latency_s": 0.032714999999370775
+    },
+    {
+      "repeat": 2,
+      "position": 67,
+      "prediction": "school_finance",
+      "latency_s": 0.036460499999520835
+    },
+    {
+      "repeat": 2,
+      "position": 68,
+      "prediction": "school_finance",
+      "latency_s": 0.03668949999882898
+    },
+    {
+      "repeat": 2,
+      "position": 69,
+      "prediction": "school_finance",
+      "latency_s": 0.026785199999721954
+    },
+    {
+      "repeat": 2,
+      "position": 70,
+      "prediction": "school_finance",
+      "latency_s": 0.02292989999841666
+    },
+    {
+      "repeat": 2,
+      "position": 71,
+      "prediction": "school_finance",
+      "latency_s": 0.022290200000497862
+    },
+    {
+      "repeat": 2,
+      "position": 72,
+      "prediction": "bike_1",
+      "latency_s": 0.022349599999870406
+    },
+    {
+      "repeat": 2,
+      "position": 73,
+      "prediction": "bike_1",
+      "latency_s": 0.027682699999786564
+    },
+    {
+      "repeat": 2,
+      "position": 74,
+      "prediction": "bike_1",
+      "latency_s": 0.037989399999787565
+    },
+    {
+      "repeat": 2,
+      "position": 75,
+      "prediction": "bike_1",
+      "latency_s": 0.0351544000004651
+    },
+    {
+      "repeat": 2,
+      "position": 76,
+      "prediction": "bike_1",
+      "latency_s": 0.04703750000044238
+    },
+    {
+      "repeat": 2,
+      "position": 77,
+      "prediction": "bike_1",
+      "latency_s": 0.037706400000388385
+    },
+    {
+      "repeat": 2,
+      "position": 78,
+      "prediction": "bike_1",
+      "latency_s": 0.03569040000002133
+    },
+    {
+      "repeat": 2,
+      "position": 79,
+      "prediction": "bike_1",
+      "latency_s": 0.039768099999491824
+    },
+    {
+      "repeat": 2,
+      "position": 80,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.03463030000057188
+    },
+    {
+      "repeat": 2,
+      "position": 81,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.023058600001604646
+    },
+    {
+      "repeat": 2,
+      "position": 82,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.023274700000911253
+    },
+    {
+      "repeat": 2,
+      "position": 83,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.02306280000084371
+    },
+    {
+      "repeat": 2,
+      "position": 84,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.022514100000989856
+    },
+    {
+      "repeat": 2,
+      "position": 85,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.02239259999987553
+    },
+    {
+      "repeat": 2,
+      "position": 86,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.02898559999994177
+    },
+    {
+      "repeat": 2,
+      "position": 87,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.02927300000010291
+    },
+    {
+      "repeat": 2,
+      "position": 88,
+      "prediction": "gas_company",
+      "latency_s": 0.03059190000021772
+    },
+    {
+      "repeat": 2,
+      "position": 89,
+      "prediction": "company_office",
+      "latency_s": 0.021761500000138767
+    },
+    {
+      "repeat": 2,
+      "position": 90,
+      "prediction": "company_office",
+      "latency_s": 0.02210709999963001
+    },
+    {
+      "repeat": 2,
+      "position": 91,
+      "prediction": "company_office",
+      "latency_s": 0.02280600000085542
+    },
+    {
+      "repeat": 2,
+      "position": 92,
+      "prediction": "company_office",
+      "latency_s": 0.021747200000390876
+    },
+    {
+      "repeat": 2,
+      "position": 93,
+      "prediction": "gas_company",
+      "latency_s": 0.029309100000318722
+    },
+    {
+      "repeat": 2,
+      "position": 94,
+      "prediction": "gas_company",
+      "latency_s": 0.02197419999902195
+    },
+    {
+      "repeat": 2,
+      "position": 95,
+      "prediction": "company_office",
+      "latency_s": 0.021929799999270472
+    },
+    {
+      "repeat": 2,
+      "position": 96,
+      "prediction": "film_rank",
+      "latency_s": 0.0215184999997291
+    },
+    {
+      "repeat": 2,
+      "position": 97,
+      "prediction": "film_rank",
+      "latency_s": 0.021444900001370115
+    },
+    {
+      "repeat": 2,
+      "position": 98,
+      "prediction": "film_rank",
+      "latency_s": 0.02512620000015886
+    },
+    {
+      "repeat": 2,
+      "position": 99,
+      "prediction": "film_rank",
+      "latency_s": 0.02179450000039651
+    },
+    {
+      "repeat": 2,
+      "position": 100,
+      "prediction": "film_rank",
+      "latency_s": 0.021560699999099597
+    },
+    {
+      "repeat": 2,
+      "position": 101,
+      "prediction": "film_rank",
+      "latency_s": 0.021689700000933954
+    },
+    {
+      "repeat": 2,
+      "position": 102,
+      "prediction": "film_rank",
+      "latency_s": 0.021370000000388245
+    },
+    {
+      "repeat": 2,
+      "position": 103,
+      "prediction": "film_rank",
+      "latency_s": 0.021462000000610715
+    },
+    {
+      "repeat": 2,
+      "position": 104,
+      "prediction": "formula_1",
+      "latency_s": 0.02194210000016028
+    },
+    {
+      "repeat": 2,
+      "position": 105,
+      "prediction": "formula_1",
+      "latency_s": 0.027784599998994963
+    },
+    {
+      "repeat": 2,
+      "position": 106,
+      "prediction": "formula_1",
+      "latency_s": 0.02175340000030701
+    },
+    {
+      "repeat": 2,
+      "position": 107,
+      "prediction": "formula_1",
+      "latency_s": 0.021633199999996577
+    },
+    {
+      "repeat": 2,
+      "position": 108,
+      "prediction": "formula_1",
+      "latency_s": 0.021866000000954955
+    },
+    {
+      "repeat": 2,
+      "position": 109,
+      "prediction": "formula_1",
+      "latency_s": 0.022125200001028134
+    },
+    {
+      "repeat": 2,
+      "position": 110,
+      "prediction": "formula_1",
+      "latency_s": 0.021902500000578584
+    },
+    {
+      "repeat": 2,
+      "position": 111,
+      "prediction": "formula_1",
+      "latency_s": 0.021459100000356557
+    },
+    {
+      "repeat": 2,
+      "position": 112,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.02158400000007532
+    },
+    {
+      "repeat": 2,
+      "position": 113,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021379800000431715
+    },
+    {
+      "repeat": 2,
+      "position": 114,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021625999999741907
+    },
+    {
+      "repeat": 2,
+      "position": 115,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.02195220000066911
+    },
+    {
+      "repeat": 2,
+      "position": 116,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021854100001291954
+    },
+    {
+      "repeat": 2,
+      "position": 117,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021751700000095298
+    },
+    {
+      "repeat": 2,
+      "position": 118,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021781800000098883
+    },
+    {
+      "repeat": 2,
+      "position": 119,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.029221600001619663
+    },
+    {
+      "repeat": 2,
+      "position": 120,
+      "prediction": "election_representative",
+      "latency_s": 0.021452500001032604
+    },
+    {
+      "repeat": 2,
+      "position": 121,
+      "prediction": "election_representative",
+      "latency_s": 0.02202910000050906
+    },
+    {
+      "repeat": 2,
+      "position": 122,
+      "prediction": "election_representative",
+      "latency_s": 0.022932699999728356
+    },
+    {
+      "repeat": 2,
+      "position": 123,
+      "prediction": "election_representative",
+      "latency_s": 0.021589500000118278
+    },
+    {
+      "repeat": 2,
+      "position": 124,
+      "prediction": "election_representative",
+      "latency_s": 0.021926199999143137
+    },
+    {
+      "repeat": 2,
+      "position": 125,
+      "prediction": "election_representative",
+      "latency_s": 0.02176589999908174
+    },
+    {
+      "repeat": 2,
+      "position": 126,
+      "prediction": "election_representative",
+      "latency_s": 0.02207989999988058
+    },
+    {
+      "repeat": 2,
+      "position": 127,
+      "prediction": "election_representative",
+      "latency_s": 0.021734899999501067
+    },
+    {
+      "repeat": 3,
+      "position": 0,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.021514800000659307
+    },
+    {
+      "repeat": 3,
+      "position": 1,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.02129109999987122
+    },
+    {
+      "repeat": 3,
+      "position": 2,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.021657500001310837
+    },
+    {
+      "repeat": 3,
+      "position": 3,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.02187460000095598
+    },
+    {
+      "repeat": 3,
+      "position": 4,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.02190089999930933
+    },
+    {
+      "repeat": 3,
+      "position": 5,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.022184700001162128
+    },
+    {
+      "repeat": 3,
+      "position": 6,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02482609999970009
+    },
+    {
+      "repeat": 3,
+      "position": 7,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.030040899999221438
+    },
+    {
+      "repeat": 3,
+      "position": 8,
+      "prediction": "baseball_1",
+      "latency_s": 0.022359000000506057
+    },
+    {
+      "repeat": 3,
+      "position": 9,
+      "prediction": "baseball_1",
+      "latency_s": 0.021633099999235128
+    },
+    {
+      "repeat": 3,
+      "position": 10,
+      "prediction": "baseball_1",
+      "latency_s": 0.025454900000113412
+    },
+    {
+      "repeat": 3,
+      "position": 11,
+      "prediction": "baseball_1",
+      "latency_s": 0.021583399999144603
+    },
+    {
+      "repeat": 3,
+      "position": 12,
+      "prediction": "baseball_1",
+      "latency_s": 0.021778399999675457
+    },
+    {
+      "repeat": 3,
+      "position": 13,
+      "prediction": "baseball_1",
+      "latency_s": 0.021941299999525654
+    },
+    {
+      "repeat": 3,
+      "position": 14,
+      "prediction": "baseball_1",
+      "latency_s": 0.022143800000776537
+    },
+    {
+      "repeat": 3,
+      "position": 15,
+      "prediction": "baseball_1",
+      "latency_s": 0.021895099998801015
+    },
+    {
+      "repeat": 3,
+      "position": 16,
+      "prediction": "insurance_policies",
+      "latency_s": 0.021757399999842164
+    },
+    {
+      "repeat": 3,
+      "position": 17,
+      "prediction": "insurance_policies",
+      "latency_s": 0.02157219999935478
+    },
+    {
+      "repeat": 3,
+      "position": 18,
+      "prediction": "insurance_policies",
+      "latency_s": 0.0214151000000129
+    },
+    {
+      "repeat": 3,
+      "position": 19,
+      "prediction": "insurance_policies",
+      "latency_s": 0.021805999998832704
+    },
+    {
+      "repeat": 3,
+      "position": 20,
+      "prediction": "insurance_policies",
+      "latency_s": 0.02298780000091938
+    },
+    {
+      "repeat": 3,
+      "position": 21,
+      "prediction": "insurance_policies",
+      "latency_s": 0.02193269999952463
+    },
+    {
+      "repeat": 3,
+      "position": 22,
+      "prediction": "insurance_policies",
+      "latency_s": 0.022078800000599585
+    },
+    {
+      "repeat": 3,
+      "position": 23,
+      "prediction": "cre_Drama_Workshop_Groups",
+      "latency_s": 0.022410999999920023
+    },
+    {
+      "repeat": 3,
+      "position": 24,
+      "prediction": "gas_company",
+      "latency_s": 0.02508470000066154
+    },
+    {
+      "repeat": 3,
+      "position": 25,
+      "prediction": "gas_company",
+      "latency_s": 0.022920900000826805
+    },
+    {
+      "repeat": 3,
+      "position": 26,
+      "prediction": "gas_company",
+      "latency_s": 0.022204400000191526
+    },
+    {
+      "repeat": 3,
+      "position": 27,
+      "prediction": "gas_company",
+      "latency_s": 0.022097799999755807
+    },
+    {
+      "repeat": 3,
+      "position": 28,
+      "prediction": "company_office",
+      "latency_s": 0.02183829999921727
+    },
+    {
+      "repeat": 3,
+      "position": 29,
+      "prediction": "company_office",
+      "latency_s": 0.022093600000516744
+    },
+    {
+      "repeat": 3,
+      "position": 30,
+      "prediction": "gas_company",
+      "latency_s": 0.02181910000035714
+    },
+    {
+      "repeat": 3,
+      "position": 31,
+      "prediction": "company_office",
+      "latency_s": 0.022562399999515037
+    },
+    {
+      "repeat": 3,
+      "position": 32,
+      "prediction": "flight_4",
+      "latency_s": 0.02193050000096264
+    },
+    {
+      "repeat": 3,
+      "position": 33,
+      "prediction": "flight_4",
+      "latency_s": 0.026548399999228423
+    },
+    {
+      "repeat": 3,
+      "position": 34,
+      "prediction": "flight_4",
+      "latency_s": 0.02683690000048955
+    },
+    {
+      "repeat": 3,
+      "position": 35,
+      "prediction": "flight_4",
+      "latency_s": 0.021936000001005596
+    },
+    {
+      "repeat": 3,
+      "position": 36,
+      "prediction": "flight_4",
+      "latency_s": 0.024345499999981257
+    },
+    {
+      "repeat": 3,
+      "position": 37,
+      "prediction": "flight_4",
+      "latency_s": 0.022937699999602046
+    },
+    {
+      "repeat": 3,
+      "position": 38,
+      "prediction": "flight_4",
+      "latency_s": 0.027164200000697747
+    },
+    {
+      "repeat": 3,
+      "position": 39,
+      "prediction": "flight_4",
+      "latency_s": 0.022519100000863546
+    },
+    {
+      "repeat": 3,
+      "position": 40,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.021986600000673207
+    },
+    {
+      "repeat": 3,
+      "position": 41,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02174899999954505
+    },
+    {
+      "repeat": 3,
+      "position": 42,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02231709999978193
+    },
+    {
+      "repeat": 3,
+      "position": 43,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.022872599998663645
+    },
+    {
+      "repeat": 3,
+      "position": 44,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.023717200001556193
+    },
+    {
+      "repeat": 3,
+      "position": 45,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02374450000024808
+    },
+    {
+      "repeat": 3,
+      "position": 46,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.02880410000034317
+    },
+    {
+      "repeat": 3,
+      "position": 47,
+      "prediction": "customers_and_invoices",
+      "latency_s": 0.029470999999830383
+    },
+    {
+      "repeat": 3,
+      "position": 48,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.02857399999993504
+    },
+    {
+      "repeat": 3,
+      "position": 49,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.023231199998917873
+    },
+    {
+      "repeat": 3,
+      "position": 50,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.02306740000130958
+    },
+    {
+      "repeat": 3,
+      "position": 51,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.023094599999240017
+    },
+    {
+      "repeat": 3,
+      "position": 52,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.023402299999361276
+    },
+    {
+      "repeat": 3,
+      "position": 53,
+      "prediction": "cre_Doc_Tracking_DB",
+      "latency_s": 0.02655349999986356
+    },
+    {
+      "repeat": 3,
+      "position": 54,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.02261209999960556
+    },
+    {
+      "repeat": 3,
+      "position": 55,
+      "prediction": "cre_Doc_Control_Systems",
+      "latency_s": 0.02325849999942875
+    },
+    {
+      "repeat": 3,
+      "position": 56,
+      "prediction": "company_employee",
+      "latency_s": 0.0225031999998464
+    },
+    {
+      "repeat": 3,
+      "position": 57,
+      "prediction": "gas_company",
+      "latency_s": 0.022436699999161647
+    },
+    {
+      "repeat": 3,
+      "position": 58,
+      "prediction": "company_office",
+      "latency_s": 0.02298989999871992
+    },
+    {
+      "repeat": 3,
+      "position": 59,
+      "prediction": "company_employee",
+      "latency_s": 0.022543700000824174
+    },
+    {
+      "repeat": 3,
+      "position": 60,
+      "prediction": "company_office",
+      "latency_s": 0.02308939999966242
+    },
+    {
+      "repeat": 3,
+      "position": 61,
+      "prediction": "gas_company",
+      "latency_s": 0.022517299999890383
+    },
+    {
+      "repeat": 3,
+      "position": 62,
+      "prediction": "company_office",
+      "latency_s": 0.02321529999971972
+    },
+    {
+      "repeat": 3,
+      "position": 63,
+      "prediction": "company_office",
+      "latency_s": 0.02579139999943436
+    },
+    {
+      "repeat": 3,
+      "position": 64,
+      "prediction": "school_finance",
+      "latency_s": 0.02798600000096485
+    },
+    {
+      "repeat": 3,
+      "position": 65,
+      "prediction": "school_finance",
+      "latency_s": 0.027929500000027474
+    },
+    {
+      "repeat": 3,
+      "position": 66,
+      "prediction": "school_finance",
+      "latency_s": 0.025991900000008172
+    },
+    {
+      "repeat": 3,
+      "position": 67,
+      "prediction": "school_finance",
+      "latency_s": 0.022221300001547206
+    },
+    {
+      "repeat": 3,
+      "position": 68,
+      "prediction": "school_finance",
+      "latency_s": 0.022964499999943655
+    },
+    {
+      "repeat": 3,
+      "position": 69,
+      "prediction": "school_finance",
+      "latency_s": 0.02323940000133007
+    },
+    {
+      "repeat": 3,
+      "position": 70,
+      "prediction": "school_finance",
+      "latency_s": 0.025229500000932603
+    },
+    {
+      "repeat": 3,
+      "position": 71,
+      "prediction": "school_finance",
+      "latency_s": 0.022754599998734193
+    },
+    {
+      "repeat": 3,
+      "position": 72,
+      "prediction": "bike_1",
+      "latency_s": 0.025365200001033372
+    },
+    {
+      "repeat": 3,
+      "position": 73,
+      "prediction": "bike_1",
+      "latency_s": 0.02780490000077407
+    },
+    {
+      "repeat": 3,
+      "position": 74,
+      "prediction": "bike_1",
+      "latency_s": 0.02341800000067451
+    },
+    {
+      "repeat": 3,
+      "position": 75,
+      "prediction": "bike_1",
+      "latency_s": 0.023089999998774147
+    },
+    {
+      "repeat": 3,
+      "position": 76,
+      "prediction": "bike_1",
+      "latency_s": 0.023299000000406522
+    },
+    {
+      "repeat": 3,
+      "position": 77,
+      "prediction": "bike_1",
+      "latency_s": 0.022399900000891648
+    },
+    {
+      "repeat": 3,
+      "position": 78,
+      "prediction": "bike_1",
+      "latency_s": 0.02256440000019211
+    },
+    {
+      "repeat": 3,
+      "position": 79,
+      "prediction": "bike_1",
+      "latency_s": 0.022668999999950756
+    },
+    {
+      "repeat": 3,
+      "position": 80,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.022651500001302338
+    },
+    {
+      "repeat": 3,
+      "position": 81,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.022500099999888334
+    },
+    {
+      "repeat": 3,
+      "position": 82,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.022313499999654596
+    },
+    {
+      "repeat": 3,
+      "position": 83,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.022141100000226288
+    },
+    {
+      "repeat": 3,
+      "position": 84,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.022625999999945634
+    },
+    {
+      "repeat": 3,
+      "position": 85,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.023060600000462728
+    },
+    {
+      "repeat": 3,
+      "position": 86,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.02277499999945576
+    },
+    {
+      "repeat": 3,
+      "position": 87,
+      "prediction": "behavior_monitoring",
+      "latency_s": 0.026240299999699346
+    },
+    {
+      "repeat": 3,
+      "position": 88,
+      "prediction": "gas_company",
+      "latency_s": 0.023199700000986923
+    },
+    {
+      "repeat": 3,
+      "position": 89,
+      "prediction": "company_office",
+      "latency_s": 0.02230299999973795
+    },
+    {
+      "repeat": 3,
+      "position": 90,
+      "prediction": "company_office",
+      "latency_s": 0.02525900000000547
+    },
+    {
+      "repeat": 3,
+      "position": 91,
+      "prediction": "company_office",
+      "latency_s": 0.022344599999996717
+    },
+    {
+      "repeat": 3,
+      "position": 92,
+      "prediction": "company_office",
+      "latency_s": 0.02278400000068359
+    },
+    {
+      "repeat": 3,
+      "position": 93,
+      "prediction": "gas_company",
+      "latency_s": 0.02251550000073621
+    },
+    {
+      "repeat": 3,
+      "position": 94,
+      "prediction": "gas_company",
+      "latency_s": 0.022413299999243463
+    },
+    {
+      "repeat": 3,
+      "position": 95,
+      "prediction": "company_office",
+      "latency_s": 0.022625499999776366
+    },
+    {
+      "repeat": 3,
+      "position": 96,
+      "prediction": "film_rank",
+      "latency_s": 0.02686810000159312
+    },
+    {
+      "repeat": 3,
+      "position": 97,
+      "prediction": "film_rank",
+      "latency_s": 0.022248600000239094
+    },
+    {
+      "repeat": 3,
+      "position": 98,
+      "prediction": "film_rank",
+      "latency_s": 0.024136100000760052
+    },
+    {
+      "repeat": 3,
+      "position": 99,
+      "prediction": "film_rank",
+      "latency_s": 0.027526899999429588
+    },
+    {
+      "repeat": 3,
+      "position": 100,
+      "prediction": "film_rank",
+      "latency_s": 0.02446340000096825
+    },
+    {
+      "repeat": 3,
+      "position": 101,
+      "prediction": "film_rank",
+      "latency_s": 0.022431400000641588
+    },
+    {
+      "repeat": 3,
+      "position": 102,
+      "prediction": "film_rank",
+      "latency_s": 0.022098600000390434
+    },
+    {
+      "repeat": 3,
+      "position": 103,
+      "prediction": "film_rank",
+      "latency_s": 0.021940800001175376
+    },
+    {
+      "repeat": 3,
+      "position": 104,
+      "prediction": "formula_1",
+      "latency_s": 0.022441299999627518
+    },
+    {
+      "repeat": 3,
+      "position": 105,
+      "prediction": "formula_1",
+      "latency_s": 0.022437400000853813
+    },
+    {
+      "repeat": 3,
+      "position": 106,
+      "prediction": "formula_1",
+      "latency_s": 0.027712000000974513
+    },
+    {
+      "repeat": 3,
+      "position": 107,
+      "prediction": "formula_1",
+      "latency_s": 0.02220379999926081
+    },
+    {
+      "repeat": 3,
+      "position": 108,
+      "prediction": "formula_1",
+      "latency_s": 0.022689399998853332
+    },
+    {
+      "repeat": 3,
+      "position": 109,
+      "prediction": "formula_1",
+      "latency_s": 0.022214099999473547
+    },
+    {
+      "repeat": 3,
+      "position": 110,
+      "prediction": "formula_1",
+      "latency_s": 0.02207540000017616
+    },
+    {
+      "repeat": 3,
+      "position": 111,
+      "prediction": "formula_1",
+      "latency_s": 0.02238030000080471
+    },
+    {
+      "repeat": 3,
+      "position": 112,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021962999999232125
+    },
+    {
+      "repeat": 3,
+      "position": 113,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.02211669999996957
+    },
+    {
+      "repeat": 3,
+      "position": 114,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.02255650000006426
+    },
+    {
+      "repeat": 3,
+      "position": 115,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021899600000324426
+    },
+    {
+      "repeat": 3,
+      "position": 116,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.023012599998764927
+    },
+    {
+      "repeat": 3,
+      "position": 117,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.022187999999005115
+    },
+    {
+      "repeat": 3,
+      "position": 118,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.02248150000013993
+    },
+    {
+      "repeat": 3,
+      "position": 119,
+      "prediction": "tracking_share_transactions",
+      "latency_s": 0.021975600000587292
+    },
+    {
+      "repeat": 3,
+      "position": 120,
+      "prediction": "election_representative",
+      "latency_s": 0.02212099999997008
+    },
+    {
+      "repeat": 3,
+      "position": 121,
+      "prediction": "election_representative",
+      "latency_s": 0.022235899999941466
+    },
+    {
+      "repeat": 3,
+      "position": 122,
+      "prediction": "election_representative",
+      "latency_s": 0.02228790000117442
+    },
+    {
+      "repeat": 3,
+      "position": 123,
+      "prediction": "election_representative",
+      "latency_s": 0.022216200000912067
+    },
+    {
+      "repeat": 3,
+      "position": 124,
+      "prediction": "election_representative",
+      "latency_s": 0.022789599999669008
+    },
+    {
+      "repeat": 3,
+      "position": 125,
+      "prediction": "election_representative",
+      "latency_s": 0.022620100000494858
+    },
+    {
+      "repeat": 3,
+      "position": 126,
+      "prediction": "election_representative",
+      "latency_s": 0.022420499999498134
+    },
+    {
+      "repeat": 3,
+      "position": 127,
+      "prediction": "election_representative",
+      "latency_s": 0.022689299999910872
+    }
+  ],
+  "throughput_repeats_qps": {
+    "1": [
+      39.41554142482317,
+      32.352021537548346,
+      35.965240606463354
+    ],
+    "16": [
+      396.99930556184336,
+      412.3965102228985,
+      394.6715638827679
+    ],
+    "64": [
+      479.5566498753928,
+      474.85917457745103,
+      480.99053989420963
+    ]
+  }
+}
