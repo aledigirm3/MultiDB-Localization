@@ -1,0 +1,18 @@
+{
+  "doc_path": {
+    "path": "datasets\\BIRDdev\\doc.json",
+    "sha256": "39cf42f67ea9ff85138864be6cf17b2c1aea48e3f6633bbd51f8d9cb5e24f98b"
+  },
+  "descriptions_path": {
+    "path": "src\\DB_retrieval\\DB_descriptions\\BIRDdev_DB_descriptions.json",
+    "sha256": "ea101e518d186ffed39dbc23e4cd6f70fe11b9491f77a49f43a48e19f635f685"
+  },
+  "questions_path": {
+    "path": "datasets\\BIRDdev\\dev.json",
+    "sha256": "507a3aef3ca16fc7a54a0f99fe03f35f7990439932916e84756a398303786032"
+  },
+  "archive": {
+    "path": "results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\BIRDdev_DB_extractor.json",
+    "sha256": "84eec16367fee73c929186b9f064e5a79faa52589ef1ede6db4cef8d1ece69c3"
+  }
+}

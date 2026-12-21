@@ -1,0 +1,18 @@
+{
+  "doc_path": {
+    "path": "datasets\\BEAVER\\doc.json",
+    "sha256": "b95e57281d0dab0cf6e3e18a9f1c119700733b324001f37e436519af94c7e008"
+  },
+  "descriptions_path": {
+    "path": "src\\DB_retrieval\\DB_descriptions\\BEAVER_DB_descriptions.json",
+    "sha256": "72f1bcd04e5c794eddc49211d854741ad9ef9ba73dad3b292b519d428952ae63"
+  },
+  "questions_path": {
+    "path": "datasets\\BEAVER\\dev.json",
+    "sha256": "808a12d60f5a4e19436dd49d7df7f028920b053b9ed54338a053d77f06472f0f"
+  },
+  "archive": {
+    "path": "results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\BEAVER_DB_extractor.json",
+    "sha256": "c7e8898183fe442dcb9c84f789a05aa0bd4e32506e6c42c82db1c33b37a23c67"
+  }
+}

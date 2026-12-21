@@ -1,0 +1,18 @@
+{
+  "doc_path": {
+    "path": "datasets\\SPIDERdev1.0\\doc.json",
+    "sha256": "881f4698a24ac94212c08026e1ee5ecedb7eb91a1bcacd436ff0c4a6b05c60ff"
+  },
+  "descriptions_path": {
+    "path": "src\\DB_retrieval\\DB_descriptions\\SPIDERdev1_DB_descriptions.json",
+    "sha256": "6e24517f9ccc2747ea439b354f4c9016c53ed3facf1ea46a28f1a6207424a2c9"
+  },
+  "questions_path": {
+    "path": "datasets\\SPIDERdev1.0\\dev.json",
+    "sha256": "7770d539e4093291a9e7dc383deeb6c09410be566b5542c044b65a291c28eb0e"
+  },
+  "archive": {
+    "path": "results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\SPIDERdev1_DB_extractor.json",
+    "sha256": "3dfe2461cc7937f40018a2c471e11a7d543dc0a1cd18f263a24dc9e00efb9141"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "datasets/SQALE3/dev.json": {
+    "bytes": 30148597,
+    "sha256": "ae933ae9f93aaf1facc1777bb90900b844fed833bf29f9d6b4118f41d55a628a"
+  },
+  "datasets/SQALE3/dev_tables.json": {
+    "bytes": 505367536,
+    "sha256": "480c5f27a17856f6fe5aaceadf1105263ed7c56eb73234af97db1ccd4b6095d3"
+  },
+  "datasets/SQALE3-ambiguous/dev.json": {
+    "bytes": 2311084,
+    "sha256": "968a6505b02b8c32a7d7432fc74680c1979b083a2c76822af1228487059e14e6"
+  },
+  "datasets/SQALE3-ambiguous/dev_tables.json": {
+    "bytes": 958807854,
+    "sha256": "3bc0a707bc33887bd30771095668824790c1d524c61317a5ca4f72a0b7485754"
+  },
+  "datasets/SQALE3-ambiguous/doc.json": {
+    "bytes": 4080695693,
+    "sha256": "18e3567ea3adb487c115362c334c768a16faf4968b1f16184e199e11d3fbdff2"
+  },
+  "datasets/SQALE3-ambiguous/ambiguity_metadata.json": {
+    "bytes": 78002846,
+    "sha256": "6a45b9c1870386fcb7a29a619ae6cfdf328aeec9596d62a7997b7a66e58fc2b2"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "questions": 4281,
+  "archive_family_errors": 2401,
+  "full_prediction_agreement": 4281,
+  "family_changed_count": 0,
+  "max_disagreement_fused_gap": 0.0,
+  "gold_family_rank": {
+    "description": {
+      "mean": 669.1915868388172,
+      "median": 295,
+      "top1": 43,
+      "top5": 138,
+      "top10": 217,
+      "top1_including_ties": 43
+    },
+    "dense_table": {
+      "mean": 189.6334860474802,
+      "median": 25,
+      "top1": 219,
+      "top5": 637,
+      "top10": 887,
+      "top1_including_ties": 219
+    },
+    "bm25": {
+      "mean": 218.7017909204498,
+      "median": 25,
+      "top1": 287,
+      "top5": 678,
+      "top10": 883,
+      "top1_including_ties": 287
+    },
+    "fused": {
+      "mean": 133.68179925031237,
+      "median": 14,
+      "top1": 0,
+      "top5": 762,
+      "top10": 1071,
+      "top1_including_ties": 0
+    }
+  },
+  "configurations": {
+    "description_only": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "dense_table_only": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "bm25_value_only": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "dense_description": [
+      0.3333333333333333,
+      0.6666666666666666,
+      0.0
+    ],
+    "dense_bm25": [
+      0.0,
+      0.6666666666666666,
+      0.3333333333333333
+    ],
+    "description_bm25": [
+      0.5,
+      0.0,
+      0.5
+    ],
+    "full_hybrid": [
+      0.25,
+      0.5,
+      0.25
+    ]
+  },
+  "any_channel_top1": 506,
+  "no_channel_top1": 1895,
+  "any_channel_top1_including_ties": 506
+}

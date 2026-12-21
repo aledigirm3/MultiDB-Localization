@@ -1,0 +1,18 @@
+{
+  "doc_path": {
+    "path": "datasets\\ARCHER\\doc.json",
+    "sha256": "33ed99a4fa3edfe1554536ff70cc03292cafdf507973c9b26c18ddcff34a5539"
+  },
+  "descriptions_path": {
+    "path": "src\\DB_retrieval\\DB_descriptions\\ARCHER_DB_descriptions.json",
+    "sha256": "aef264051d932f0526d43f4f71ff3b579ea38ad08e29d68356313eaf24dc7c74"
+  },
+  "questions_path": {
+    "path": "datasets\\ARCHER\\dev.json",
+    "sha256": "b59fc7aa9a7a366d9e28a72906bc115e0adb18271fd48bdc47a15204b9925694"
+  },
+  "archive": {
+    "path": "results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\ARCHER_DB_extractor.json",
+    "sha256": "e96e3356c6ab322bf3414f93a7b821748827c22295fd02a3ae8ae481b3e17f97"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "archive_exact_predictions_verified": 4281,
+  "error_family_ranks_verified": 2401,
+  "ablation_prediction_rows_verified": 29967,
+  "single_latency_predictions_verified": 24,
+  "small_catalog_prediction_agreement": 512,
+  "all_database_schema_counts_verified": 10938,
+  "score_matrix_shape": [
+    4281,
+    10938
+  ],
+  "score_matrices_sha256": {
+    "description": "41735089452bbae96baa1384ec8819fc68f694daf27ca234e5d0fa6da7eb9de3",
+    "dense_table": "03004e445484e4feed5a2f269a7d74d2c88846f3b6ce62731e836d3ef7336cf3",
+    "bm25": "36168f27644423ae7494177b5ce093567604d28764f285b81343bf9e212971bd"
+  },
+  "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+  "python": "3.12.7",
+  "torch": "2.6.0+cu118",
+  "transformers": "4.50.3",
+  "sentence_transformers": "4.0.2",
+  "scipy": "1.13.1"
+}

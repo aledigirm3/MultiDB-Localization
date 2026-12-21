@@ -1,0 +1,26 @@
+{
+  "databases": 10938,
+  "tables": 1288407,
+  "questions": 4281,
+  "timing_questions": 24,
+  "median_latency_s": 1.7878673000000163,
+  "p95_latency_s": 2.2064848250006888,
+  "latency_archive_agreement": 24,
+  "full_index_bytes": 6138488574,
+  "dense_payload_bytes": 5322117120,
+  "index_files_bytes": {
+    "names.json": 240641,
+    "vocab.json": 11514033,
+    "bm25_indices.npy": 396291228,
+    "bm25_indptr.npy": 1726556,
+    "bm25_freqs.npy": 396291228,
+    "table_lengths.npy": 5153756,
+    "table_db.npy": 5153756,
+    "table_vectors.npy": 5277315200,
+    "description_vectors.npy": 44802176
+  },
+  "index_build_s": 2716.778082899998,
+  "dense_scoring_s_this_session": 12.642701099999613,
+  "bm25_scoring_s": 277.7843354999468,
+  "source_scan_and_extraction_s": 87.8207838000003
+}

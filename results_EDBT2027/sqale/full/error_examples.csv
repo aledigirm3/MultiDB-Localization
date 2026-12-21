@@ -1,0 +1,4 @@
+﻿question_id,question,sql,gold_family,predicted_family,description_rank,dense_table_rank,bm25_rank,fused_rank
+1854,"Which employees belong to the 'Inspection Services' department, and what are their names and roles?","SELECT name, role FROM staff WHERE department = 'Inspection Services';",schema_007802,schema_002878,1211,1,171,13
+2408,What is the average session duration for users browsing with the Safari web browser?,SELECT AVG(Avg_Session_Time) AS avg_session_time FROM AD_BROWSER_METRICS WHERE Browser_Name = 'Safari';,schema_004159,schema_007913,1761,16,1,5
+167,Who are the instructors? List their full names and email addresses to verify contact details for upcoming training sessions.,"SELECT FullName, Email FROM User WHERE Role = 'Instructor';",schema_014915,schema_021107,325,134,606,155

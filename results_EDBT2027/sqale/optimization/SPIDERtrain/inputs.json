@@ -1,0 +1,18 @@
+{
+  "doc_path": {
+    "path": "datasets\\SPIDERtrain\\doc.json",
+    "sha256": "74afb628bdc9600443cdbffa2d256dfdc2512454dd10a793a7e37fad052449e3"
+  },
+  "descriptions_path": {
+    "path": "src\\DB_retrieval\\DB_descriptions\\SPIDERtrain_DB_descriptions.json",
+    "sha256": "96ea96e2484deba58952819e58fc507b333dabee0cad9687e1cb21b08d7e9f51"
+  },
+  "questions_path": {
+    "path": "datasets\\SPIDERtrain\\dev.json",
+    "sha256": "c43d0d72e59e1a9e1a60837da9bf70d5a6277226bdb7f634d544f380646f527a"
+  },
+  "archive": {
+    "path": "results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\SPIDERtrain_DB_extractor.json",
+    "sha256": "42cfb44bcf061a1c2c4eb9922ea273ddcd8cbc86c222acab9c1d2c6748671078"
+  }
+}

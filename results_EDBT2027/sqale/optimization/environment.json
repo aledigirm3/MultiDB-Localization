@@ -1,0 +1,6 @@
+{
+  "torch": "2.6.0+cu118",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "encoder": "BAAI/bge-large-en-v1.5",
+  "seed": 2027
+}
