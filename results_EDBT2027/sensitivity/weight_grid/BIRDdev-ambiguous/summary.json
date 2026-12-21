@@ -1,0 +1,89 @@
+{
+  "questions": 126,
+  "candidate_databases": 27,
+  "published": {
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "correct": 103,
+    "accuracy": 0.8174603174603174,
+    "family_correct": 124,
+    "family_accuracy": 0.9841269841269841,
+    "clone_given_family": 0.8306451612903226
+  },
+  "within_one_weight_transfer_accuracy_range": [
+    0.8095238095238095,
+    0.8253968253968254
+  ],
+  "best_on_this_workload_descriptive_only": {
+    "weights": [
+      0.25,
+      0.4,
+      0.35
+    ],
+    "correct": 106,
+    "accuracy": 0.8412698412698413,
+    "family_correct": 124,
+    "family_accuracy": 0.9841269841269841,
+    "clone_given_family": 0.8548387096774194
+  },
+  "bm25": {
+    "drop_digits_two_values": {
+      "correct": 103,
+      "accuracy": 0.8174603174603174,
+      "family_correct": 124,
+      "family_accuracy": 0.9841269841269841,
+      "clone_given_family": 0.8306451612903226,
+      "predictions_changed": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0
+    },
+    "drop_digits_one_value": {
+      "correct": 102,
+      "accuracy": 0.8095238095238095,
+      "family_correct": 124,
+      "family_accuracy": 0.9841269841269841,
+      "clone_given_family": 0.8225806451612904,
+      "predictions_changed": 3,
+      "wrong_to_correct": 1,
+      "correct_to_wrong": 2
+    },
+    "keep_digits_two_values": {
+      "correct": 104,
+      "accuracy": 0.8253968253968254,
+      "family_correct": 125,
+      "family_accuracy": 0.9920634920634921,
+      "clone_given_family": 0.832,
+      "predictions_changed": 4,
+      "wrong_to_correct": 2,
+      "correct_to_wrong": 1
+    },
+    "keep_digits_one_value": {
+      "correct": 104,
+      "accuracy": 0.8253968253968254,
+      "family_correct": 125,
+      "family_accuracy": 0.9920634920634921,
+      "clone_given_family": 0.832,
+      "predictions_changed": 6,
+      "wrong_to_correct": 3,
+      "correct_to_wrong": 2
+    }
+  },
+  "birdtrain_ambiguous_weights": {
+    "weights": [
+      0.1,
+      0.65,
+      0.25
+    ],
+    "correct": 102,
+    "accuracy": 0.8095238095238095,
+    "family_correct": 124,
+    "family_accuracy": 0.9841269841269841,
+    "clone_given_family": 0.8225806451612904,
+    "predictions_changed": 3,
+    "wrong_to_correct": 1,
+    "correct_to_wrong": 2
+  }
+}

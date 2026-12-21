@@ -1,0 +1,38 @@
+{
+  "inputs": {
+    "documents": {
+      "path": "C:\\Users\\aless\\dev\\NLQ-Tables\\datasets\\BIRDdev-ambiguous\\doc.json",
+      "sha256": "bbfc37a2cc2b8c2696e6baec582638735fc87cb45fa3a78721a3820639617fa0"
+    },
+    "descriptions": {
+      "path": "C:\\Users\\aless\\dev\\NLQ-Tables\\src\\DB_retrieval\\DB_descriptions\\BIRDdev_DB_descriptions_ambiguous.json",
+      "sha256": "53f4710ebcbdb265b8e2d6e36b2de7aa719e74ee745d82dec8f11727ec69f304"
+    },
+    "questions": {
+      "path": "C:\\Users\\aless\\dev\\NLQ-Tables\\datasets\\BIRDdev-ambiguous\\dev.json",
+      "sha256": "b64b03e041d1564d9039d4362efc266fc4888fe4369949f0eb277913d7540230"
+    },
+    "reference": {
+      "path": "C:\\Users\\aless\\dev\\NLQ-Tables\\results_DB_retrieval_tune_BIRDtrain\\DB_retrieval\\BIRDdev_DB_extractor_ambiguous.json",
+      "sha256": "c71ead541451354e12ec628ec640f4db4475e32aa6ad278d8ab66d30013e4d3f"
+    }
+  },
+  "embedding_model": "BAAI/bge-large-en-v1.5",
+  "device": "cuda",
+  "torch": "2.6.0+cu118",
+  "retriever_sha256": "e320dbf174eb0a729f8865c78bb4632d8315a6872c70acbf31ef66158e41ed8e",
+  "preprocessing_sha256": "0d54144478e1344b3bdcca9f32c5cf9bfbcba99af20eaa56d0532904dade1237",
+  "benchmark_scorer_sha256": "c6de444d403eb2dd831b7b06c200db46b02d043ebdc99734bfbe4981cebca99d",
+  "experiment_sha256": "0da53f5dac8e36615db08d0a46fae7fd60efcd92e4efb7ffd5552e93f97f34ac",
+  "channels": [
+    "description",
+    "dense_table",
+    "drop_digits_two_values"
+  ],
+  "bm25_cases": [
+    "drop_digits_two_values",
+    "drop_digits_one_value",
+    "keep_digits_two_values",
+    "keep_digits_one_value"
+  ]
+}

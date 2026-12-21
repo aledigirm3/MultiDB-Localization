@@ -1,0 +1,2774 @@
+[
+  {
+    "weights": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 23,
+    "family_accuracy": 0.8214285714285714,
+    "clone_given_family": 0.8695652173913043
+  },
+  {
+    "weights": [
+      0.0,
+      0.05,
+      0.95
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.8333333333333334
+  },
+  {
+    "weights": [
+      0.0,
+      0.1,
+      0.9
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.8333333333333334
+  },
+  {
+    "weights": [
+      0.0,
+      0.15,
+      0.85
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.8333333333333334
+  },
+  {
+    "weights": [
+      0.0,
+      0.2,
+      0.8
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.8333333333333334
+  },
+  {
+    "weights": [
+      0.0,
+      0.25,
+      0.75
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.8333333333333334
+  },
+  {
+    "weights": [
+      0.0,
+      0.3,
+      0.7
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.84
+  },
+  {
+    "weights": [
+      0.0,
+      0.35,
+      0.65
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.0,
+      0.4,
+      0.6
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.0,
+      0.45,
+      0.55
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.0,
+      0.55,
+      0.45
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.0,
+      0.6,
+      0.4
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.0,
+      0.65,
+      0.35
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.0,
+      0.7,
+      0.3
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.0,
+      0.75,
+      0.25
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.0,
+      0.8,
+      0.2
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.7857142857142857
+  },
+  {
+    "weights": [
+      0.0,
+      0.85,
+      0.15
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.75
+  },
+  {
+    "weights": [
+      0.0,
+      0.9,
+      0.1
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7407407407407407
+  },
+  {
+    "weights": [
+      0.0,
+      0.95,
+      0.05
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7407407407407407
+  },
+  {
+    "weights": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.05,
+      0.0,
+      0.95
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 23,
+    "family_accuracy": 0.8214285714285714,
+    "clone_given_family": 0.8695652173913043
+  },
+  {
+    "weights": [
+      0.05,
+      0.05,
+      0.9
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.8333333333333334
+  },
+  {
+    "weights": [
+      0.05,
+      0.1,
+      0.85
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.8333333333333334
+  },
+  {
+    "weights": [
+      0.05,
+      0.15,
+      0.8
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.8333333333333334
+  },
+  {
+    "weights": [
+      0.05,
+      0.2,
+      0.75
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.875
+  },
+  {
+    "weights": [
+      0.05,
+      0.25,
+      0.7
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.88
+  },
+  {
+    "weights": [
+      0.05,
+      0.3,
+      0.65
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.05,
+      0.35,
+      0.6
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9615384615384616
+  },
+  {
+    "weights": [
+      0.05,
+      0.4,
+      0.55
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9629629629629629
+  },
+  {
+    "weights": [
+      0.05,
+      0.45,
+      0.5
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9629629629629629
+  },
+  {
+    "weights": [
+      0.05,
+      0.5,
+      0.45
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9629629629629629
+  },
+  {
+    "weights": [
+      0.05,
+      0.55,
+      0.4
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.05,
+      0.6,
+      0.35
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.05,
+      0.65,
+      0.3
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.05,
+      0.7,
+      0.25
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.05,
+      0.75,
+      0.2
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.05,
+      0.8,
+      0.15
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.7857142857142857
+  },
+  {
+    "weights": [
+      0.05,
+      0.85,
+      0.1
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7777777777777778
+  },
+  {
+    "weights": [
+      0.05,
+      0.9,
+      0.05
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.05,
+      0.95,
+      0.0
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6666666666666666
+  },
+  {
+    "weights": [
+      0.1,
+      0.0,
+      0.9
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.875
+  },
+  {
+    "weights": [
+      0.1,
+      0.05,
+      0.85
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.1,
+      0.1,
+      0.8
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.1,
+      0.15,
+      0.75
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.1,
+      0.2,
+      0.7
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.1,
+      0.25,
+      0.65
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.1,
+      0.3,
+      0.6
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.1,
+      0.35,
+      0.55
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9629629629629629
+  },
+  {
+    "weights": [
+      0.1,
+      0.4,
+      0.5
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.1,
+      0.45,
+      0.45
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9629629629629629
+  },
+  {
+    "weights": [
+      0.1,
+      0.5,
+      0.4
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.1,
+      0.55,
+      0.35
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.1,
+      0.6,
+      0.3
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.1,
+      0.65,
+      0.25
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.1,
+      0.7,
+      0.2
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.1,
+      0.75,
+      0.15
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.1,
+      0.8,
+      0.1
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.1,
+      0.85,
+      0.05
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.1,
+      0.9,
+      0.0
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6666666666666666
+  },
+  {
+    "weights": [
+      0.15,
+      0.0,
+      0.85
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.15,
+      0.05,
+      0.8
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.15,
+      0.1,
+      0.75
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.15,
+      0.15,
+      0.7
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.15,
+      0.2,
+      0.65
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.15,
+      0.25,
+      0.6
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.15,
+      0.3,
+      0.55
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.15,
+      0.35,
+      0.5
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9629629629629629
+  },
+  {
+    "weights": [
+      0.15,
+      0.4,
+      0.45
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9629629629629629
+  },
+  {
+    "weights": [
+      0.15,
+      0.45,
+      0.4
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.15,
+      0.5,
+      0.35
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.15,
+      0.55,
+      0.3
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.15,
+      0.6,
+      0.25
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.15,
+      0.65,
+      0.2
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.15,
+      0.7,
+      0.15
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.75
+  },
+  {
+    "weights": [
+      0.15,
+      0.75,
+      0.1
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.15,
+      0.8,
+      0.05
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.15,
+      0.85,
+      0.0
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.2,
+      0.0,
+      0.8
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.2,
+      0.05,
+      0.75
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.2,
+      0.1,
+      0.7
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.2,
+      0.15,
+      0.65
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.2,
+      0.2,
+      0.6
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.2,
+      0.25,
+      0.55
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.2,
+      0.3,
+      0.5
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.2,
+      0.35,
+      0.45
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.2,
+      0.4,
+      0.4
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.2,
+      0.45,
+      0.35
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.2,
+      0.5,
+      0.3
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.2,
+      0.55,
+      0.25
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.2,
+      0.6,
+      0.2
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.7857142857142857
+  },
+  {
+    "weights": [
+      0.2,
+      0.65,
+      0.15
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.75
+  },
+  {
+    "weights": [
+      0.2,
+      0.7,
+      0.1
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.2,
+      0.75,
+      0.05
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.2,
+      0.8,
+      0.0
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.25,
+      0.0,
+      0.75
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 24,
+    "family_accuracy": 0.8571428571428571,
+    "clone_given_family": 0.9166666666666666
+  },
+  {
+    "weights": [
+      0.25,
+      0.05,
+      0.7
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.25,
+      0.1,
+      0.65
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.25,
+      0.15,
+      0.6
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.25,
+      0.2,
+      0.55
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.25,
+      0.25,
+      0.5
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.25,
+      0.3,
+      0.45
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.25,
+      0.35,
+      0.4
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9285714285714286
+  },
+  {
+    "weights": [
+      0.25,
+      0.4,
+      0.35
+    ],
+    "correct": 27,
+    "accuracy": 0.9642857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9642857142857143
+  },
+  {
+    "weights": [
+      0.25,
+      0.45,
+      0.3
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9285714285714286
+  },
+  {
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.25,
+      0.55,
+      0.2
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.25,
+      0.6,
+      0.15
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.75
+  },
+  {
+    "weights": [
+      0.25,
+      0.65,
+      0.1
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7407407407407407
+  },
+  {
+    "weights": [
+      0.25,
+      0.7,
+      0.05
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.25,
+      0.75,
+      0.0
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.3,
+      0.0,
+      0.7
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.3,
+      0.05,
+      0.65
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.3,
+      0.1,
+      0.6
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.3,
+      0.15,
+      0.55
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.3,
+      0.2,
+      0.5
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.3,
+      0.25,
+      0.45
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.3,
+      0.3,
+      0.4
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.3,
+      0.35,
+      0.35
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "correct": 26,
+    "accuracy": 0.9285714285714286,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9285714285714286
+  },
+  {
+    "weights": [
+      0.3,
+      0.45,
+      0.25
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.3,
+      0.5,
+      0.2
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.3,
+      0.55,
+      0.15
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.7857142857142857
+  },
+  {
+    "weights": [
+      0.3,
+      0.6,
+      0.1
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7407407407407407
+  },
+  {
+    "weights": [
+      0.3,
+      0.65,
+      0.05
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6666666666666666
+  },
+  {
+    "weights": [
+      0.3,
+      0.7,
+      0.0
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.35,
+      0.0,
+      0.65
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 25,
+    "family_accuracy": 0.8928571428571429,
+    "clone_given_family": 0.92
+  },
+  {
+    "weights": [
+      0.35,
+      0.05,
+      0.6
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.35,
+      0.1,
+      0.55
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.35,
+      0.15,
+      0.5
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.9259259259259259
+  },
+  {
+    "weights": [
+      0.35,
+      0.2,
+      0.45
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.8888888888888888
+  },
+  {
+    "weights": [
+      0.35,
+      0.25,
+      0.4
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.35,
+      0.3,
+      0.35
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.35,
+      0.35,
+      0.3
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.35,
+      0.4,
+      0.25
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.35,
+      0.45,
+      0.2
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.35,
+      0.5,
+      0.15
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.35,
+      0.55,
+      0.1
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7407407407407407
+  },
+  {
+    "weights": [
+      0.35,
+      0.6,
+      0.05
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6666666666666666
+  },
+  {
+    "weights": [
+      0.35,
+      0.65,
+      0.0
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.4,
+      0.0,
+      0.6
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.4,
+      0.05,
+      0.55
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.9230769230769231
+  },
+  {
+    "weights": [
+      0.4,
+      0.1,
+      0.5
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.8888888888888888
+  },
+  {
+    "weights": [
+      0.4,
+      0.15,
+      0.45
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.4,
+      0.2,
+      0.4
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.4,
+      0.25,
+      0.35
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.4,
+      0.35,
+      0.25
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.4,
+      0.4,
+      0.2
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.4,
+      0.45,
+      0.15
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.4,
+      0.5,
+      0.1
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7407407407407407
+  },
+  {
+    "weights": [
+      0.4,
+      0.55,
+      0.05
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6666666666666666
+  },
+  {
+    "weights": [
+      0.4,
+      0.6,
+      0.0
+    ],
+    "correct": 16,
+    "accuracy": 0.5714285714285714,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.5925925925925926
+  },
+  {
+    "weights": [
+      0.45,
+      0.0,
+      0.55
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.8846153846153846
+  },
+  {
+    "weights": [
+      0.45,
+      0.05,
+      0.5
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.8888888888888888
+  },
+  {
+    "weights": [
+      0.45,
+      0.1,
+      0.45
+    ],
+    "correct": 25,
+    "accuracy": 0.8928571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8928571428571429
+  },
+  {
+    "weights": [
+      0.45,
+      0.15,
+      0.4
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.45,
+      0.2,
+      0.35
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.45,
+      0.25,
+      0.3
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.45,
+      0.3,
+      0.25
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.45,
+      0.35,
+      0.2
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.45,
+      0.4,
+      0.15
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.45,
+      0.45,
+      0.1
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7407407407407407
+  },
+  {
+    "weights": [
+      0.45,
+      0.5,
+      0.05
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6666666666666666
+  },
+  {
+    "weights": [
+      0.45,
+      0.55,
+      0.0
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.5,
+      0.0,
+      0.5
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.8888888888888888
+  },
+  {
+    "weights": [
+      0.5,
+      0.05,
+      0.45
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.5,
+      0.1,
+      0.4
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.5,
+      0.15,
+      0.35
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.5,
+      0.2,
+      0.3
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.5,
+      0.25,
+      0.25
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.5,
+      0.35,
+      0.15
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.8148148148148148
+  },
+  {
+    "weights": [
+      0.5,
+      0.4,
+      0.1
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.8148148148148148
+  },
+  {
+    "weights": [
+      0.5,
+      0.45,
+      0.05
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6666666666666666
+  },
+  {
+    "weights": [
+      0.5,
+      0.5,
+      0.0
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.55,
+      0.0,
+      0.45
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.55,
+      0.05,
+      0.4
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.55,
+      0.1,
+      0.35
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.55,
+      0.15,
+      0.3
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.55,
+      0.2,
+      0.25
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.55,
+      0.25,
+      0.2
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.55,
+      0.3,
+      0.15
+    ],
+    "correct": 22,
+    "accuracy": 0.7857142857142857,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.8148148148148148
+  },
+  {
+    "weights": [
+      0.55,
+      0.35,
+      0.1
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7777777777777778
+  },
+  {
+    "weights": [
+      0.55,
+      0.4,
+      0.05
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.55,
+      0.45,
+      0.0
+    ],
+    "correct": 15,
+    "accuracy": 0.5357142857142857,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.5555555555555556
+  },
+  {
+    "weights": [
+      0.6,
+      0.0,
+      0.4
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.6,
+      0.05,
+      0.35
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.6,
+      0.1,
+      0.3
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.6,
+      0.15,
+      0.25
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.6,
+      0.25,
+      0.15
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7407407407407407
+  },
+  {
+    "weights": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7777777777777778
+  },
+  {
+    "weights": [
+      0.6,
+      0.35,
+      0.05
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.6,
+      0.4,
+      0.0
+    ],
+    "correct": 14,
+    "accuracy": 0.5,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.5185185185185185
+  },
+  {
+    "weights": [
+      0.65,
+      0.0,
+      0.35
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.65,
+      0.05,
+      0.3
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.65,
+      0.1,
+      0.25
+    ],
+    "correct": 24,
+    "accuracy": 0.8571428571428571,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8571428571428571
+  },
+  {
+    "weights": [
+      0.65,
+      0.15,
+      0.2
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.65,
+      0.2,
+      0.15
+    ],
+    "correct": 21,
+    "accuracy": 0.75,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7777777777777778
+  },
+  {
+    "weights": [
+      0.65,
+      0.25,
+      0.1
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.65,
+      0.3,
+      0.05
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.65,
+      0.35,
+      0.0
+    ],
+    "correct": 13,
+    "accuracy": 0.4642857142857143,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.5
+  },
+  {
+    "weights": [
+      0.7,
+      0.0,
+      0.3
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.7,
+      0.05,
+      0.25
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.7,
+      0.1,
+      0.2
+    ],
+    "correct": 23,
+    "accuracy": 0.8214285714285714,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8214285714285714
+  },
+  {
+    "weights": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.7037037037037037
+  },
+  {
+    "weights": [
+      0.7,
+      0.2,
+      0.1
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.7,
+      0.25,
+      0.05
+    ],
+    "correct": 15,
+    "accuracy": 0.5357142857142857,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.5555555555555556
+  },
+  {
+    "weights": [
+      0.7,
+      0.3,
+      0.0
+    ],
+    "correct": 12,
+    "accuracy": 0.42857142857142855,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.46153846153846156
+  },
+  {
+    "weights": [
+      0.75,
+      0.0,
+      0.25
+    ],
+    "correct": 20,
+    "accuracy": 0.7142857142857143,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.7142857142857143
+  },
+  {
+    "weights": [
+      0.75,
+      0.05,
+      0.2
+    ],
+    "correct": 19,
+    "accuracy": 0.6785714285714286,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.6785714285714286
+  },
+  {
+    "weights": [
+      0.75,
+      0.1,
+      0.15
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6666666666666666
+  },
+  {
+    "weights": [
+      0.75,
+      0.15,
+      0.1
+    ],
+    "correct": 14,
+    "accuracy": 0.5,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.5185185185185185
+  },
+  {
+    "weights": [
+      0.75,
+      0.2,
+      0.05
+    ],
+    "correct": 13,
+    "accuracy": 0.4642857142857143,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.5
+  },
+  {
+    "weights": [
+      0.75,
+      0.25,
+      0.0
+    ],
+    "correct": 10,
+    "accuracy": 0.35714285714285715,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.38461538461538464
+  },
+  {
+    "weights": [
+      0.8,
+      0.0,
+      0.2
+    ],
+    "correct": 18,
+    "accuracy": 0.6428571428571429,
+    "family_correct": 28,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.6428571428571429
+  },
+  {
+    "weights": [
+      0.8,
+      0.05,
+      0.15
+    ],
+    "correct": 17,
+    "accuracy": 0.6071428571428571,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.6296296296296297
+  },
+  {
+    "weights": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "correct": 14,
+    "accuracy": 0.5,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.5384615384615384
+  },
+  {
+    "weights": [
+      0.8,
+      0.15,
+      0.05
+    ],
+    "correct": 12,
+    "accuracy": 0.42857142857142855,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.46153846153846156
+  },
+  {
+    "weights": [
+      0.8,
+      0.2,
+      0.0
+    ],
+    "correct": 10,
+    "accuracy": 0.35714285714285715,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.38461538461538464
+  },
+  {
+    "weights": [
+      0.85,
+      0.0,
+      0.15
+    ],
+    "correct": 15,
+    "accuracy": 0.5357142857142857,
+    "family_correct": 27,
+    "family_accuracy": 0.9642857142857143,
+    "clone_given_family": 0.5555555555555556
+  },
+  {
+    "weights": [
+      0.85,
+      0.05,
+      0.1
+    ],
+    "correct": 13,
+    "accuracy": 0.4642857142857143,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.5
+  },
+  {
+    "weights": [
+      0.85,
+      0.1,
+      0.05
+    ],
+    "correct": 12,
+    "accuracy": 0.42857142857142855,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.46153846153846156
+  },
+  {
+    "weights": [
+      0.85,
+      0.15,
+      0.0
+    ],
+    "correct": 10,
+    "accuracy": 0.35714285714285715,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.38461538461538464
+  },
+  {
+    "weights": [
+      0.9,
+      0.0,
+      0.1
+    ],
+    "correct": 12,
+    "accuracy": 0.42857142857142855,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.46153846153846156
+  },
+  {
+    "weights": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "correct": 11,
+    "accuracy": 0.39285714285714285,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.4230769230769231
+  },
+  {
+    "weights": [
+      0.9,
+      0.1,
+      0.0
+    ],
+    "correct": 10,
+    "accuracy": 0.35714285714285715,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.38461538461538464
+  },
+  {
+    "weights": [
+      0.95,
+      0.0,
+      0.05
+    ],
+    "correct": 10,
+    "accuracy": 0.35714285714285715,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.38461538461538464
+  },
+  {
+    "weights": [
+      0.95,
+      0.05,
+      0.0
+    ],
+    "correct": 10,
+    "accuracy": 0.35714285714285715,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.38461538461538464
+  },
+  {
+    "weights": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "correct": 10,
+    "accuracy": 0.35714285714285715,
+    "family_correct": 26,
+    "family_accuracy": 0.9285714285714286,
+    "clone_given_family": 0.38461538461538464
+  }
+]

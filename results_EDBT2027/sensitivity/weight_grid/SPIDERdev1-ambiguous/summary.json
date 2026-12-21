@@ -1,0 +1,89 @@
+{
+  "questions": 34,
+  "candidate_databases": 12,
+  "published": {
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "correct": 34,
+    "accuracy": 1.0,
+    "family_correct": 34,
+    "family_accuracy": 1.0,
+    "clone_given_family": 1.0
+  },
+  "within_one_weight_transfer_accuracy_range": [
+    0.9705882352941176,
+    1.0
+  ],
+  "best_on_this_workload_descriptive_only": {
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "correct": 34,
+    "accuracy": 1.0,
+    "family_correct": 34,
+    "family_accuracy": 1.0,
+    "clone_given_family": 1.0
+  },
+  "bm25": {
+    "drop_digits_two_values": {
+      "correct": 34,
+      "accuracy": 1.0,
+      "family_correct": 34,
+      "family_accuracy": 1.0,
+      "clone_given_family": 1.0,
+      "predictions_changed": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0
+    },
+    "drop_digits_one_value": {
+      "correct": 34,
+      "accuracy": 1.0,
+      "family_correct": 34,
+      "family_accuracy": 1.0,
+      "clone_given_family": 1.0,
+      "predictions_changed": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0
+    },
+    "keep_digits_two_values": {
+      "correct": 34,
+      "accuracy": 1.0,
+      "family_correct": 34,
+      "family_accuracy": 1.0,
+      "clone_given_family": 1.0,
+      "predictions_changed": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0
+    },
+    "keep_digits_one_value": {
+      "correct": 34,
+      "accuracy": 1.0,
+      "family_correct": 34,
+      "family_accuracy": 1.0,
+      "clone_given_family": 1.0,
+      "predictions_changed": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0
+    }
+  },
+  "birdtrain_ambiguous_weights": {
+    "weights": [
+      0.1,
+      0.65,
+      0.25
+    ],
+    "correct": 33,
+    "accuracy": 0.9705882352941176,
+    "family_correct": 34,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.9705882352941176,
+    "predictions_changed": 1,
+    "wrong_to_correct": 0,
+    "correct_to_wrong": 1
+  }
+}

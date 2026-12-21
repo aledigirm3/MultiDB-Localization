@@ -1,0 +1,89 @@
+{
+  "questions": 151,
+  "candidate_databases": 108,
+  "published": {
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "correct": 115,
+    "accuracy": 0.7615894039735099,
+    "family_correct": 136,
+    "family_accuracy": 0.9006622516556292,
+    "clone_given_family": 0.8455882352941176
+  },
+  "within_one_weight_transfer_accuracy_range": [
+    0.7350993377483444,
+    0.7682119205298014
+  ],
+  "best_on_this_workload_descriptive_only": {
+    "weights": [
+      0.0,
+      0.8,
+      0.2
+    ],
+    "correct": 118,
+    "accuracy": 0.7814569536423841,
+    "family_correct": 137,
+    "family_accuracy": 0.9072847682119205,
+    "clone_given_family": 0.8613138686131386
+  },
+  "bm25": {
+    "drop_digits_two_values": {
+      "correct": 115,
+      "accuracy": 0.7615894039735099,
+      "family_correct": 136,
+      "family_accuracy": 0.9006622516556292,
+      "clone_given_family": 0.8455882352941176,
+      "predictions_changed": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0
+    },
+    "drop_digits_one_value": {
+      "correct": 107,
+      "accuracy": 0.7086092715231788,
+      "family_correct": 133,
+      "family_accuracy": 0.8807947019867549,
+      "clone_given_family": 0.8045112781954887,
+      "predictions_changed": 9,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 8
+    },
+    "keep_digits_two_values": {
+      "correct": 113,
+      "accuracy": 0.7483443708609272,
+      "family_correct": 135,
+      "family_accuracy": 0.8940397350993378,
+      "clone_given_family": 0.837037037037037,
+      "predictions_changed": 8,
+      "wrong_to_correct": 1,
+      "correct_to_wrong": 3
+    },
+    "keep_digits_one_value": {
+      "correct": 110,
+      "accuracy": 0.7284768211920529,
+      "family_correct": 133,
+      "family_accuracy": 0.8807947019867549,
+      "clone_given_family": 0.8270676691729323,
+      "predictions_changed": 9,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 5
+    }
+  },
+  "birdtrain_ambiguous_weights": {
+    "weights": [
+      0.1,
+      0.65,
+      0.25
+    ],
+    "correct": 116,
+    "accuracy": 0.7682119205298014,
+    "family_correct": 136,
+    "family_accuracy": 0.9006622516556292,
+    "clone_given_family": 0.8529411764705882,
+    "predictions_changed": 8,
+    "wrong_to_correct": 3,
+    "correct_to_wrong": 2
+  }
+}

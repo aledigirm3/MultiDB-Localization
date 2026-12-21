@@ -1,0 +1,89 @@
+{
+  "questions": 499,
+  "candidate_databases": 9,
+  "published": {
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "correct": 380,
+    "accuracy": 0.7615230460921844,
+    "family_correct": 499,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.7615230460921844
+  },
+  "within_one_weight_transfer_accuracy_range": [
+    0.7074148296593187,
+    0.7995991983967936
+  ],
+  "best_on_this_workload_descriptive_only": {
+    "weights": [
+      0.1,
+      0.45,
+      0.45
+    ],
+    "correct": 414,
+    "accuracy": 0.8296593186372746,
+    "family_correct": 499,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8296593186372746
+  },
+  "bm25": {
+    "drop_digits_two_values": {
+      "correct": 380,
+      "accuracy": 0.7615230460921844,
+      "family_correct": 499,
+      "family_accuracy": 1.0,
+      "clone_given_family": 0.7615230460921844,
+      "predictions_changed": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0
+    },
+    "drop_digits_one_value": {
+      "correct": 375,
+      "accuracy": 0.751503006012024,
+      "family_correct": 499,
+      "family_accuracy": 1.0,
+      "clone_given_family": 0.751503006012024,
+      "predictions_changed": 13,
+      "wrong_to_correct": 4,
+      "correct_to_wrong": 9
+    },
+    "keep_digits_two_values": {
+      "correct": 366,
+      "accuracy": 0.7334669338677354,
+      "family_correct": 499,
+      "family_accuracy": 1.0,
+      "clone_given_family": 0.7334669338677354,
+      "predictions_changed": 58,
+      "wrong_to_correct": 20,
+      "correct_to_wrong": 34
+    },
+    "keep_digits_one_value": {
+      "correct": 368,
+      "accuracy": 0.7374749498997996,
+      "family_correct": 499,
+      "family_accuracy": 1.0,
+      "clone_given_family": 0.7374749498997996,
+      "predictions_changed": 64,
+      "wrong_to_correct": 24,
+      "correct_to_wrong": 36
+    }
+  },
+  "birdtrain_ambiguous_weights": {
+    "weights": [
+      0.1,
+      0.65,
+      0.25
+    ],
+    "correct": 406,
+    "accuracy": 0.8136272545090181,
+    "family_correct": 499,
+    "family_accuracy": 1.0,
+    "clone_given_family": 0.8136272545090181,
+    "predictions_changed": 74,
+    "wrong_to_correct": 45,
+    "correct_to_wrong": 19
+  }
+}

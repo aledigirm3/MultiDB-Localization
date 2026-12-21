@@ -1,0 +1,68 @@
+{
+  "questions": 518,
+  "candidate_databases": 10,
+  "published": {
+    "weights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "correct": 485,
+    "accuracy": 0.9362934362934363
+  },
+  "within_one_weight_transfer_accuracy_range": [
+    0.9343629343629344,
+    0.9382239382239382
+  ],
+  "best_on_this_workload_descriptive_only": {
+    "weights": [
+      0.05,
+      0.65,
+      0.3
+    ],
+    "correct": 487,
+    "accuracy": 0.9401544401544402
+  },
+  "bm25": {
+    "drop_digits_two_values": {
+      "correct": 485,
+      "accuracy": 0.9362934362934363,
+      "predictions_changed": 0,
+      "wrong_to_correct": 0,
+      "correct_to_wrong": 0
+    },
+    "drop_digits_one_value": {
+      "correct": 486,
+      "accuracy": 0.9382239382239382,
+      "predictions_changed": 1,
+      "wrong_to_correct": 1,
+      "correct_to_wrong": 0
+    },
+    "keep_digits_two_values": {
+      "correct": 487,
+      "accuracy": 0.9401544401544402,
+      "predictions_changed": 2,
+      "wrong_to_correct": 2,
+      "correct_to_wrong": 0
+    },
+    "keep_digits_one_value": {
+      "correct": 487,
+      "accuracy": 0.9401544401544402,
+      "predictions_changed": 2,
+      "wrong_to_correct": 2,
+      "correct_to_wrong": 0
+    }
+  },
+  "birdtrain_ambiguous_weights": {
+    "weights": [
+      0.1,
+      0.65,
+      0.25
+    ],
+    "correct": 486,
+    "accuracy": 0.9382239382239382,
+    "predictions_changed": 4,
+    "wrong_to_correct": 1,
+    "correct_to_wrong": 0
+  }
+}
