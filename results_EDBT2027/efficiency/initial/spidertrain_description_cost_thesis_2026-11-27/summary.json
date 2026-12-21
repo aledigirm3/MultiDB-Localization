@@ -1,0 +1,14 @@
+[
+  {
+    "database": "medicine_enzyme_interaction",
+    "stage": "database",
+    "success": false,
+    "error_type": "RuntimeError",
+    "provider_failure": "EndpointConnectionError",
+    "wall_s": 0.3918501999996806,
+    "attempts": 1,
+    "attempts_with_reported_usage": 0,
+    "input_tokens_reported": 0,
+    "output_tokens_reported": 0
+  }
+]

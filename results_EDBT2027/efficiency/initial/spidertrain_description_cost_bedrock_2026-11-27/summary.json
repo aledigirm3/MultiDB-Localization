@@ -1,0 +1,74 @@
+[
+  {
+    "database": "medicine_enzyme_interaction",
+    "stage": "database",
+    "success": true,
+    "error_type": null,
+    "provider_failure": null,
+    "wall_s": 1.8525535999997373,
+    "attempts": 1,
+    "attempts_with_reported_usage": 1,
+    "input_tokens_reported": 724,
+    "output_tokens_reported": 365
+  },
+  {
+    "database": "medicine_enzyme_interaction",
+    "stage": "table",
+    "success": true,
+    "error_type": null,
+    "provider_failure": null,
+    "wall_s": 2.283714399998644,
+    "attempts": 1,
+    "attempts_with_reported_usage": 1,
+    "input_tokens_reported": 600,
+    "output_tokens_reported": 408
+  },
+  {
+    "database": "company_office",
+    "stage": "database",
+    "success": true,
+    "error_type": null,
+    "provider_failure": null,
+    "wall_s": 2.209301399998367,
+    "attempts": 1,
+    "attempts_with_reported_usage": 1,
+    "input_tokens_reported": 734,
+    "output_tokens_reported": 381
+  },
+  {
+    "database": "company_office",
+    "stage": "table",
+    "success": true,
+    "error_type": null,
+    "provider_failure": null,
+    "wall_s": 2.3388409999988653,
+    "attempts": 1,
+    "attempts_with_reported_usage": 1,
+    "input_tokens_reported": 610,
+    "output_tokens_reported": 370
+  },
+  {
+    "database": "school_player",
+    "stage": "database",
+    "success": true,
+    "error_type": null,
+    "provider_failure": null,
+    "wall_s": 3.054747199999838,
+    "attempts": 1,
+    "attempts_with_reported_usage": 1,
+    "input_tokens_reported": 784,
+    "output_tokens_reported": 532
+  },
+  {
+    "database": "school_player",
+    "stage": "table",
+    "success": true,
+    "error_type": null,
+    "provider_failure": null,
+    "wall_s": 1.9792183000008663,
+    "attempts": 1,
+    "attempts_with_reported_usage": 1,
+    "input_tokens_reported": 660,
+    "output_tokens_reported": 324
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "databases": 20,
+    "tables": 145,
+    "questions": 128,
+    "repeats": 3,
+    "environment": {
+      "platform": "Windows-11-10.0.26200-SP0",
+      "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "logical_cpus": 16,
+      "system_ram_bytes": 34278871040,
+      "python": "3.12.7",
+      "torch": "2.6.0+cu118",
+      "cuda_version": "11.8",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "embedding_model": "BAAI/bge-large-en-v1.5"
+    },
+    "offline": {
+      "load_full_input_and_filter_s": 0.011559399999896414,
+      "model_load_s": 1.3512539999992441,
+      "index_build_s": 1.9453298000007635,
+      "bm25_build_s": 0.005802899999252986,
+      "table_mapping_s": 4.42000000475673e-05,
+      "description_encoding_s": 0.6459011000006285,
+      "table_encoding_s": 1.2934804000014992,
+      "dense_vector_bytes": 675840,
+      "bm25_and_mapping_pickle_bytes": 174806,
+      "peak_cpu_rss_bytes": 1984892928,
+      "peak_gpu_torch_bytes": 2122133504
+    },
+    "online": {
+      "latency_ms_p50": 22.925000000213913,
+      "latency_ms_p95": 32.763269998577016,
+      "throughput_qps": {
+        "1": 36.461031859156236,
+        "16": 325.6584789009063,
+        "64": 390.7190787823178
+      },
+      "peak_cpu_rss_bytes": 820576256,
+      "peak_gpu_torch_bytes": 1408489472
+    },
+    "diagnostic_batch_timing_s": {
+      "query_encoding_s": 0.19586789999993925,
+      "description_scoring_s": 0.00035180000122636557,
+      "dense_table_scoring_s": 0.003120100000160164,
+      "bm25_scoring_s": 0.12828889999946114,
+      "normalization_and_fusion_s": 0.0024900000007619383
+    },
+    "full_catalog_archive_agreement": null
+  },
+  {
+    "databases": 50,
+    "tables": 310,
+    "questions": 128,
+    "repeats": 3,
+    "environment": {
+      "platform": "Windows-11-10.0.26200-SP0",
+      "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "logical_cpus": 16,
+      "system_ram_bytes": 34278871040,
+      "python": "3.12.7",
+      "torch": "2.6.0+cu118",
+      "cuda_version": "11.8",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "embedding_model": "BAAI/bge-large-en-v1.5"
+    },
+    "offline": {
+      "load_full_input_and_filter_s": 0.013156499999240623,
+      "model_load_s": 1.324962400000004,
+      "index_build_s": 2.704453899999862,
+      "bm25_build_s": 0.008998700001029647,
+      "table_mapping_s": 9.280000085709617e-05,
+      "description_encoding_s": 1.0180662000002485,
+      "table_encoding_s": 1.6771958999997878,
+      "dense_vector_bytes": 1474560,
+      "bm25_and_mapping_pickle_bytes": 257555,
+      "peak_cpu_rss_bytes": 1992278016,
+      "peak_gpu_torch_bytes": 2122256384
+    },
+    "online": {
+      "latency_ms_p50": 25.167599999804224,
+      "latency_ms_p95": 32.947559999956866,
+      "throughput_qps": {
+        "1": 31.622028221078544,
+        "16": 269.99964351631263,
+        "64": 312.0092101224424
+      },
+      "peak_cpu_rss_bytes": 822931456,
+      "peak_gpu_torch_bytes": 1410115584
+    },
+    "diagnostic_batch_timing_s": {
+      "query_encoding_s": 0.19086280000010447,
+      "description_scoring_s": 0.0004559999997582054,
+      "dense_table_scoring_s": 0.004990499999621534,
+      "bm25_scoring_s": 0.19815490000110003,
+      "normalization_and_fusion_s": 0.004961800001183292
+    },
+    "full_catalog_archive_agreement": null
+  },
+  {
+    "databases": 100,
+    "tables": 513,
+    "questions": 128,
+    "repeats": 3,
+    "environment": {
+      "platform": "Windows-11-10.0.26200-SP0",
+      "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "logical_cpus": 16,
+      "system_ram_bytes": 34278871040,
+      "python": "3.12.7",
+      "torch": "2.6.0+cu118",
+      "cuda_version": "11.8",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "embedding_model": "BAAI/bge-large-en-v1.5"
+    },
+    "offline": {
+      "load_full_input_and_filter_s": 0.010589600000457722,
+      "model_load_s": 1.3412996999995812,
+      "index_build_s": 3.456304999999702,
+      "bm25_build_s": 0.012310799998886068,
+      "table_mapping_s": 0.00013630000103148632,
+      "description_encoding_s": 1.1737035999994987,
+      "table_encoding_s": 2.2700738000003184,
+      "dense_vector_bytes": 2510848,
+      "bm25_and_mapping_pickle_bytes": 369816,
+      "peak_cpu_rss_bytes": 1974910976,
+      "peak_gpu_torch_bytes": 2122461184
+    },
+    "online": {
+      "latency_ms_p50": 27.494400000250607,
+      "latency_ms_p95": 39.75663999926837,
+      "throughput_qps": {
+        "1": 30.031714663800244,
+        "16": 214.11925806999776,
+        "64": 232.6167163462013
+      },
+      "peak_cpu_rss_bytes": 830115840,
+      "peak_gpu_torch_bytes": 1410324480
+    },
+    "diagnostic_batch_timing_s": {
+      "query_encoding_s": 0.192337000000407,
+      "description_scoring_s": 0.002672099999472266,
+      "dense_table_scoring_s": 0.006146499999886146,
+      "bm25_scoring_s": 0.2848645999984001,
+      "normalization_and_fusion_s": 0.008872700000210898
+    },
+    "full_catalog_archive_agreement": null
+  },
+  {
+    "databases": 140,
+    "tables": 737,
+    "questions": 128,
+    "repeats": 3,
+    "environment": {
+      "platform": "Windows-11-10.0.26200-SP0",
+      "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+      "logical_cpus": 16,
+      "system_ram_bytes": 34278871040,
+      "python": "3.12.7",
+      "torch": "2.6.0+cu118",
+      "cuda_version": "11.8",
+      "device": "cuda",
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "embedding_model": "BAAI/bge-large-en-v1.5"
+    },
+    "offline": {
+      "load_full_input_and_filter_s": 0.009979900001781061,
+      "model_load_s": 1.3205768999996508,
+      "index_build_s": 4.295882800000982,
+      "bm25_build_s": 0.016230500001256587,
+      "table_mapping_s": 0.00016290000166918617,
+      "description_encoding_s": 1.3258824000004097,
+      "table_encoding_s": 2.953536000000895,
+      "dense_vector_bytes": 3592192,
+      "bm25_and_mapping_pickle_bytes": 518900,
+      "peak_cpu_rss_bytes": 1979875328,
+      "peak_gpu_torch_bytes": 2122625024
+    },
+    "online": {
+      "latency_ms_p50": 31.10359999936918,
+      "latency_ms_p95": 43.237340000814584,
+      "throughput_qps": {
+        "1": 30.858085736971148,
+        "16": 178.27439577141487,
+        "64": 196.71770364020372
+      },
+      "peak_cpu_rss_bytes": 831807488,
+      "peak_gpu_torch_bytes": 1411405824
+    },
+    "diagnostic_batch_timing_s": {
+      "query_encoding_s": 0.19894299999941722,
+      "description_scoring_s": 0.0031507000003330177,
+      "dense_table_scoring_s": 0.00974300000052608,
+      "bm25_scoring_s": 0.4048986999987392,
+      "normalization_and_fusion_s": 0.012512700001025223
+    },
+    "full_catalog_archive_agreement": 128
+  }
+]

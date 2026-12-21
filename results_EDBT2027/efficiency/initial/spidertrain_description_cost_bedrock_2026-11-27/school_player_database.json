@@ -1,0 +1,6 @@
+[
+    {
+        "name": "school_player",
+        "description": "The school_player database stores data about schools (school name, location, enrollment, founded year, denomination, gender composition, day/boarding type, competition entry year, colors), school details (nickname, colors, league, class, division), school performance (school year, class A results, class AA results), and players (player name, team, age, position, school affiliation)."
+    }
+]

@@ -1,0 +1,7 @@
+{
+    "company_office": {
+        "buildings": "The `buildings` table stores data about office buildings. Columns include: id, name, city, height, stories, status.",
+        "companies": "The `companies` table stores information about companies. Columns include: id, name, headquarters, industry, sales billion, profits billion, assets billion, market value billion.",
+        "office locations": "The `office locations` table records which companies occupy which buildings and their move‑in year. Columns include: building id, company id, move in year."
+    }
+}

@@ -1,0 +1,32 @@
+{
+  "questions": 128,
+  "successful_questions": 128,
+  "p50_ms": 2108.6813999999094,
+  "p95_ms": 3116.918609999913,
+  "qps_batch_1": 0.46091807345662444,
+  "decomposition": {
+    "p50_ms": 2079.6984500000235,
+    "p95_ms": 3090.6348900000116
+  },
+  "local_retrieval": {
+    "p50_ms": 26.919799999973293,
+    "p95_ms": 36.37026500009597
+  },
+  "queries_with_usage": 128,
+  "input_tokens": 63460,
+  "output_tokens": 36961,
+  "db_accuracy": 0.6328125,
+  "archive_agreement": {
+    "matches": 120,
+    "mismatched_question_ids": [
+      3649,
+      2012,
+      1568,
+      4248,
+      4243,
+      4104,
+      118,
+      4582
+    ]
+  }
+}

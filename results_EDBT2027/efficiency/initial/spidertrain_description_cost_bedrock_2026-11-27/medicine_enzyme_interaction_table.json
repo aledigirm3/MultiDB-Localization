@@ -1,0 +1,7 @@
+{
+    "medicine_enzyme_interaction": {
+        "medicine": "The `medicine` table stores basic information about medicines. Columns include: id, name, trade name, fda approved.",
+        "enzyme": "The `enzyme` table contains details about enzymes. Columns include: id, name, location, product, chromosome, omim, porphyria.",
+        "medicine enzyme interaction": "The `medicine enzyme interaction` table records the relationships between medicines and enzymes. Columns include: enzyme id, medicine id, interaction type."
+    }
+}

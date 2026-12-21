@@ -1,0 +1,1223 @@
+{
+  "summary": {
+    "databases": 140,
+    "tables": 737,
+    "columns": 3850,
+    "questions": 128,
+    "repeats": 3,
+    "model_load_s": 0.806610899999896,
+    "index_build_s": 2.235727400000087,
+    "index_bytes": 14109841,
+    "setup_peak_cpu_bytes": 1192411136,
+    "setup_peak_gpu_torch_bytes": 605072384,
+    "query_peak_cpu_bytes": 869335040,
+    "query_peak_gpu_torch_bytes": 484729856,
+    "p50_ms": 23.74310000004698,
+    "p95_ms": 31.3800749998677,
+    "qps_batch_1": 42.68697570680781,
+    "qps_batch_16": 227.95834274993626,
+    "qps_batch_64": 270.77895277508316,
+    "db_accuracy": 0.6328125
+  },
+  "encoder": {
+    "model": "facebook/contriever-msmarco",
+    "revision": "abe8c1493371369031bcb1e02acb754cf4e162fa",
+    "pooling": "masked_mean",
+    "max_length": 512,
+    "torch": "2.6.0+cu118",
+    "transformers": "4.50.3"
+  },
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "candidate_database_ids": [
+    "cre_Drama_Workshop_Groups",
+    "baseball_1",
+    "insurance_policies",
+    "gas_company",
+    "flight_4",
+    "customers_and_invoices",
+    "cre_Doc_Tracking_DB",
+    "company_employee",
+    "school_finance",
+    "bike_1",
+    "behavior_monitoring",
+    "company_office",
+    "film_rank",
+    "formula_1",
+    "tracking_share_transactions",
+    "election_representative",
+    "cre_Docs_and_Epenses",
+    "cre_Doc_Control_Systems",
+    "debate",
+    "performance_attendance",
+    "manufacturer",
+    "loan_1",
+    "program_share",
+    "sports_competition",
+    "body_builder",
+    "insurance_and_eClaims",
+    "gymnast",
+    "match_season",
+    "theme_gallery",
+    "party_host",
+    "aircraft",
+    "twitter_1",
+    "game_injury",
+    "customers_campaigns_ecommerce",
+    "sakila_1",
+    "shop_membership",
+    "phone_market",
+    "store_product",
+    "local_govt_mdm",
+    "college_3",
+    "university_basketball",
+    "workshop_paper",
+    "student_assessment",
+    "e_learning",
+    "cre_Theme_park",
+    "book_2",
+    "hospital_1",
+    "college_1",
+    "machine_repair",
+    "inn_1",
+    "election",
+    "customers_card_transactions",
+    "driving_school",
+    "music_4",
+    "device",
+    "small_bank_1",
+    "architecture",
+    "voter_2",
+    "culture_company",
+    "medicine_enzyme_interaction",
+    "allergy_1",
+    "game_1",
+    "apartment_rentals",
+    "restaurant_1",
+    "soccer_1",
+    "club_1",
+    "music_2",
+    "school_player",
+    "local_govt_in_alabama",
+    "college_2",
+    "products_for_hire",
+    "network_2",
+    "local_govt_and_lot",
+    "storm_record",
+    "wedding",
+    "manufactory_1",
+    "train_station",
+    "e_government",
+    "dorm_1",
+    "candidate_poll",
+    "department_management",
+    "customer_complaints",
+    "scientist_1",
+    "flight_1",
+    "student_1",
+    "pilot_record",
+    "wrestler",
+    "station_weather",
+    "race_track",
+    "soccer_2",
+    "school_bus",
+    "protein_institute",
+    "products_gen_characteristics",
+    "customers_and_products_contacts",
+    "roller_coaster",
+    "browser_web",
+    "csu_1",
+    "musical",
+    "farm",
+    "perpetrator",
+    "phone_1",
+    "document_management",
+    "music_1",
+    "chinook_1",
+    "ship_mission",
+    "coffee_shop",
+    "mountain_photos",
+    "journal_committee",
+    "assets_maintenance",
+    "decoration_competition",
+    "party_people",
+    "entrepreneur",
+    "epinions_1",
+    "city_record",
+    "flight_company",
+    "cinema",
+    "climbing",
+    "store_1",
+    "tracking_grants_for_research",
+    "customer_deliveries",
+    "company_1",
+    "tracking_software_problems",
+    "entertainment_awards",
+    "icfp_1",
+    "wine_1",
+    "county_public_safety",
+    "tracking_orders",
+    "ship_1",
+    "activity_1",
+    "swimming",
+    "solvency_ii",
+    "department_store",
+    "news_report",
+    "insurance_fnol",
+    "customers_and_addresses",
+    "hr_1",
+    "movie_1",
+    "railway",
+    "product_catalog",
+    "riding_club"
+  ],
+  "full_catalog_archive_agreement": {
+    "matches": 128,
+    "mismatched_question_ids": []
+  },
+  "latency_samples_ms": [
+    23.115599999982805,
+    27.732000000014523,
+    24.738699999943492,
+    27.190100000098028,
+    25.561600000173712,
+    26.69530000002851,
+    26.431499999944208,
+    21.96630000003097,
+    20.846099999971557,
+    21.901500000012675,
+    23.527199999989534,
+    26.951800000006187,
+    28.423499999917112,
+    26.697199999944132,
+    40.21130000000994,
+    36.20260000002418,
+    27.460500000188404,
+    20.67480000005162,
+    20.028099999990445,
+    22.856499999988955,
+    23.801800000001094,
+    22.068300000000818,
+    21.960000000035507,
+    23.268599999937578,
+    22.949100000005274,
+    23.055399999975634,
+    24.47129999995923,
+    22.73790000003828,
+    25.53059999991092,
+    22.67559999995683,
+    20.5849000001308,
+    24.478499999986525,
+    23.9736000000903,
+    22.71670000004633,
+    21.96490000005724,
+    21.801800000048388,
+    26.44759999998314,
+    20.77799999983654,
+    22.35449999989214,
+    24.19770000005883,
+    21.557499999971697,
+    21.427599999924496,
+    24.14930000009008,
+    23.673799999869516,
+    20.594399999936286,
+    22.51509999996415,
+    25.697899999840956,
+    23.801199999979872,
+    23.07939999991504,
+    22.37690000015391,
+    24.072599999954036,
+    22.325300000147763,
+    22.020600000132617,
+    21.956899999850066,
+    21.185100000138846,
+    22.6866999998947,
+    23.128499999984342,
+    30.563300000039817,
+    26.552900000069712,
+    22.08450000011908,
+    22.023600000011356,
+    21.789299999909417,
+    21.55229999993935,
+    25.360200000022814,
+    25.98600000010265,
+    20.406699999966804,
+    20.228899999892747,
+    22.221199999876262,
+    26.510400000006484,
+    19.65739999991456,
+    24.905699999862918,
+    23.52419999988342,
+    21.9280000001163,
+    24.220100000093225,
+    24.649499999895852,
+    24.414099999830796,
+    22.89670000004662,
+    20.85809999994126,
+    22.94090000009419,
+    22.890899999993053,
+    23.91510000006747,
+    21.1864999998852,
+    22.09960000004685,
+    23.16629999995712,
+    20.581199999924138,
+    20.95540000004803,
+    22.221799999897485,
+    25.283400000034817,
+    21.88709999995808,
+    23.48400000005313,
+    23.122300000068208,
+    26.512599999932718,
+    23.83159999999407,
+    22.422500000175205,
+    21.82689999995091,
+    22.846099999924263,
+    23.568199999999706,
+    22.985099999914382,
+    23.134099999879254,
+    22.029699999848162,
+    20.428499999979977,
+    20.365300000094066,
+    20.920599999953993,
+    26.272099999914644,
+    27.595000000019354,
+    26.34869999997136,
+    25.90789999999288,
+    23.743599999988874,
+    26.19649999996909,
+    26.908099999900514,
+    24.692199999890363,
+    27.767899999844303,
+    29.09260000001268,
+    21.158000000014,
+    24.55499999996391,
+    20.49170000009326,
+    22.2215999999662,
+    20.897299999887764,
+    24.3811000000278,
+    21.694499999966865,
+    23.734399999966627,
+    22.488700000167228,
+    23.49050000020725,
+    23.60610000005181,
+    21.92949999994198,
+    25.786100000004808,
+    19.864500000039698,
+    20.744500000091648,
+    29.00339999996504,
+    27.973900000006324,
+    27.60560000001533,
+    26.0576000000583,
+    23.452300000144533,
+    23.631199999954333,
+    22.593000000142638,
+    31.23330000016722,
+    25.09679999980108,
+    25.166699999999764,
+    23.327299999891693,
+    24.79100000005019,
+    24.516899999980524,
+    22.720899999967514,
+    23.32709999996041,
+    25.528600000143342,
+    35.73639999990519,
+    30.307099999845377,
+    31.267899999875226,
+    32.62649999987843,
+    37.74629999998069,
+    26.40570000016851,
+    29.44870000010269,
+    32.81020000008539,
+    25.156799999876966,
+    31.720599999971455,
+    35.93479999994997,
+    31.801399999949354,
+    20.652599999948507,
+    23.590999999896667,
+    22.96909999995478,
+    26.209600000129285,
+    23.828399999956673,
+    25.34139999988838,
+    29.57149999997455,
+    26.61179999995511,
+    31.31589999998141,
+    25.498799999922994,
+    23.791000000073836,
+    24.417100000164282,
+    23.46939999983988,
+    26.561199999832752,
+    24.010999999973137,
+    24.851099999978032,
+    36.041500000010274,
+    31.391399999847636,
+    23.054300000012518,
+    21.789099999978134,
+    24.25049999988005,
+    28.511199999911696,
+    23.23830000000271,
+    23.13640000011219,
+    25.440599999910773,
+    25.11329999992995,
+    22.85940000001574,
+    22.42860000001201,
+    34.9733999998989,
+    26.007499999877837,
+    25.122300000020914,
+    32.68439999988004,
+    23.873399999956746,
+    23.881000000073982,
+    22.64130000003206,
+    25.519699999904333,
+    26.916600000049584,
+    27.19189999993432,
+    24.100599999883343,
+    24.104899999883855,
+    24.764900000036505,
+    23.97530000007464,
+    28.469300000097064,
+    29.49409999996533,
+    26.080899999897156,
+    23.13810000009653,
+    26.31769999993594,
+    33.437800000001516,
+    25.684899999987465,
+    22.222300000066753,
+    23.975100000143357,
+    25.616599999921164,
+    27.44770000003882,
+    26.394800000161922,
+    22.112800000058996,
+    22.934000000077504,
+    20.052999999961685,
+    23.64639999996143,
+    31.631299999844487,
+    26.06780000019171,
+    20.944999999983338,
+    21.602700000130426,
+    22.80719999998837,
+    21.507299999939278,
+    24.210199999970428,
+    24.917999999843232,
+    21.71419999990576,
+    24.430400000028385,
+    23.742600000105085,
+    22.418400000105976,
+    23.091999999905966,
+    22.297700000081022,
+    20.11240000001635,
+    22.989800000004834,
+    21.28479999987576,
+    22.736800000075164,
+    27.295399999957226,
+    25.50810000002457,
+    24.538599999914368,
+    22.167899999885776,
+    26.03410000006079,
+    22.64669999999569,
+    24.334499999895343,
+    28.758199999856515,
+    21.243700000013632,
+    20.004700000072262,
+    22.98930000006294,
+    20.159599999942657,
+    25.12109999997847,
+    26.105500000085158,
+    23.049000000128217,
+    21.892799999932322,
+    28.80819999995765,
+    22.871599999916725,
+    22.04810000012003,
+    21.798500000159038,
+    20.94560000000456,
+    21.63040000004912,
+    18.914799999947718,
+    19.886200000200915,
+    21.11620000005132,
+    29.9208000001272,
+    21.62840000005417,
+    22.120500000028187,
+    22.66179999992346,
+    22.86350000008497,
+    23.724599999923157,
+    21.932699999979377,
+    21.21420000003127,
+    20.61269999990145,
+    25.316700000075798,
+    25.569399999994857,
+    25.400399999853107,
+    21.90429999996013,
+    19.741699999940465,
+    23.315899999943213,
+    23.354599999947823,
+    20.03189999982169,
+    19.356699999889315,
+    25.130499999932,
+    23.81280000008701,
+    22.44909999990341,
+    24.072499999874708,
+    19.713500000079875,
+    25.763300000107847,
+    25.57230000002164,
+    26.866100000006554,
+    24.664199999961056,
+    23.069399999940288,
+    26.523199999928693,
+    25.071100000104707,
+    23.412099999859493,
+    26.366399999915302,
+    22.666800000024523,
+    21.74960000002102,
+    21.883599999910075,
+    23.049899999932677,
+    21.661900000026435,
+    22.67189999997754,
+    23.464899999908084,
+    22.99870000001647,
+    21.970999999894048,
+    23.63669999999729,
+    23.9000000001397,
+    25.893700000096942,
+    28.01369999997405,
+    21.507400000018606,
+    21.2183000001005,
+    21.689600000172504,
+    22.392399999944246,
+    22.2095999999965,
+    23.483799999894472,
+    22.144100000105027,
+    22.768700000142417,
+    22.70970000017769,
+    22.5390000000516,
+    22.323099999994156,
+    21.160900000040783,
+    21.682499999997162,
+    25.699899999835907,
+    26.495099999920058,
+    25.89780000016617,
+    24.33100000007471,
+    24.141299999882904,
+    28.431599999976243,
+    20.708099999865226,
+    22.649900000033085,
+    22.86709999998493,
+    24.64800000007017,
+    22.11340000008022,
+    23.71180000000095,
+    26.22960000007879,
+    23.57480000000578,
+    24.10039999995206,
+    24.63350000016362,
+    29.035900000053516,
+    24.66520000007222,
+    22.07999999995991,
+    25.48890000002757,
+    33.60090000001037,
+    26.958499999864216,
+    23.190699999986464,
+    32.061600000133694,
+    22.707699999955366,
+    21.467700000130208,
+    21.00079999991067,
+    29.53180000008615,
+    24.39890000005107,
+    23.852499999975407,
+    22.277500000200234,
+    23.977199999990262,
+    25.539799999933166,
+    25.43480000008458,
+    30.88919999981954,
+    27.528899999879286,
+    28.45919999981561,
+    23.771399999986897,
+    25.181900000006863,
+    27.735199999824545,
+    22.644500000069456,
+    25.682499999902575,
+    22.92019999981676,
+    24.21249999997599,
+    22.753499999907945,
+    27.51380000017889,
+    32.37230000013369,
+    27.129800000011528,
+    23.999600000024657,
+    33.17809999998644,
+    27.244699999982913,
+    25.508600000193837,
+    25.981100000080914,
+    23.961799999824507,
+    33.13460000003943,
+    30.159099999991668,
+    25.039800000058676,
+    23.555900000019392,
+    22.278099999994083,
+    26.1179000001448,
+    30.849399999851812,
+    25.245099999892773,
+    25.9548999999879,
+    21.78260000005139,
+    22.595199999841498,
+    21.227500000122745,
+    24.8309999999492,
+    24.869200000011915,
+    24.320199999920078
+  ],
+  "throughput_repeats_qps": {
+    "1": [
+      42.68697570680781,
+      41.14811601904227,
+      43.23977237502787
+    ],
+    "16": [
+      226.11413322852323,
+      230.17140756833143,
+      227.95834274993626
+    ],
+    "64": [
+      268.84656422501405,
+      270.77895277508316,
+      277.6264930287375
+    ]
+  },
+  "predictions": [
+    {
+      "question_id": 5160,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "predicted_db_id": "products_for_hire"
+    },
+    {
+      "question_id": 5091,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "predicted_db_id": "products_for_hire"
+    },
+    {
+      "question_id": 5104,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "predicted_db_id": "cre_Drama_Workshop_Groups"
+    },
+    {
+      "question_id": 5158,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "predicted_db_id": "store_1"
+    },
+    {
+      "question_id": 5124,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "predicted_db_id": "cre_Drama_Workshop_Groups"
+    },
+    {
+      "question_id": 5133,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "predicted_db_id": "cre_Drama_Workshop_Groups"
+    },
+    {
+      "question_id": 5169,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "predicted_db_id": "customers_and_invoices"
+    },
+    {
+      "question_id": 5127,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "predicted_db_id": "e_government"
+    },
+    {
+      "question_id": 3649,
+      "db_id": "baseball_1",
+      "predicted_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3687,
+      "db_id": "baseball_1",
+      "predicted_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3629,
+      "db_id": "baseball_1",
+      "predicted_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3662,
+      "db_id": "baseball_1",
+      "predicted_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3693,
+      "db_id": "baseball_1",
+      "predicted_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3651,
+      "db_id": "baseball_1",
+      "predicted_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3706,
+      "db_id": "baseball_1",
+      "predicted_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3642,
+      "db_id": "baseball_1",
+      "predicted_db_id": "baseball_1"
+    },
+    {
+      "question_id": 3890,
+      "db_id": "insurance_policies",
+      "predicted_db_id": "products_for_hire"
+    },
+    {
+      "question_id": 3882,
+      "db_id": "insurance_policies",
+      "predicted_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3888,
+      "db_id": "insurance_policies",
+      "predicted_db_id": "insurance_fnol"
+    },
+    {
+      "question_id": 3862,
+      "db_id": "insurance_policies",
+      "predicted_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3859,
+      "db_id": "insurance_policies",
+      "predicted_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3873,
+      "db_id": "insurance_policies",
+      "predicted_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3860,
+      "db_id": "insurance_policies",
+      "predicted_db_id": "insurance_policies"
+    },
+    {
+      "question_id": 3884,
+      "db_id": "insurance_policies",
+      "predicted_db_id": "tracking_orders"
+    },
+    {
+      "question_id": 1993,
+      "db_id": "gas_company",
+      "predicted_db_id": "gas_company"
+    },
+    {
+      "question_id": 2031,
+      "db_id": "gas_company",
+      "predicted_db_id": "gas_company"
+    },
+    {
+      "question_id": 2013,
+      "db_id": "gas_company",
+      "predicted_db_id": "gas_company"
+    },
+    {
+      "question_id": 2024,
+      "db_id": "gas_company",
+      "predicted_db_id": "gas_company"
+    },
+    {
+      "question_id": 1994,
+      "db_id": "gas_company",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 2000,
+      "db_id": "gas_company",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 2016,
+      "db_id": "gas_company",
+      "predicted_db_id": "gas_company"
+    },
+    {
+      "question_id": 2012,
+      "db_id": "gas_company",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 6810,
+      "db_id": "flight_4",
+      "predicted_db_id": "flight_4"
+    },
+    {
+      "question_id": 6833,
+      "db_id": "flight_4",
+      "predicted_db_id": "flight_company"
+    },
+    {
+      "question_id": 6875,
+      "db_id": "flight_4",
+      "predicted_db_id": "flight_4"
+    },
+    {
+      "question_id": 6813,
+      "db_id": "flight_4",
+      "predicted_db_id": "flight_4"
+    },
+    {
+      "question_id": 6881,
+      "db_id": "flight_4",
+      "predicted_db_id": "flight_4"
+    },
+    {
+      "question_id": 6865,
+      "db_id": "flight_4",
+      "predicted_db_id": "flight_4"
+    },
+    {
+      "question_id": 6811,
+      "db_id": "flight_4",
+      "predicted_db_id": "flight_4"
+    },
+    {
+      "question_id": 6871,
+      "db_id": "flight_4",
+      "predicted_db_id": "flight_4"
+    },
+    {
+      "question_id": 1563,
+      "db_id": "customers_and_invoices",
+      "predicted_db_id": "customers_card_transactions"
+    },
+    {
+      "question_id": 1607,
+      "db_id": "customers_and_invoices",
+      "predicted_db_id": "customers_and_invoices"
+    },
+    {
+      "question_id": 1617,
+      "db_id": "customers_and_invoices",
+      "predicted_db_id": "department_store"
+    },
+    {
+      "question_id": 1568,
+      "db_id": "customers_and_invoices",
+      "predicted_db_id": "customers_and_addresses"
+    },
+    {
+      "question_id": 1580,
+      "db_id": "customers_and_invoices",
+      "predicted_db_id": "customers_and_invoices"
+    },
+    {
+      "question_id": 1614,
+      "db_id": "customers_and_invoices",
+      "predicted_db_id": "department_store"
+    },
+    {
+      "question_id": 1601,
+      "db_id": "customers_and_invoices",
+      "predicted_db_id": "customers_and_invoices"
+    },
+    {
+      "question_id": 1574,
+      "db_id": "customers_and_invoices",
+      "predicted_db_id": "customers_and_products_contacts"
+    },
+    {
+      "question_id": 4248,
+      "db_id": "cre_Doc_Tracking_DB",
+      "predicted_db_id": "cre_Doc_Tracking_DB"
+    },
+    {
+      "question_id": 4185,
+      "db_id": "cre_Doc_Tracking_DB",
+      "predicted_db_id": "cre_Doc_Tracking_DB"
+    },
+    {
+      "question_id": 4199,
+      "db_id": "cre_Doc_Tracking_DB",
+      "predicted_db_id": "cre_Doc_Tracking_DB"
+    },
+    {
+      "question_id": 4211,
+      "db_id": "cre_Doc_Tracking_DB",
+      "predicted_db_id": "document_management"
+    },
+    {
+      "question_id": 4245,
+      "db_id": "cre_Doc_Tracking_DB",
+      "predicted_db_id": "cre_Doc_Tracking_DB"
+    },
+    {
+      "question_id": 4243,
+      "db_id": "cre_Doc_Tracking_DB",
+      "predicted_db_id": "customer_deliveries"
+    },
+    {
+      "question_id": 4207,
+      "db_id": "cre_Doc_Tracking_DB",
+      "predicted_db_id": "document_management"
+    },
+    {
+      "question_id": 4216,
+      "db_id": "cre_Doc_Tracking_DB",
+      "predicted_db_id": "hr_1"
+    },
+    {
+      "question_id": 4110,
+      "db_id": "company_employee",
+      "predicted_db_id": "company_employee"
+    },
+    {
+      "question_id": 4097,
+      "db_id": "company_employee",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4099,
+      "db_id": "company_employee",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4109,
+      "db_id": "company_employee",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4111,
+      "db_id": "company_employee",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4101,
+      "db_id": "company_employee",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4096,
+      "db_id": "company_employee",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4104,
+      "db_id": "company_employee",
+      "predicted_db_id": "gas_company"
+    },
+    {
+      "question_id": 1902,
+      "db_id": "school_finance",
+      "predicted_db_id": "school_finance"
+    },
+    {
+      "question_id": 1891,
+      "db_id": "school_finance",
+      "predicted_db_id": "school_player"
+    },
+    {
+      "question_id": 1884,
+      "db_id": "school_finance",
+      "predicted_db_id": "school_bus"
+    },
+    {
+      "question_id": 1886,
+      "db_id": "school_finance",
+      "predicted_db_id": "school_bus"
+    },
+    {
+      "question_id": 1904,
+      "db_id": "school_finance",
+      "predicted_db_id": "school_finance"
+    },
+    {
+      "question_id": 1885,
+      "db_id": "school_finance",
+      "predicted_db_id": "school_bus"
+    },
+    {
+      "question_id": 1908,
+      "db_id": "school_finance",
+      "predicted_db_id": "school_finance"
+    },
+    {
+      "question_id": 1906,
+      "db_id": "school_finance",
+      "predicted_db_id": "school_finance"
+    },
+    {
+      "question_id": 151,
+      "db_id": "bike_1",
+      "predicted_db_id": "bike_1"
+    },
+    {
+      "question_id": 118,
+      "db_id": "bike_1",
+      "predicted_db_id": "hr_1"
+    },
+    {
+      "question_id": 174,
+      "db_id": "bike_1",
+      "predicted_db_id": "bike_1"
+    },
+    {
+      "question_id": 139,
+      "db_id": "bike_1",
+      "predicted_db_id": "bike_1"
+    },
+    {
+      "question_id": 144,
+      "db_id": "bike_1",
+      "predicted_db_id": "bike_1"
+    },
+    {
+      "question_id": 194,
+      "db_id": "bike_1",
+      "predicted_db_id": "bike_1"
+    },
+    {
+      "question_id": 171,
+      "db_id": "bike_1",
+      "predicted_db_id": "bike_1"
+    },
+    {
+      "question_id": 136,
+      "db_id": "bike_1",
+      "predicted_db_id": "bike_1"
+    },
+    {
+      "question_id": 3094,
+      "db_id": "behavior_monitoring",
+      "predicted_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3122,
+      "db_id": "behavior_monitoring",
+      "predicted_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3124,
+      "db_id": "behavior_monitoring",
+      "predicted_db_id": "student_1"
+    },
+    {
+      "question_id": 3116,
+      "db_id": "behavior_monitoring",
+      "predicted_db_id": "driving_school"
+    },
+    {
+      "question_id": 3101,
+      "db_id": "behavior_monitoring",
+      "predicted_db_id": "customer_deliveries"
+    },
+    {
+      "question_id": 3123,
+      "db_id": "behavior_monitoring",
+      "predicted_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3112,
+      "db_id": "behavior_monitoring",
+      "predicted_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 3098,
+      "db_id": "behavior_monitoring",
+      "predicted_db_id": "behavior_monitoring"
+    },
+    {
+      "question_id": 4549,
+      "db_id": "company_office",
+      "predicted_db_id": "company_employee"
+    },
+    {
+      "question_id": 4570,
+      "db_id": "company_office",
+      "predicted_db_id": "company_employee"
+    },
+    {
+      "question_id": 4565,
+      "db_id": "company_office",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4581,
+      "db_id": "company_office",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4569,
+      "db_id": "company_office",
+      "predicted_db_id": "company_office"
+    },
+    {
+      "question_id": 4572,
+      "db_id": "company_office",
+      "predicted_db_id": "company_employee"
+    },
+    {
+      "question_id": 4546,
+      "db_id": "company_office",
+      "predicted_db_id": "company_employee"
+    },
+    {
+      "question_id": 4582,
+      "db_id": "company_office",
+      "predicted_db_id": "gas_company"
+    },
+    {
+      "question_id": 4137,
+      "db_id": "film_rank",
+      "predicted_db_id": "film_rank"
+    },
+    {
+      "question_id": 4158,
+      "db_id": "film_rank",
+      "predicted_db_id": "film_rank"
+    },
+    {
+      "question_id": 4133,
+      "db_id": "film_rank",
+      "predicted_db_id": "culture_company"
+    },
+    {
+      "question_id": 4118,
+      "db_id": "film_rank",
+      "predicted_db_id": "film_rank"
+    },
+    {
+      "question_id": 4127,
+      "db_id": "film_rank",
+      "predicted_db_id": "film_rank"
+    },
+    {
+      "question_id": 4124,
+      "db_id": "film_rank",
+      "predicted_db_id": "film_rank"
+    },
+    {
+      "question_id": 4154,
+      "db_id": "film_rank",
+      "predicted_db_id": "film_rank"
+    },
+    {
+      "question_id": 4146,
+      "db_id": "film_rank",
+      "predicted_db_id": "film_rank"
+    },
+    {
+      "question_id": 2170,
+      "db_id": "formula_1",
+      "predicted_db_id": "school_bus"
+    },
+    {
+      "question_id": 2207,
+      "db_id": "formula_1",
+      "predicted_db_id": "formula_1"
+    },
+    {
+      "question_id": 2176,
+      "db_id": "formula_1",
+      "predicted_db_id": "formula_1"
+    },
+    {
+      "question_id": 2188,
+      "db_id": "formula_1",
+      "predicted_db_id": "formula_1"
+    },
+    {
+      "question_id": 2212,
+      "db_id": "formula_1",
+      "predicted_db_id": "school_bus"
+    },
+    {
+      "question_id": 2184,
+      "db_id": "formula_1",
+      "predicted_db_id": "formula_1"
+    },
+    {
+      "question_id": 2162,
+      "db_id": "formula_1",
+      "predicted_db_id": "formula_1"
+    },
+    {
+      "question_id": 2209,
+      "db_id": "formula_1",
+      "predicted_db_id": "formula_1"
+    },
+    {
+      "question_id": 5850,
+      "db_id": "tracking_share_transactions",
+      "predicted_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5847,
+      "db_id": "tracking_share_transactions",
+      "predicted_db_id": "customers_card_transactions"
+    },
+    {
+      "question_id": 5878,
+      "db_id": "tracking_share_transactions",
+      "predicted_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5844,
+      "db_id": "tracking_share_transactions",
+      "predicted_db_id": "entrepreneur"
+    },
+    {
+      "question_id": 5849,
+      "db_id": "tracking_share_transactions",
+      "predicted_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5859,
+      "db_id": "tracking_share_transactions",
+      "predicted_db_id": "customers_and_invoices"
+    },
+    {
+      "question_id": 5854,
+      "db_id": "tracking_share_transactions",
+      "predicted_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 5870,
+      "db_id": "tracking_share_transactions",
+      "predicted_db_id": "tracking_share_transactions"
+    },
+    {
+      "question_id": 1189,
+      "db_id": "election_representative",
+      "predicted_db_id": "election_representative"
+    },
+    {
+      "question_id": 1180,
+      "db_id": "election_representative",
+      "predicted_db_id": "election_representative"
+    },
+    {
+      "question_id": 1186,
+      "db_id": "election_representative",
+      "predicted_db_id": "election_representative"
+    },
+    {
+      "question_id": 1175,
+      "db_id": "election_representative",
+      "predicted_db_id": "election_representative"
+    },
+    {
+      "question_id": 1179,
+      "db_id": "election_representative",
+      "predicted_db_id": "election_representative"
+    },
+    {
+      "question_id": 1192,
+      "db_id": "election_representative",
+      "predicted_db_id": "election_representative"
+    },
+    {
+      "question_id": 1174,
+      "db_id": "election_representative",
+      "predicted_db_id": "election_representative"
+    },
+    {
+      "question_id": 1188,
+      "db_id": "election_representative",
+      "predicted_db_id": "election_representative"
+    }
+  ]
+}

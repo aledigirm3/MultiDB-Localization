@@ -1,0 +1,8 @@
+{
+    "school_player": {
+        "school": "The `school` table stores basic information about each school. Columns include: school id, school, location, enrollment, founded, denomination, boys or girls, day or boarding, year entered competition, school colors.",
+        "school details": "The `school details` table provides additional attributes for schools such as nickname and competition classification. Columns include: school id, nickname, colors, league, class, division.",
+        "school performance": "The `school performance` table records academic or competition results for schools by year. Columns include: school id, school year, class a, class aa.",
+        "player": "The `player` table contains data about individual players and their affiliation with schools. Columns include: player id, player, team, age, position, school id."
+    }
+}

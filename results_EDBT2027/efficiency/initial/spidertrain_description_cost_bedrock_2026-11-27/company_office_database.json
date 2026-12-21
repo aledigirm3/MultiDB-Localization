@@ -1,0 +1,6 @@
+[
+    {
+        "name": "company_office",
+        "description": "The company_office database stores information about buildings (name, city, height, stories, status), companies (name, headquarters, industry, sales, profits, assets, market value—all in billions), and office locations (building id, company id, move in year)."
+    }
+]

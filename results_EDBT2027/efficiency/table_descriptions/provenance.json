@@ -1,0 +1,26 @@
+{
+  "source_sha256": {
+    "datasets/SPIDERdev1.0/dev_tables.json": "a4c44ac79e86f8d52fe34aef65dede62dd4be783ddfa26dd3d58c174b6967246",
+    "datasets/SPIDERdev1.0-ambiguous/dev_tables.json": "bdfea16d521e6a5e3ee7e079ca54c1d1489534388c084427e4f09a11d6567199",
+    "datasets/BIRDdev/dev_tables.json": "9437dae69a240ecbe7abbc35c903f842b00d896fb1ef505daaf04521a7f577e3",
+    "datasets/BIRDdev-ambiguous/dev_tables.json": "cad2f5b4171dc47c7c24fe268f76d6d0244b647149697770b4c0fd0e574bf474",
+    "datasets/SPIDERtrain/dev_tables.json": "688fe097ab1a0e4526966cda9fbb66a1e4c2b9bad4147aad43aa37e841bb742d",
+    "datasets/SPIDERtrain-ambiguous/dev_tables.json": "c23a3f56c3bec458c3c19551642e2f853857afd17d905df1a2dccda416acd6ea",
+    "datasets/ARCHER/dev_tables.json": "3bd75cc2bc34e6b067990b2b98c5e6828d149cb949588968fb9bb7a66b1b0887",
+    "datasets/ARCHER-ambiguous/dev_tables.json": "d609d51eafa00e039e31bcdc6939ac46766707f71911ed3353cf9e0450a8fb26",
+    "datasets/BEAVER/dev_tables.json": "c7f159d540dc6438277cb0a236eed4c18ae89804780a75c7dedcf3c570b8f95c",
+    "datasets/BEAVER-ambiguous/dev_tables.json": "35d5f49742ae2ffd883838d76f8d55ba3203cc014dd41e9d0624641b9745d939",
+    "datasets/SQALE3-ambiguous/dev_tables.json": "3bc0a707bc33887bd30771095668824790c1d524c61317a5ca4f72a0b7485754",
+    "src/schema_linking/tables_extraction/table_description_prompt.txt": "65f473852c1ab12ad500642d975f136d9a488500fd8519d1ca1769646f7e9bd3",
+    "src/schema_linking/tables_extraction/generate_table_descriptions.py": "209c9989b2752418b51a31c44f9b4a1bd5061c820b30e434dac0be831a6d19b2"
+  },
+  "tokenizer": "openai/gpt-oss-120b",
+  "tokenizer_revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "region": "eu-central-1",
+  "all_clones_table_and_column_names_verified_identical": true,
+  "models": "openai.gpt-oss-120b-1:0",
+  "price_usd_per_1m_tokens": {
+    "input": 0.2,
+    "output": 0.79
+  }
+}

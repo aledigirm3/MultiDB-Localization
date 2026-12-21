@@ -1,0 +1,76 @@
+{
+  "catalog": "SQALE3-ambiguous",
+  "seed": 2027,
+  "full_databases": 10938,
+  "full_families": 3646,
+  "full_tables": 1288407,
+  "full_questions": 4281,
+  "full_document_file_bytes": 4080695693,
+  "full_document_stream_scan_s": 245.77754189999996,
+  "model": "BAAI/bge-large-en-v1.5",
+  "model_load_s": 1.2134304000001066,
+  "dense_vector_dimensions": 1024,
+  "dense_vector_dtype": "torch.float32",
+  "full_dense_payload_bytes": 5322117120,
+  "historical_full_run_s": 96065.36,
+  "historical_full_run_s_per_question_amortized": 22.43993459472086,
+  "sample_database_ids": [
+    "schema_003898_1",
+    "schema_003898_2",
+    "schema_003898_3",
+    "schema_006399_1",
+    "schema_006399_2",
+    "schema_006399_3",
+    "schema_007021_1",
+    "schema_007021_2",
+    "schema_007021_3",
+    "schema_012779_1",
+    "schema_012779_2",
+    "schema_012779_3",
+    "schema_013857_1",
+    "schema_013857_2",
+    "schema_013857_3",
+    "schema_015488_1",
+    "schema_015488_2",
+    "schema_015488_3",
+    "schema_016096_1",
+    "schema_016096_2",
+    "schema_016096_3",
+    "schema_017229_1",
+    "schema_017229_2",
+    "schema_017229_3",
+    "schema_021043_1",
+    "schema_021043_2",
+    "schema_021043_3"
+  ],
+  "sample_families_by_table_count_tertile": [
+    [
+      "schema_006399",
+      "schema_003898",
+      "schema_017229"
+    ],
+    [
+      "schema_021043",
+      "schema_012779",
+      "schema_007021"
+    ],
+    [
+      "schema_015488",
+      "schema_016096",
+      "schema_013857"
+    ]
+  ],
+  "sample_tables": 2886,
+  "sample_questions": 24,
+  "sample_index_build": {
+    "bm25_build_s": 0.10199540000030538,
+    "table_mapping_s": 0.0006788000000597094,
+    "description_encoding_s": 0.8459542000000511,
+    "table_encoding_s": 12.50228689999949,
+    "total_s": 13.450915299999906
+  },
+  "sample_sparse_bytes": 2969237,
+  "sample_dense_payload_bytes": 11931648,
+  "sample_latency_median_s": 0.04340954999997848,
+  "sample_latency_p95_s": 0.05988774000024932
+}

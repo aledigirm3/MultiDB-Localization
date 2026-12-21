@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "per_stratum": 1,
+  "size_measure": "column_count_tertiles",
+  "schema_sha256": "688fe097ab1a0e4526966cda9fbb66a1e4c2b9bad4147aad43aa37e841bb742d",
+  "database_prompt_sha256": "ef05fa6420c963682858992f0ea7e442774deda4188a224cca4f68b56665bdeb",
+  "table_prompt_sha256": "65f473852c1ab12ad500642d975f136d9a488500fd8519d1ca1769646f7e9bd3",
+  "databases": [
+    {
+      "db_id": "medicine_enzyme_interaction",
+      "stratum": "small",
+      "tables": 3,
+      "columns": 14
+    },
+    {
+      "db_id": "company_office",
+      "stratum": "medium",
+      "tables": 3,
+      "columns": 17
+    },
+    {
+      "db_id": "school_player",
+      "stratum": "large",
+      "tables": 4,
+      "columns": 26
+    }
+  ]
+}

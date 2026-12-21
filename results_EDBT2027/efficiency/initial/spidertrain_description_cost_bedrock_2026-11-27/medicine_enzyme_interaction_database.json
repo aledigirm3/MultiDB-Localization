@@ -1,0 +1,6 @@
+[
+    {
+        "name": "medicine_enzyme_interaction",
+        "description": "The medicine_enzyme_interaction database stores information about medicine (name, trade name, fda approved), enzyme (name, location, product, chromosome, omim, porphyria), and medicine enzyme interaction (interaction type)."
+    }
+]
