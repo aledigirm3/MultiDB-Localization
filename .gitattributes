@@ -10,7 +10,6 @@
 /datasets/BIRDtrain/dev.json text eol=lf
 /datasets/BIRDtrain/dev_tables.json text eol=lf
 /datasets/SPIDERdev1.0/dev.json text eol=lf
-/datasets/SPIDERdev1.0/dev_tables.json text eol=lf
 /datasets/SPIDERtrain/dev.json text eol=lf
 /results_DB_retrieval_tune_BIRDtrain/**/*.json text eol=crlf
 /results_DB_retrieval_ablation/**/*.json text eol=crlf

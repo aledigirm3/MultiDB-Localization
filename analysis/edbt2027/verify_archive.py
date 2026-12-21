@@ -1,0 +1,132 @@
+"""Verify archived EDBT results without running GPU inference or calling Bedrock."""
+
+import csv
+import hashlib
+import json
+import statistics
+from collections import Counter
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[2]
+ARCHIVE = ROOT / "results_EDBT2027"
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def read_csv(path):
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        return list(csv.DictReader(handle))
+
+
+def read_jsonl(path):
+    with path.open(encoding="utf-8-sig") as handle:
+        return [json.loads(line) for line in handle]
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def family(db):
+    return db.rsplit("_", 1)[0]
+
+
+def verify_hashes():
+    manifest = read_json(ARCHIVE / "manifest.json")
+    paths = {path.relative_to(ARCHIVE).as_posix() for path in ARCHIVE.rglob("*") if path.is_file()}
+    require(paths == set(manifest["files"]) | {"manifest.json"}, "Unexpected or missing archive file")
+    for name, info in manifest["files"].items():
+        path = ARCHIVE / name
+        require(path.stat().st_size == info["bytes"], f"Size differs: {name}")
+        with path.open("rb") as handle:
+            require(hashlib.file_digest(handle, "sha256").hexdigest() == info["sha256"], f"Hash differs: {name}")
+    print(f"Verified {len(manifest['files'])} archive file hashes.")
+
+
+def verify_sqale():
+    directory = ARCHIVE / "sqale" / "full"
+    predictions = read_csv(directory / "predictions.csv")
+    errors = read_csv(directory / "family_errors.csv")
+    summary = read_json(directory / "family_audit.json")
+    require(len(predictions) == 4281 and all(r["archive"] == r["full_hybrid"] for r in predictions), "SQaLE3 replay differs")
+    expected_errors = {r["question_id"] for r in predictions if family(r["gold"]) != family(r["archive"])}
+    require(len(errors) == len(expected_errors) == 2401 and {r["question_id"] for r in errors} == expected_errors, "Family errors differ")
+    require(sum(int(row["any_channel_top1"]) for row in errors) == summary["any_channel_top1"] == 506, "Channel top-1 count differs")
+    for channel, metrics in summary["gold_family_rank"].items():
+        ranks = [int(row[f"{channel}_rank"]) for row in errors]
+        require(statistics.median(ranks) == metrics["median"], f"Median rank differs: {channel}")
+        for k in (1, 5, 10):
+            require(sum(r <= k for r in ranks) == metrics[f"top{k}"], f"Top-{k} rank differs: {channel}")
+    for row in read_csv(directory / "channel_ablation.csv"):
+        column = row["configuration"]
+        exact = sum(p[column] == p["gold"] for p in predictions)
+        family_correct = sum(family(p[column]) == family(p["gold"]) for p in predictions)
+        require((exact, family_correct) == (int(row["correct"]), int(row["family_correct"])), f"Ablation differs: {column}")
+    smaller = read_csv(ARCHIVE / "sqale" / "optimization" / "predictions.csv")
+    require(len(smaller) == 14617 and all(row["archive"] == row["original"] == row["optimized"] for row in smaller), "Optimized predictions differ")
+    print("Verified 18,898 Hybrid-DB predictions, 2,401 SQaLE3 family errors and seven ablations.")
+
+
+def verify_paraphrases():
+    directory = ARCHIVE / "paraphrases" / "point2"
+    predictions = read_csv(directory / "paired_predictions.csv")
+    require(len(predictions) == 838, "Incorrect paraphrase count")
+    for metric in read_csv(directory / "metrics.csv"):
+        group = metric["paraphrase_group"]
+        selected = [r for r in predictions if r["dataset"] == metric["dataset"] and (
+            group == "all" or r["residual_paraphrase"] == group or
+            (group == "lost_residual" and r["residual_original"] != "no_residual" and r["residual_paraphrase"] == "no_residual"))]
+        column = f"{metric['method']}_{metric['wording']}"
+        exact = sum(r[column] == r["gold_db"] for r in selected)
+        families = sum(family(r[column]) == family(r["gold_db"]) for r in selected)
+        require((len(selected), exact, families) == tuple(int(metric[k]) for k in ("questions", "correct", "family_correct")), f"Paraphrase metric differs: {metric}")
+    print("Verified 838 paraphrase pairs across every reported subgroup.")
+
+
+def verify_sql():
+    directory = ARCHIVE / "downstream" / "point4"
+    summary = read_json(directory / "full" / "summary.json")
+    predictions = {dataset: read_jsonl(directory / "full" / dataset / "predictions.jsonl")
+                   for dataset in ("SPIDERdev1.0", "BIRDdev", "ARCHER")}
+    require(sum(map(len, predictions.values())) == 3086, "SQL workload size differs")
+    require(sum(r["recomputed_rs"] for rows in predictions.values() for r in rows) == 80, "R/SR repair count differs")
+    for metric in summary["scores"]:
+        outcomes = [r["arms"][metric["arm"]] for r in predictions[metric["dataset"]]]
+        require(len(outcomes) == metric["planned"] and sum(r["correct"] for r in outcomes) == metric["correct"], "SQL score differs")
+    calls = read_jsonl(directory / "calls.jsonl")
+    require(len(calls) == len({(r["question"], r["stage"]) for r in calls}) == 15663, "SQL call count differs")
+    usage = Counter()
+    for call in calls:
+        tokens = call["response"]["usage"]
+        usage.update({(call["stage"], "calls"): 1, (call["stage"], "input_tokens"): tokens["inputTokens"],
+                      (call["stage"], "output_tokens"): tokens["outputTokens"]})
+    for row in read_csv(ARCHIVE / "downstream" / "linking_tokens" / "stages.csv"):
+        for key in ("calls", "input_tokens", "output_tokens"):
+            require(usage[row["stage"], key] == int(row[f"measured_{key}"]), f"Logged SQL usage differs: {row['stage']}/{key}")
+    print("Verified 12,344 SQL outcomes and all 15,663 measured calls.")
+
+
+def verify_sensitivity():
+    # NumPy is the only additional dependency for this score-cache replay.
+    import numpy as np
+    for path in sorted((ARCHIVE / "sensitivity" / "weight_grid").glob("*/scores.npz")):
+        with np.load(path, allow_pickle=False) as saved:
+            scores = {key: saved[key] for key in saved.files}
+        for row in read_json(path.with_name("weight_grid.json")):
+            d, t, b = row["weights"]
+            fused = d * scores["description"] + t * scores["dense_table"] + b * scores["drop_digits_two_values"]
+            predicted = scores["names"][np.argmax(fused, axis=1)]
+            require(int(np.count_nonzero(predicted == scores["gold"])) == row["correct"], f"Weight-grid score differs: {path.parent.name}")
+    print("Verified archived sensitivity weight grids from their cached channel scores.")
+
+
+if __name__ == "__main__":
+    verify_hashes()
+    verify_sqale()
+    verify_paraphrases()
+    verify_sql()
+    verify_sensitivity()

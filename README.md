@@ -14,9 +14,11 @@ question -> database retrieval -> table extraction -> attribute extraction
              DB_result             TAB_result          ATT_result
 ```
 
-The repository does not generate the final SQL query. Its purpose is to reduce
-the search space presented to a downstream Text-to-SQL system while preserving
-the schema elements required by the gold query.
+The original paper's pipeline reduces the search space presented to a downstream
+Text-to-SQL system while preserving the schema elements required by the gold
+query. The [EDBT 2027 revision experiments](analysis/edbt2027/README.md) extend
+the evaluation to SQL generation, robustness, efficiency and additional
+baselines. The definitive results are in [results_EDBT2027](results_EDBT2027/README.md).
 
 ## Hybrid-DB
 
