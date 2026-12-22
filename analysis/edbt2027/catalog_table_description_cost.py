@@ -31,7 +31,7 @@ MAX_INPUT = 5_000
 SEED = 2027
 INPUT_RATE = .20 / 1_000_000
 OUTPUT_RATE = .79 / 1_000_000
-BASE_PLAN = ROOT / "analysis" / "edbt2027" / "priority2" / "description_plan.json"
+BASE_PLAN = ROOT / "results_EDBT2027" / "efficiency" / "priority2" / "description_plan.json"
 
 
 def save(path, data):
