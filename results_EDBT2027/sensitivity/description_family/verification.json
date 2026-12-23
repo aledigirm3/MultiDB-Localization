@@ -1,0 +1,47 @@
+[
+  {
+    "dataset": "ARCHER-ambiguous",
+    "condition": "original",
+    "verified_predictions": 28
+  },
+  {
+    "dataset": "ARCHER-ambiguous",
+    "condition": "family_reuse",
+    "verified_predictions": 28
+  },
+  {
+    "dataset": "ARCHER-ambiguous",
+    "condition": "literal_shared",
+    "verified_predictions": 28
+  },
+  {
+    "dataset": "SPIDERtrain-ambiguous",
+    "condition": "original",
+    "verified_predictions": 151
+  },
+  {
+    "dataset": "SPIDERtrain-ambiguous",
+    "condition": "family_reuse",
+    "verified_predictions": 151
+  },
+  {
+    "dataset": "SPIDERtrain-ambiguous",
+    "condition": "literal_shared",
+    "verified_predictions": 151
+  },
+  {
+    "dataset": "BEAVER-ambiguous",
+    "condition": "original",
+    "verified_predictions": 499
+  },
+  {
+    "dataset": "BEAVER-ambiguous",
+    "condition": "family_reuse",
+    "verified_predictions": 499
+  },
+  {
+    "dataset": "BEAVER-ambiguous",
+    "condition": "literal_shared",
+    "verified_predictions": 499
+  }
+]

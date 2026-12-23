@@ -1,0 +1,43 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_bytes": 34278871040,
+    "model": "BAAI/bge-large-en-v1.5",
+    "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+  },
+  "weights": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "inputs": {
+    "documents": {
+      "path": "datasets/BEAVER-ambiguous/doc.json",
+      "sha256": "15fa11560009e5b505c85f825319e27d9b46df996c31d6352f9d94ff0baa24bf"
+    },
+    "descriptions": {
+      "path": "src/DB_retrieval/DB_descriptions/BEAVER_DB_descriptions_ambiguous.json",
+      "sha256": "d62b626743423a9b011b46e9b96cea00135c6b0cd7e9af4e0185a523208991ad"
+    },
+    "questions": {
+      "path": "datasets/BEAVER-ambiguous/dev.json",
+      "sha256": "e62f1d85c5beef051d15d344b1bae038f054dbf41c8e0aaafd50ae6ad8bae039"
+    },
+    "reference": {
+      "path": "results_DB_retrieval_tune_BIRDtrain/DB_retrieval/BEAVER_DB_extractor_ambiguous.json",
+      "sha256": "c700f6a4713d9a2502164abe8edbcfd1a5522f653b893a271138b3d5754b2a28"
+    }
+  },
+  "cached_channel_scores_sha256": "e3bf501fda5887869df8b68f9b93100eb3ab044c86fae2396a611266d4e2451b",
+  "cached_input_manifest_sha256": "aa2b44178ca5cb9bc1476ec09dbea3315588ac7f76099ea5cd824c35af1d53ca",
+  "baseline_prediction_agreement": 499,
+  "baseline_max_description_score_gap": 0.0,
+  "family_reuse_rule": "Reuse clone _1 description, replace its database identifier with each target clone ID.",
+  "literal_shared_rule": "Give all three clones the raw description similarity of clone _1 before min-max normalization."
+}

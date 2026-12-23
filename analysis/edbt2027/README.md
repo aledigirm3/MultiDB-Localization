@@ -173,6 +173,14 @@ by distance from the published weights, and then uses lexicographic order.
 The chosen weights are frozen across the evaluation workloads. An existing
 score cache can be reused when its manifest matches the inputs and code.
 
+### Shared database descriptions within clone families
+
+The follow-up reuses each family's archived `_1` description in ARCHER,
+Spider train and BEAVER ambiguous. It recombines the archived normalized table
+and BM25 scores with the new description scores, then verifies the predictions
+using freshly computed original Hybrid-DB channels. See the
+[report and reproduction commands](../../results_EDBT2027/sensitivity/description_family/report.md).
+
 ## Paired paraphrase evaluation
 
 The evaluation uses every accepted question in the existing Spider dev and

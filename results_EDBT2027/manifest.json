@@ -1521,8 +1521,8 @@
       "sha256": "b482c6a33804df61f0d230bd58bd9d4b95a38edab9040721a64679aedab2ec3a"
     },
     "README.md": {
-      "bytes": 6553,
-      "sha256": "3da799f2c9dace0e4a81eeb5d4e94a032a9962a398606bd8027be18de17e3512"
+      "bytes": 6625,
+      "sha256": "fa2519dc7f1015f9f8a8cbab3ea3fe92e2f198ad2e5164def1cc21443b0704fc"
     },
     "sensitivity/birdtrain_validation/dataset/ambiguity_metadata.json": {
       "bytes": 408989,
@@ -1547,6 +1547,58 @@
     "sensitivity/birdtrain_validation/selection.json": {
       "bytes": 9030,
       "sha256": "a053f69cc7910fafb4c02037882319ada307d44ac491de8d4b30c30f41de6fec"
+    },
+    "sensitivity/description_family/ARCHER-ambiguous/description_scores.npz": {
+      "bytes": 9121,
+      "sha256": "940a08100aa7452afd911b19f3c5c06e5028e5cd6ab673f179cb2202163963f6"
+    },
+    "sensitivity/description_family/ARCHER-ambiguous/family_descriptions.json": {
+      "bytes": 9458,
+      "sha256": "ec90badc733e736664d809593d122927b1735be9dcb12b30e489cc2597332231"
+    },
+    "sensitivity/description_family/ARCHER-ambiguous/manifest.json": {
+      "bytes": 1769,
+      "sha256": "ad79eb5cc409ea6ce20cc370730552b665e728e0ddcb6caf71b6816b1caffdb9"
+    },
+    "sensitivity/description_family/BEAVER-ambiguous/description_scores.npz": {
+      "bytes": 61396,
+      "sha256": "7103ad5438481021367a789af098ff72bbfd988de9ced5d2ff2136e9cc0021e4"
+    },
+    "sensitivity/description_family/BEAVER-ambiguous/family_descriptions.json": {
+      "bytes": 101537,
+      "sha256": "f5ac6706dffad2131a3b3104709b3add51c4e48198f489cff89eff69c2147c1f"
+    },
+    "sensitivity/description_family/BEAVER-ambiguous/manifest.json": {
+      "bytes": 1770,
+      "sha256": "8d0ac2d218fa387ffec99f2de7a431cb8e6557c7ec96a462c6fdd3382189b81f"
+    },
+    "sensitivity/description_family/predictions.csv": {
+      "bytes": 41442,
+      "sha256": "3774b20139dea8352430af411a914042c6f7bd96e5e9a84a6ef6a99d70fe88fb"
+    },
+    "sensitivity/description_family/report.md": {
+      "bytes": 3474,
+      "sha256": "4c5c348bf60062b2cd7e001c9f9243ba32b5b357f127c3920cca0f8b17dce1e0"
+    },
+    "sensitivity/description_family/SPIDERtrain-ambiguous/description_scores.npz": {
+      "bytes": 286747,
+      "sha256": "377f8bba73d8709430971883718c024b7be1a91f71b6d51322bcad154126f21d"
+    },
+    "sensitivity/description_family/SPIDERtrain-ambiguous/family_descriptions.json": {
+      "bytes": 64841,
+      "sha256": "ef7148109aaec1f47a5f0248310ac0f7334069c7dbb88ea4e85297c0c32b7c01"
+    },
+    "sensitivity/description_family/SPIDERtrain-ambiguous/manifest.json": {
+      "bytes": 1790,
+      "sha256": "08e84f5131524a2e8f841de5b07ca6117c9078d9575367bc053adf7aaa03f366"
+    },
+    "sensitivity/description_family/summary.csv": {
+      "bytes": 1093,
+      "sha256": "6da24ed83fad36f7ca7ff3fc389d87089e17b52078a69196317c89ce211f853c"
+    },
+    "sensitivity/description_family/verification.json": {
+      "bytes": 1037,
+      "sha256": "0af1c0dfcd15d62552eb78c13c93a3a397a35d1b410c388f8045bdea65172856"
     },
     "sensitivity/weight_grid/ARCHER/inputs.json": {
       "bytes": 1593,

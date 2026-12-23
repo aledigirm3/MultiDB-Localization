@@ -1,0 +1,43 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_bytes": 34278871040,
+    "model": "BAAI/bge-large-en-v1.5",
+    "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+  },
+  "weights": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "inputs": {
+    "documents": {
+      "path": "datasets/ARCHER-ambiguous/doc.json",
+      "sha256": "a3a29bf178acc1b1f188f59d79982cacfd936ae6d1fbe88edbbadae1a2db9f60"
+    },
+    "descriptions": {
+      "path": "src/DB_retrieval/DB_descriptions/ARCHER_DB_descriptions_ambiguous.json",
+      "sha256": "c9ee19da99d0ea52bb76d26ecc344025bafe0b47e86634f31cde1a6b78858bc9"
+    },
+    "questions": {
+      "path": "datasets/ARCHER-ambiguous/dev.json",
+      "sha256": "04f5a87721b41da0e0fd6aaeb1920a41aed423bff647def3dd36de432ef08869"
+    },
+    "reference": {
+      "path": "results_DB_retrieval_tune_BIRDtrain/DB_retrieval/ARCHER_DB_extractor_ambiguous.json",
+      "sha256": "623269a63d1395c29b48d59eb1f2599a205a575b04c21406822a970c34995b17"
+    }
+  },
+  "cached_channel_scores_sha256": "b3acf53f18aa98aabc1682f4f79492f33ede0f5e145126f996a77eba87b7131b",
+  "cached_input_manifest_sha256": "78ec7f95a0f0516d943a2ef9463e8183366286ee3c04623ad0ec829d13c33cc1",
+  "baseline_prediction_agreement": 28,
+  "baseline_max_description_score_gap": 0.0,
+  "family_reuse_rule": "Reuse clone _1 description, replace its database identifier with each target clone ID.",
+  "literal_shared_rule": "Give all three clones the raw description similarity of clone _1 before min-max normalization."
+}

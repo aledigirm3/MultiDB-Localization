@@ -147,6 +147,29 @@ def verify_optimized_efficiency():
     print("Verified optimized scalability and LLM comparison on 662 distinct catalog-question pairs.")
 
 
+def verify_description_family():
+    import numpy as np
+    sensitivity = ARCHIVE / "sensitivity"
+    directory = sensitivity / "description_family"
+    predictions = read_csv(directory / "predictions.csv")
+    metrics = read_csv(directory / "summary.csv")
+    require(len(predictions) == 678 and len(metrics) == 9, "Unexpected family-description workload")
+    for metric in metrics:
+        dataset, condition = metric["dataset"], metric["condition"]
+        rows = [r for r in predictions if r["dataset"] == dataset]
+        with np.load(sensitivity / "weight_grid" / dataset / "scores.npz", allow_pickle=False) as scores, \
+                np.load(directory / dataset / "description_scores.npz", allow_pickle=False) as description:
+            require(np.array_equal(scores["names"], description["names"]), f"Candidate IDs differ: {dataset}")
+            fused = .25 * description[condition] + .50 * scores["dense_table"] + .25 * scores["drop_digits_two_values"]
+            actual = scores["names"][np.argmax(fused, axis=1)].tolist()
+            require(actual == [r[condition] for r in rows], f"Family-description predictions differ: {dataset}/{condition}")
+        require(sum(p == r["gold_db"] for p, r in zip(actual, rows, strict=True)) == int(metric["correct"]),
+                f"Family-description accuracy differs: {dataset}/{condition}")
+        require(sum(family(p) == family(r["gold_db"]) for p, r in zip(actual, rows, strict=True)) == int(metric["family_correct"]),
+                f"Family-description family accuracy differs: {dataset}/{condition}")
+    print("Verified 2,034 predictions for the shared family-description experiment.")
+
+
 if __name__ == "__main__":
     verify_hashes()
     verify_sqale()
@@ -154,3 +177,4 @@ if __name__ == "__main__":
     verify_sql()
     verify_sensitivity()
     verify_optimized_efficiency()
+    verify_description_family()

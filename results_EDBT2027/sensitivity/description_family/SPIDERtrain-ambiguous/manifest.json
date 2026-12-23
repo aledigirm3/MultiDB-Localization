@@ -1,0 +1,43 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_bytes": 34278871040,
+    "model": "BAAI/bge-large-en-v1.5",
+    "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+  },
+  "weights": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "inputs": {
+    "documents": {
+      "path": "datasets/SPIDERtrain-ambiguous/doc.json",
+      "sha256": "a5de57adbcb707b1f5a9d89981f8ee226ef09a728e9fae166e76339de7c4ae89"
+    },
+    "descriptions": {
+      "path": "src/DB_retrieval/DB_descriptions/SPIDERtrain_DB_descriptions_ambiguous.json",
+      "sha256": "25a6a694b75361b0e4697cdbb99ea975cd8898e8d7fdc9c993a931050e4ec55b"
+    },
+    "questions": {
+      "path": "datasets/SPIDERtrain-ambiguous/dev.json",
+      "sha256": "5b1dffac776fd03bcc0abc3179bb0c46887f480e94b67e5617f9b609e0994bb4"
+    },
+    "reference": {
+      "path": "results_DB_retrieval_tune_BIRDtrain/DB_retrieval/SPIDERtrain_DB_extractor_ambiguous.json",
+      "sha256": "e4a0b23291c5a50934cff3eaa01ab8f3e53d93278f923d0aac575ebf1431cf4f"
+    }
+  },
+  "cached_channel_scores_sha256": "9f85a8250074c5c5355373e4a9349fd58a89cc15933dfc8ec7175536b0bef086",
+  "cached_input_manifest_sha256": "2c2da1bce8720725f19e6ed6aaf5aae1a3a367e10026c10abf7ce7d3d3ae996f",
+  "baseline_prediction_agreement": 151,
+  "baseline_max_description_score_gap": 0.0,
+  "family_reuse_rule": "Reuse clone _1 description, replace its database identifier with each target clone ID.",
+  "literal_shared_rule": "Give all three clones the raw description similarity of clone _1 before min-max normalization."
+}
