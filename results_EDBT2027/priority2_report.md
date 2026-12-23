@@ -131,3 +131,5 @@ numerici sono ruotati tra le famiglie.
 | Totale | 103/126 (81,7%) | 21 | 2 |
 
 [Conteggi per gruppo](workload/bird_clone_groups.csv)
+
+L'[analisi dei 21 errori within-family](workload/bird_within_family_errors/report.md) verifica la presenza del valore discriminante in SQLite, la sua indicizzazione e i margini dei singoli canali.

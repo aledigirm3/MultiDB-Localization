@@ -1517,12 +1517,12 @@
       "sha256": "7870ab46ca83f900075d0ae39575bc394340fcdb73e3a398178d2f1b006f0a11"
     },
     "priority2_report.md": {
-      "bytes": 12639,
-      "sha256": "b482c6a33804df61f0d230bd58bd9d4b95a38edab9040721a64679aedab2ec3a"
+      "bytes": 12837,
+      "sha256": "26edd637cb32bb902375172689e89707ed8dc14d32f6ea6ec72d5e78ffd1b8c0"
     },
     "README.md": {
-      "bytes": 6625,
-      "sha256": "fa2519dc7f1015f9f8a8cbab3ea3fe92e2f198ad2e5164def1cc21443b0704fc"
+      "bytes": 6726,
+      "sha256": "e8243c6c64ca99dd67ad8cb953901109c3a8a2cbd610f074c19b281a36620b77"
     },
     "sensitivity/birdtrain_validation/dataset/ambiguity_metadata.json": {
       "bytes": 408989,
@@ -1577,8 +1577,8 @@
       "sha256": "3774b20139dea8352430af411a914042c6f7bd96e5e9a84a6ef6a99d70fe88fb"
     },
     "sensitivity/description_family/report.md": {
-      "bytes": 3474,
-      "sha256": "4c5c348bf60062b2cd7e001c9f9243ba32b5b357f127c3920cca0f8b17dce1e0"
+      "bytes": 3696,
+      "sha256": "8ac6c78e85792ef35f3779b6d91e859005ae8eaebea44edbf23cfdbd35e08b59"
     },
     "sensitivity/description_family/SPIDERtrain-ambiguous/description_scores.npz": {
       "bytes": 286747,
@@ -1979,6 +1979,22 @@
     "workload/bird_clone_groups.csv": {
       "bytes": 194,
       "sha256": "c80fe68067f9c12d7f7745ec998c23191482e19fc91c54444b08fed82770be2d"
+    },
+    "workload/bird_within_family_errors/details.csv": {
+      "bytes": 38705,
+      "sha256": "808e8968363f6c34c4091f78be4e9e22a03bba7975a3242df34ce83d3e083a78"
+    },
+    "workload/bird_within_family_errors/details.json": {
+      "bytes": 68056,
+      "sha256": "72a217d5c293b84a4b61f5da65df285c51e074faaccc58ea3e201af827e780ac"
+    },
+    "workload/bird_within_family_errors/report.md": {
+      "bytes": 6444,
+      "sha256": "020051dd6c55f06e45319b0178368e526448b1e90ef77e35d797530cfaad6e59"
+    },
+    "workload/bird_within_family_errors/summary.json": {
+      "bytes": 4348,
+      "sha256": "96064cf68528667d331830f23f4daaed252d7c32a4af46596086c69755f87193"
     },
     "workload/workload_profile.csv": {
       "bytes": 3207,

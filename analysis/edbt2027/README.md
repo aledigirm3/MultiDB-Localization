@@ -480,6 +480,12 @@ Archived results and copy-ready reports are in the
 [full SQaLE3 audit](../../results_EDBT2027/sqale/full/report.md) and the
 [table-description study](../../results_EDBT2027/efficiency/table_descriptions/report.md).
 
+For the 21 within-family errors on ambiguous BIRD dev, the
+[diagnostic audit](../../results_EDBT2027/workload/bird_within_family_errors/report.md)
+recomputes table-level scores and inspects the actual split-column values in
+the SQLite clones. Its reproduction command and per-question evidence are
+included in the report.
+
 ### Hybrid-DB optimization comparison
 
 With the same local CUDA environment, run the paired comparison of the original

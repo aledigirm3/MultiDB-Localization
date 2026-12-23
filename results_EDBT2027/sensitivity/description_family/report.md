@@ -2,7 +2,7 @@
 
 L'esperimento usa le 678 domande originali dei tre benchmark ambigui per cui le descrizioni dei database erano state generate separatamente per clone. Per ogni famiglia abbiamo riutilizzato la descrizione archiviata del clone `_1`, senza nuove chiamate al LLM.
 
-Abbiamo valutato due varianti. `family_reuse` applica la procedura del generatore già usata negli altri cataloghi, sostituendo l'ID del clone `_1` con quello del clone destinatario nel testo. `literal_shared` assegna ai tre cloni esattamente lo stesso punteggio di similarità della descrizione del clone `_1`, prima della normalizzazione min-max. Per tutte le condizioni abbiamo mantenuto fissi i punteggi dense delle tabelle, BM25, i pesi di fusione (0,25 / 0,50 / 0,25) e il criterio di spareggio lessicografico.
+Abbiamo valutato due varianti. `family_reuse` applica la procedura del generatore usata su SQaLE3, sostituendo l'ID del clone `_1` con quello del clone destinatario nel testo. `literal_shared` assegna ai tre cloni esattamente lo stesso punteggio di similarità della descrizione del clone `_1`, prima della normalizzazione min-max. Gli archivi storici di Spider dev e BIRD dev contengono descrizioni letteralmente identiche per famiglia, con il nome della famiglia nel testo (4/4 e 9/9 famiglie); SQaLE3 contiene descrizioni equivalenti modulo ID (3.646/3.646 famiglie). Per tutte le condizioni abbiamo mantenuto fissi i punteggi dense delle tabelle, BM25, i pesi di fusione (0,25 / 0,50 / 0,25) e il criterio di spareggio lessicografico.
 
 ## Accuratezza esatta
 

@@ -170,6 +170,28 @@ def verify_description_family():
     print("Verified 2,034 predictions for the shared family-description experiment.")
 
 
+def verify_bird_within_family_errors():
+    import numpy as np
+    directory = ARCHIVE / "workload" / "bird_within_family_errors"
+    details = read_json(directory / "details.json")
+    summary = read_json(directory / "summary.json")
+    reference = read_json(ROOT / "results_DB_retrieval_tune_BIRDtrain" / "DB_retrieval" / "BIRDdev_DB_extractor_ambiguous.json")
+    expected = [r for r in reference if r["db_id"] != r["DB_result"] and family(r["db_id"]) == family(r["DB_result"])]
+    require(len(details) == len(expected) == 21 and [(r["question_id"], r["gold"], r["prediction"]) for r in details] ==
+            [(r["question_id"], r["db_id"], r["DB_result"]) for r in expected], "BIRD error records differ")
+    require(Counter(r["score_cause"] for r in details) == summary["score_causes"], "BIRD score-cause counts differ")
+    require(Counter(r["evidence_cause"] for r in details) == summary["evidence_causes"], "BIRD evidence-cause counts differ")
+    with np.load(ARCHIVE / "sensitivity" / "weight_grid" / "BIRDdev-ambiguous" / "scores.npz", allow_pickle=False) as scores:
+        names = scores["names"].tolist()
+        for r in details:
+            i, gold, prediction = r["row"], names.index(r["gold"]), names.index(r["prediction"])
+            for channel, field in (("description", "description_gap"), ("dense_table", "dense_gap"),
+                                   ("drop_digits_two_values", "bm25_gap")):
+                require(float(scores[channel][i, gold] - scores[channel][i, prediction]) == r[field],
+                        f"BIRD archived score gap differs: {r['question_id']}/{channel}")
+    print("Verified the 21 BIRD within-family error records and channel margins.")
+
+
 if __name__ == "__main__":
     verify_hashes()
     verify_sqale()
@@ -178,3 +200,4 @@ if __name__ == "__main__":
     verify_sensitivity()
     verify_optimized_efficiency()
     verify_description_family()
+    verify_bird_within_family_errors()

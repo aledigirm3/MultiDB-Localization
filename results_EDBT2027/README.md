@@ -12,7 +12,7 @@ paper results remain in their original `results_*` directories.
 | DBCopilot | [Ten catalogs and twelve evaluation conditions](dbcopilot/paper_protocol/verified_comparison.csv), [predictions, training manifests and synthetic corpora](dbcopilot/paper_protocol/), [clone routing and timing audit](dbcopilot/clone_audit/) |
 | SQaLE3 | [Full family-error, ablation and efficiency audit](sqale/full/report.md), [exact input fingerprints](sqale/inputs/source_files.json), [optimized retrieval comparison](sqale/optimization/report.md) |
 | SQL generation | [Execution accuracy and per-question predictions](downstream/point4/full/), [token and cost analysis](downstream/linking_tokens/report.md), [protocol](../analysis/edbt2027/downstream/README.md) |
-| Workload selection | [Filter statistics](workload/workload_profile.csv), [BIRD primary / secondary / residual groups](workload/bird_clone_groups.csv) |
+| Workload selection and clone errors | [Filter statistics](workload/workload_profile.csv), [BIRD primary / secondary / residual groups](workload/bird_clone_groups.csv), [BIRD within-family error diagnosis](workload/bird_within_family_errors/report.md) |
 
 The [priority 2 report](priority2_report.md) retains the combined report. Its
 early SQaLE3 sample estimates are historical; the full-catalog measurement in

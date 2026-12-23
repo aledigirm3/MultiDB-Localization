@@ -1,0 +1,117 @@
+{
+  "questions": 126,
+  "original_correct": 103,
+  "family_correct": 124,
+  "within_family_errors": 21,
+  "errors_by_family": {
+    "california_schools": 1,
+    "financial": 1,
+    "card_games": 4,
+    "codebase_community": 2,
+    "formula_1": 1,
+    "thrombosis_prediction": 1,
+    "student_club": 11
+  },
+  "questions_by_family": {
+    "california_schools": 17,
+    "financial": 11,
+    "card_games": 18,
+    "codebase_community": 15,
+    "formula_1": 41,
+    "european_football_2": 2,
+    "thrombosis_prediction": 2,
+    "student_club": 17,
+    "debit_card_specializing": 3
+  },
+  "errors_by_group": {
+    "remaining_values": 8,
+    "secondary_value": 6,
+    "primary_value": 7
+  },
+  "score_causes": {
+    "dense_gold_overruled_by_bm25": 1,
+    "neither_table_channel_favors_gold": 13,
+    "all_channels_tied": 3,
+    "bm25_gold_overruled_by_dense": 4
+  },
+  "evidence_causes": {
+    "missing_from_index": 7,
+    "indexed_without_distinctive_terms": 11,
+    "indexed_with_distinctive_terms": 3
+  },
+  "missing_target_reasons": {
+    "outside_top_50": 2,
+    "all_values_unique": 3,
+    "high_distinct_ratio": 2
+  },
+  "target_in_bm25": 14,
+  "target_in_dense": 11,
+  "literal_in_question": 20,
+  "channel_pair_preferences": {
+    "description": {
+      "tie": 21
+    },
+    "dense": {
+      "gold": 1,
+      "prediction": 13,
+      "tie": 7
+    },
+    "bm25": {
+      "prediction": 12,
+      "tie": 5,
+      "gold": 4
+    }
+  },
+  "within_family_recovered": {
+    "bm25_only": 3,
+    "dense_only": 1,
+    "dense_bm25": 0
+  },
+  "full_catalog_recovered": {
+    "bm25_only": 3,
+    "dense_only": 1,
+    "dense_bm25": 0
+  },
+  "rebuilt_dense_score_max_abs_gap": 0.0,
+  "rebuilt_bm25_score_max_abs_gap": 0.0,
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.7",
+    "torch": "2.6.0+cu118",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 3080",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "logical_cpus": 16,
+    "ram_bytes": 34278871040,
+    "model": "BAAI/bge-large-en-v1.5",
+    "model_revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09"
+  },
+  "weights": [
+    0.25,
+    0.5,
+    0.25
+  ],
+  "input_sha256": {
+    "datasets/BIRDdev-ambiguous/doc.json": "bbfc37a2cc2b8c2696e6baec582638735fc87cb45fa3a78721a3820639617fa0",
+    "src/DB_retrieval/DB_descriptions/BIRDdev_DB_descriptions_ambiguous.json": "53f4710ebcbdb265b8e2d6e36b2de7aa719e74ee745d82dec8f11727ec69f304",
+    "datasets/BIRDdev-ambiguous/dev.json": "b64b03e041d1564d9039d4362efc266fc4888fe4369949f0eb277913d7540230",
+    "results_DB_retrieval_tune_BIRDtrain/DB_retrieval/BIRDdev_DB_extractor_ambiguous.json": "c71ead541451354e12ec628ec640f4db4475e32aa6ad278d8ab66d30013e4d3f",
+    "datasets/BIRDdev/dev.json": "507a3aef3ca16fc7a54a0f99fe03f35f7990439932916e84756a398303786032",
+    "datasets/BIRDdev-ambiguous/dev_tables.json": "cad2f5b4171dc47c7c24fe268f76d6d0244b647149697770b4c0fd0e574bf474",
+    "datasets/BIRDdev-ambiguous/ambiguity_metadata.json": "4d583cb1e06b13917f025c711aa90f1f33bcc3f8d9f5d6d125ffe6cfa0e2ffb0",
+    "results_EDBT2027/sensitivity/weight_grid/BIRDdev-ambiguous/scores.npz": "40279ee44ff97f05ddb8dd1422ab89b3a5ba49362d780b65d522ca169038cef3"
+  },
+  "gold_sqlite_sha256": {
+    "california_schools_3": "f00d96e9e664a29844a17c095d9009ea5810b04824fe8916001ce6d9552768cc",
+    "card_games_1": "0393097a98312efd25978c252cfc2e026c6e2312e4efaccc8713f5f4a685b347",
+    "card_games_2": "265cbbf8cb4f65db3013249a67057c6e12c399b06c0ca3ab2a8bc61318636a32",
+    "card_games_3": "49d1f49c20e6e75c8e18774d1b2306f0e5766bcc960bcca803ef8cdf1f9efa2e",
+    "codebase_community_2": "41619c639a5f3c8a8abb8c89b631bf91ee7bfb756e5cd4cffb09b5bb13e4a03d",
+    "financial_1": "acf0a8f54344f62d93d6ede1240a51e1d0f62357322a528e1852b7623da797b9",
+    "formula_1_3": "b5e5fa4cab25358ab5e83907cccb7a2a43808169f03e25dc35f60f9e9f5338c2",
+    "student_club_1": "00814672d93f40beccc8d0d6a1da7f2f6e3311ac41b40b6422f545d741e4276b",
+    "student_club_2": "183b4f35f54f13b5d759bf8f8c676c723e43f6937a28dbdaf9e57bacf6f67442",
+    "student_club_3": "2dcfac0eac2b1bf497dc63ac1f2dd0d31bb3f89fa9720694d3157eada0d18eee",
+    "thrombosis_prediction_2": "72d5390331874f60805cb57a35bc1cd81e062ebd51675ca93cdf91456efe16e1"
+  }
+}
