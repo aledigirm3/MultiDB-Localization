@@ -732,6 +732,26 @@
       "bytes": 2802,
       "sha256": "936ab9b8466e879e51909c0282e3c42471a82c0df3e6394c3033fa97a11f50e1"
     },
+    "downstream/ambiguous_replay/predictions.jsonl": {
+      "bytes": 679759,
+      "sha256": "dfeab17b747c6c189a28db5c012f58b3251f15ad00b43097e526e75771140dda"
+    },
+    "downstream/ambiguous_replay/README.md": {
+      "bytes": 2921,
+      "sha256": "187aba6db20001c494469366c9b6250214d46fec53dbdfe84c1e9d419e1e4439"
+    },
+    "downstream/ambiguous_replay/regenerated.json": {
+      "bytes": 2590,
+      "sha256": "1d8f82e5b7b2479d41f85447fcb3464a6c4ed894c034e4016e53b02afe7e4462"
+    },
+    "downstream/ambiguous_replay/summary.csv": {
+      "bytes": 793,
+      "sha256": "b219f53154219f7d276b12d116bc8cd0c818cf27ad801080658d96e7fe70c1e2"
+    },
+    "downstream/ambiguous_replay/usage.json": {
+      "bytes": 7262,
+      "sha256": "b21eb7a30b90cceb27d0913ada9800f856167c665a0f2c16d37ef96b4a5ebf61"
+    },
     "downstream/linking_tokens/output_calibration.csv": {
       "bytes": 653,
       "sha256": "0715cd6e8d892593a83ed97671ad76f0acaf4eee3569876d931ea5713cf849c5"

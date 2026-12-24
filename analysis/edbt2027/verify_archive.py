@@ -192,11 +192,39 @@ def verify_bird_within_family_errors():
     print("Verified the 21 BIRD within-family error records and channel margins.")
 
 
+def verify_ambiguous_replay():
+    directory = ARCHIVE / "downstream" / "ambiguous_replay"
+    records = read_jsonl(directory / "predictions.jsonl")
+    summary = read_csv(directory / "summary.csv")
+    generations = read_json(directory / "regenerated.json")
+    reference = {(row["dataset"], row["question_id"]): row for row in records if row["method"] == "Gold"}
+    require(len(records) == 752 and len(reference) == 188 and len(summary) == 16, "Unexpected replay size")
+    for row in records:
+        gold = reference[row["dataset"], row["question_id"]]
+        route = ("exact" if row["gold"] == row["target"] else "wrong_clone"
+                 if family(row["gold"]) == family(row["target"]) else "wrong_family")
+        require(row["route"] == route and row["gold"] == gold["gold"] and row["gold_sql"] == gold["gold_sql"],
+                "Misaligned clone or gold SQL")
+        expected = generations[row["generation"]]["sql"] if route == "wrong_family" else gold["sql"]
+        require(row["sql"] == expected and row["status"] not in {"pending", "timeout"}
+                and row["correct"] == (row["status"] == "correct"), "Invalid archived R outcome")
+    for row in summary:
+        items = [r for r in records if r["method"] == row["method"] and row["dataset"] in ("all", r["dataset"])]
+        require(len(items) == int(row["questions"]) and sum(r["correct"] for r in items) == int(row["execution_correct"]),
+                "Execution totals differ")
+        for route in ("exact", "wrong_clone", "wrong_family"):
+            subset = [r for r in items if r["route"] == route]
+            require(len(subset) == int(row[route]) and sum(r["correct"] for r in subset) == int(row[route + "_match"]),
+                    "Wrong-database breakdown differs")
+    print("Verified 752 SQL outcomes on 188 ambiguous questions with four database-selection conditions.")
+
+
 if __name__ == "__main__":
     verify_hashes()
     verify_sqale()
     verify_paraphrases()
     verify_sql()
+    verify_ambiguous_replay()
     verify_sensitivity()
     verify_optimized_efficiency()
     verify_description_family()

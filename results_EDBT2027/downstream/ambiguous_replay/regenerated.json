@@ -1,0 +1,51 @@
+{
+  "SPIDERdev1.0:806:car_1": {
+    "question": "how many countries are in Asia?",
+    "family": "car_1",
+    "schema": "Table \"continents\" (no columns provided)\nTable \"countries\" (\"CountryId\" number, \"Continent\" number, PRIMARY KEY (\"CountryId\"))",
+    "sql": "SELECT COUNT(*) AS country_count\nFROM \"countries\"\nWHERE \"Continent\" = (\n    SELECT \"ContinentId\"\n    FROM \"continents\"\n    WHERE \"Name\" = 'Asia'\n);",
+    "selection": "archived_r_selection"
+  },
+  "SPIDERdev1.0:807:car_1": {
+    "question": "Count the number of countries in Asia.",
+    "family": "car_1",
+    "schema": "Table \"continents\" (no columns provided)\nTable \"countries\" (\"CountryId\" number, \"Continent\" number, PRIMARY KEY (\"CountryId\"))",
+    "sql": "SELECT COUNT(*) AS AsiaCountryCount\nFROM countries\nWHERE Continent = (\n    SELECT ContinentId\n    FROM continents\n    WHERE Name = 'Asia'\n);",
+    "selection": "archived_r_selection"
+  },
+  "BIRDdev:93:debit_card_specializing": {
+    "question": "How many male customers who are living in North Bohemia have average salary greater than 8000?",
+    "family": "debit_card_specializing",
+    "schema": "Table \"customers\" (no columns provided)",
+    "sql": "SELECT COUNT(*) \nFROM \"customers\" \nWHERE \"gender\" = 'Male' \n  AND \"region\" = 'North Bohemia' \n  AND \"salary\" > 8000;",
+    "selection": "recomputed_r_selection"
+  },
+  "BIRDdev:185:debit_card_specializing": {
+    "question": "What proportion of customers who have accounts at the Prague branch are female?",
+    "family": "debit_card_specializing",
+    "schema": "Table \"customers\" (no columns provided)",
+    "sql": "SELECT \n    SUM(CASE WHEN gender = 'F' THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS proportion\nFROM customers\nWHERE branch_name = 'Prague';",
+    "selection": "recomputed_r_selection"
+  },
+  "BIRDdev:598:california_schools": {
+    "question": "What is the percentage difference of student badges given during 2010 and 2011?",
+    "family": "california_schools",
+    "schema": "",
+    "sql": "",
+    "selection": "recomputed_r_selection"
+  },
+  "BIRDdev:638:card_games": {
+    "question": "List all the name of users that obtained the Organizer Badges.",
+    "family": "card_games",
+    "schema": "",
+    "sql": "",
+    "selection": "recomputed_r_selection"
+  },
+  "BIRDdev:1377:california_schools": {
+    "question": "How many student have the position of president?",
+    "family": "california_schools",
+    "schema": "",
+    "sql": "",
+    "selection": "recomputed_r_selection"
+  }
+}

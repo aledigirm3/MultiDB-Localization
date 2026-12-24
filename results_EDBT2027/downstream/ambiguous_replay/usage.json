@@ -1,0 +1,214 @@
+{
+  "calls": [
+    {
+      "question": "BIRDdev:00093",
+      "stage": "debit_card_specializing:r",
+      "signature": "9d4689d0682a0857ab999c5b623a373dd0ba3fb33ff2801db2199784f23b2186",
+      "response": {
+        "request_id": "cfba47a2-b905-49e1-8f8e-3c5db992039e",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "NONE",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 876,
+          "outputTokens": 94,
+          "totalTokens": 970
+        },
+        "wall_s": 0.4548236000000543
+      }
+    },
+    {
+      "question": "BIRDdev:00093",
+      "stage": "debit_card_specializing:sql_r",
+      "signature": "af9e67654b9d0a774372105434d2f3a90f59d0e37c0d570501c54e2c1c43df64",
+      "response": {
+        "request_id": "d6a00056-3a34-4fab-87e2-630430d08134",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "SELECT COUNT(*) \nFROM \"customers\" \nWHERE \"gender\" = 'Male' \n  AND \"region\" = 'North Bohemia' \n  AND \"salary\" > 8000;",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 161,
+          "outputTokens": 521,
+          "totalTokens": 682
+        },
+        "wall_s": 1.6001068999999006
+      }
+    },
+    {
+      "question": "BIRDdev:00093",
+      "stage": "debit_card_specializing:tables",
+      "signature": "661611912b621dea2dfcd915e2c1b753507f5533d8a670335e1b08c9aa246897",
+      "response": {
+        "request_id": "c0b20ba4-9b1a-4dc6-940a-f48df36ecdca",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "NONE",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 1485,
+          "outputTokens": 158,
+          "totalTokens": 1643
+        },
+        "wall_s": 0.6488396000002012
+      }
+    },
+    {
+      "question": "BIRDdev:00185",
+      "stage": "debit_card_specializing:r",
+      "signature": "6e2b34c0dd8e50396aabc376782a055bc49c3b81689254a1c7e8c9aaf71ca330",
+      "response": {
+        "request_id": "2b948689-58cc-4a59-9611-639a146a0642",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "NONE",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 869,
+          "outputTokens": 99,
+          "totalTokens": 968
+        },
+        "wall_s": 0.49433399999998073
+      }
+    },
+    {
+      "question": "BIRDdev:00185",
+      "stage": "debit_card_specializing:sql_r",
+      "signature": "de699d19dbbaff9742ab2b6bf15ed0b98d5675053a73691b4fb243255ac85220",
+      "response": {
+        "request_id": "fbb776f4-b1d1-41a3-ba98-81578f85531c",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "SELECT \n    SUM(CASE WHEN gender = 'F' THEN 1 ELSE 0 END) * 1.0 / COUNT(*) AS proportion\nFROM customers\nWHERE branch_name = 'Prague';",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 154,
+          "outputTokens": 574,
+          "totalTokens": 728
+        },
+        "wall_s": 1.7927968999999848
+      }
+    },
+    {
+      "question": "BIRDdev:00185",
+      "stage": "debit_card_specializing:tables",
+      "signature": "ed356ee81e32dab282935e2a394a58007acb9aa6df0f6146b85509d8e0c5a641",
+      "response": {
+        "request_id": "dc36da15-6206-4aea-8703-b23851baa97e",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "NONE",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 1478,
+          "outputTokens": 205,
+          "totalTokens": 1683
+        },
+        "wall_s": 0.8391954999999598
+      }
+    },
+    {
+      "question": "BIRDdev:00598",
+      "stage": "california_schools:tables",
+      "signature": "2c938bffb5dc53d0111fbcf56e27f68ca944811d68b3a96a8353eca3bb1dd66b",
+      "response": {
+        "request_id": "e6678c38-2e08-484e-8c36-d98ec376acf1",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "NONE",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 1852,
+          "outputTokens": 189,
+          "totalTokens": 2041
+        },
+        "wall_s": 0.7240607999999611
+      }
+    },
+    {
+      "question": "BIRDdev:00638",
+      "stage": "card_games:tables",
+      "signature": "ba71d9023c7415e8b187647978dde034d07763e7ab3e78aaa3df02c5f5b43226",
+      "response": {
+        "request_id": "ef432487-ae48-4ed8-9038-c6d9a42c02c7",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "NONE",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 1875,
+          "outputTokens": 112,
+          "totalTokens": 1987
+        },
+        "wall_s": 0.557887300000175
+      }
+    },
+    {
+      "question": "BIRDdev:01377",
+      "stage": "california_schools:tables",
+      "signature": "c50d23e4ae34faf72d21c55f7ca7f4b3883dadf08383f8953f705b21c5aad13e",
+      "response": {
+        "request_id": "5f048140-c54b-4627-852f-5e1f5359fb72",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "NONE",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 1843,
+          "outputTokens": 90,
+          "totalTokens": 1933
+        },
+        "wall_s": 0.4669436000001497
+      }
+    },
+    {
+      "question": "SPIDERdev1.0:00806",
+      "stage": "car_1:sql_r",
+      "signature": "c22d1fd7141cd0185631183fee68f032682dba184bb7e9277da9bbf51ac414d3",
+      "response": {
+        "request_id": "2b23e832-87a3-4b5d-8447-d2a6e73786e7",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "SELECT COUNT(*) AS country_count\nFROM \"countries\"\nWHERE \"Continent\" = (\n    SELECT \"ContinentId\"\n    FROM \"continents\"\n    WHERE \"Name\" = 'Asia'\n);",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 170,
+          "outputTokens": 618,
+          "totalTokens": 788
+        },
+        "wall_s": 2.7898988000001737
+      }
+    },
+    {
+      "question": "SPIDERdev1.0:00807",
+      "stage": "car_1:sql_r",
+      "signature": "9ddb6f2373d3f874609bfb9841646aac66805273afb32d174d1a2363af247b2b",
+      "response": {
+        "request_id": "58cbfa36-c888-4f67-bd1e-b785f47c78db",
+        "sdk_retries": 0,
+        "stop_reason": "end_turn",
+        "text": "SELECT COUNT(*) AS AsiaCountryCount\nFROM countries\nWHERE Continent = (\n    SELECT ContinentId\n    FROM continents\n    WHERE Name = 'Asia'\n);",
+        "usage": {
+          "cacheReadInputTokens": 0,
+          "cacheWriteInputTokens": 0,
+          "inputTokens": 171,
+          "outputTokens": 409,
+          "totalTokens": 580
+        },
+        "wall_s": 1.5349790999998731
+      }
+    }
+  ],
+  "cost_usd": 0.00461131
+}

@@ -1,0 +1,17 @@
+dataset,method,questions,execution_correct,exact,exact_match,wrong_clone,wrong_clone_match,wrong_family,wrong_family_match,pending
+SPIDERdev1.0,Gold,34,26,34,26,0,0,0,0,0
+SPIDERdev1.0,Hybrid-DB,34,26,34,26,0,0,0,0,0
+SPIDERdev1.0,Iterative-JAR,34,7,9,7,23,0,2,0,0
+SPIDERdev1.0,DBCopilot,34,4,8,4,25,0,1,0,0
+BIRDdev,Gold,126,41,126,41,0,0,0,0,0
+BIRDdev,Hybrid-DB,126,36,103,36,21,0,2,0,0
+BIRDdev,Iterative-JAR,126,15,51,15,73,0,2,0,0
+BIRDdev,DBCopilot,126,26,60,26,64,0,2,0,0
+ARCHER,Gold,28,7,28,7,0,0,0,0,0
+ARCHER,Hybrid-DB,28,6,25,6,3,0,0,0,0
+ARCHER,Iterative-JAR,28,3,14,3,14,0,0,0,0
+ARCHER,DBCopilot,28,2,4,2,24,0,0,0,0
+all,Gold,188,74,188,74,0,0,0,0,0
+all,Hybrid-DB,188,68,162,68,24,0,2,0,0
+all,Iterative-JAR,188,25,74,25,110,0,4,0,0
+all,DBCopilot,188,32,72,32,113,0,3,0,0

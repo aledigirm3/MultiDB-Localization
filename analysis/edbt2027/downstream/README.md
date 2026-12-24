@@ -1,5 +1,8 @@
 # Downstream SQL generation
 
+The [ambiguous database replay](../../../results_EDBT2027/downstream/ambiguous_replay/README.md)
+compares the archived R queries on the gold and retrieved clones for 188 questions.
+
 This EDBT revision experiment uses the standard Spider dev 1.0, BIRD dev,
 and ARCHER files in `datasets/`. Each question uses its gold database in all
 four conditions. The schema shown to the common GPT-OSS-120B generator is
