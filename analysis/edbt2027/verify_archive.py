@@ -192,6 +192,32 @@ def verify_bird_within_family_errors():
     print("Verified the 21 BIRD within-family error records and channel margins.")
 
 
+def verify_ambiguous_full():
+    folder = ARCHIVE / "downstream"
+    rows = read_jsonl(folder / "ambiguous_full_check/predictions.jsonl")
+    gold = {(row["dataset"], row["question_id"]): row
+            for row in read_jsonl(folder / "ambiguous_replay/predictions.jsonl") if row["method"] == "Gold"}
+    require(len(rows) == len(gold) == 188, "Unexpected full-schema sample size")
+    for dataset, expected in {"SPIDERdev1.0": (34, 25, 25, 26), "BIRDdev": (126, 37, 38, 41),
+                              "ARCHER": (28, 4, 4, 7)}.items():
+        source = {r["index"]: r for r in read_jsonl(folder / "point4/full" / dataset / "predictions.jsonl")}
+        items = [row for row in rows if row["dataset"] == dataset]
+        for row in items:
+            reduced = gold.pop((dataset, row["question_id"]))
+            original = source[row["original_index"]]
+            full = original["arms"]["full"]
+            require(row["gold_db"] == reduced["gold"] and row["r_correct"] == reduced["correct"]
+                    and row["original_index"] == reduced["original_index"]
+                    and (original["db_id"], original["question"], original["gold_sql"]) ==
+                    (family(reduced["gold"]), reduced["question"], reduced["gold_sql"])
+                    and (row["sql"], row["original_correct"]) == (full["sql"], full["correct"])
+                    and row["correct"] == (row["status"] == "correct"), "Full-schema replay misaligned")
+        counts = tuple(sum(r[key] for r in items) for key in ("original_correct", "correct", "r_correct"))
+        require((len(items), *counts) == expected, f"{dataset}: unexpected full-schema comparison")
+    require(not gold, "Missing full-schema results")
+    print("Verified 188 matched questions: 67 full-schema and 74 R successes on gold clones.")
+
+
 def verify_ambiguous_replay():
     directory = ARCHIVE / "downstream" / "ambiguous_replay"
     records = read_jsonl(directory / "predictions.jsonl")
@@ -225,6 +251,7 @@ if __name__ == "__main__":
     verify_paraphrases()
     verify_sql()
     verify_ambiguous_replay()
+    verify_ambiguous_full()
     verify_sensitivity()
     verify_optimized_efficiency()
     verify_description_family()

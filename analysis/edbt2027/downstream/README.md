@@ -3,6 +3,22 @@
 The [ambiguous database replay](../../../results_EDBT2027/downstream/ambiguous_replay/README.md)
 compares the archived R queries on the gold and retrieved clones for 188 questions.
 
+### Full schema vs. R on the gold clone
+
+Run from the repository root with the three ambiguous SQLite datasets installed.
+The script matches archived SQL to questions, checks the clone schemas, executes
+the full-schema and gold queries locally, then checks every record against the
+[archived comparison](../../../results_EDBT2027/downstream/ambiguous_full_check/README.md).
+It reuses the gold-clone R outcomes from the replay. No new model calls are needed.
+
+```powershell
+python -B analysis/edbt2027/downstream/ambiguous_full_check.py
+```
+
+The default output is `results/edbt2027/downstream/ambiguous_full_replay/predictions.jsonl`.
+
+### SQL generation on the standard benchmarks
+
 This EDBT revision experiment uses the standard Spider dev 1.0, BIRD dev,
 and ARCHER files in `datasets/`. Each question uses its gold database in all
 four conditions. The schema shown to the common GPT-OSS-120B generator is

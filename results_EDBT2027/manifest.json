@@ -732,6 +732,14 @@
       "bytes": 2802,
       "sha256": "936ab9b8466e879e51909c0282e3c42471a82c0df3e6394c3033fa97a11f50e1"
     },
+    "downstream/ambiguous_full_check/predictions.jsonl": {
+      "bytes": 90103,
+      "sha256": "6b2d44edee371b923bb937290af6fe424a0a57d789a0cde8600129e7f136dcc8"
+    },
+    "downstream/ambiguous_full_check/README.md": {
+      "bytes": 1092,
+      "sha256": "027b1fd7e0c2fb2e61ab06977c418470bf700402dd3a71fbe05b4042f29f1199"
+    },
     "downstream/ambiguous_replay/predictions.jsonl": {
       "bytes": 679759,
       "sha256": "dfeab17b747c6c189a28db5c012f58b3251f15ad00b43097e526e75771140dda"
@@ -1541,8 +1549,8 @@
       "sha256": "26edd637cb32bb902375172689e89707ed8dc14d32f6ea6ec72d5e78ffd1b8c0"
     },
     "README.md": {
-      "bytes": 6726,
-      "sha256": "e8243c6c64ca99dd67ad8cb953901109c3a8a2cbd610f074c19b281a36620b77"
+      "bytes": 6929,
+      "sha256": "1d7a6d635aa78bb95ba33e03a284a66f55f7ee61e07a425b9881fd918fce0805"
     },
     "sensitivity/birdtrain_validation/dataset/ambiguity_metadata.json": {
       "bytes": 408989,
