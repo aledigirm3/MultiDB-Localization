@@ -13,8 +13,9 @@ import numpy as np
 import torch
 
 from priority2_data import ROOT, read, write_csv
-from retrieval_performance import Catalog, build_catalog, measure, retriever, score_queries
-from sqale_full_audit import CorpusBuilder, ExactBM25, fingerprint, save
+from retrieval_performance import build_catalog, measure, retriever, score_queries
+from sqale_full_audit import fingerprint, save
+from DB_extractor import build_optimized, optimized_sparse, score_optimized
 
 
 DATASETS = (
@@ -23,43 +24,6 @@ DATASETS = (
     "BEAVER", "BEAVER-ambiguous",
 )
 REFERENCE = ROOT / "results_DB_retrieval_tune_BIRDtrain" / "DB_retrieval"
-
-
-def build_optimized(embedder, documents, descriptions):
-    names = [row["name"] for row in descriptions]
-    builder = CorpusBuilder(names)
-    for doc in documents:
-        builder.add(doc)
-    sparse = ExactBM25(builder.vocab, np.asarray(builder.lengths), np.asarray(builder.db),
-                       builder.posting_index(), len(names))
-    description_vectors = retriever.build_description_embeddings(embedder, descriptions)
-    unique = embedder.get_sentences_embeddings(list(builder.text_ids))
-    table_vectors = unique[torch.as_tensor(np.asarray(builder.doc_text), dtype=torch.long, device=embedder.device)]
-    catalog = Catalog(names, documents, sparse, retriever.build_table_indices_by_db(documents),
-                      description_vectors, table_vectors)
-    return catalog, len(builder.text_ids)
-
-
-def optimized_sparse(question, catalog):
-    return dict(zip(catalog.names, catalog.bm25.score(question).tolist(), strict=True))
-
-
-def score_optimized(embedder, catalog, questions):
-    vectors = embedder.get_sentences_embeddings([retriever.QUERY_INSTRUCTION + q for q in questions])
-    descriptions = retriever.cosine_score_matrix(vectors, catalog.descriptions, "Description")
-    tables = retriever.aggregate_table_embedding_scores(
-        retriever.cosine_score_matrix(vectors, catalog.tables, "Table"),
-        catalog.table_indices, catalog.names,
-    )
-    results = []
-    for question, desc, dense in zip(questions, descriptions, tables, strict=True):
-        channels = retriever.normalize_database_scores(
-            dict(zip(catalog.names, desc.tolist(), strict=True)),
-            dict(zip(catalog.names, dense.tolist(), strict=True)),
-            optimized_sparse(question, catalog),
-        )
-        results.append((retriever.select_database(catalog.names, *channels), channels))
-    return results
 
 
 def dense_payload(catalog):

@@ -1,17 +1,23 @@
+import argparse
 import json
 import math
 import os
 import sys
 import time
-from collections import defaultdict
+from array import array
+from collections import Counter, defaultdict
+from dataclasses import dataclass
 from pathlib import Path
 
+import numpy as np
+import scipy.sparse as sp
 from rank_bm25 import BM25Okapi
 from sentence_transformers import util
 import torch
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
+from catalog_io import iter_array
 from embedder import Embedder
 import paths
 from ansi_colors import *
@@ -253,6 +259,9 @@ def aggregate_table_embedding_scores_memory_efficient(
     table_embeddings,
     table_docs: list,
     database_names: list,
+    *,
+    table_db_ids=None,
+    text_ids=None,
 ):
     """Compute the same per-DB table maximum without the full similarity matrix."""
     if TABLE_EMBEDDING_TABLES_PER_DB != 1:
@@ -261,19 +270,22 @@ def aggregate_table_embedding_scores_memory_efficient(
             "TABLE_EMBEDDING_TABLES_PER_DB = 1."
         )
 
-    database_indices = {
-        database_name: index
-        for index, database_name in enumerate(database_names)
-    }
-    try:
-        table_database_indices = torch.tensor([
-            database_indices[table_doc["db"]]
-            for table_doc in table_docs
-        ], dtype=torch.long)
-    except KeyError as error:
-        raise ValueError(
-            f"Table document references an unknown database: {error.args[0]}"
-        ) from error
+    if table_db_ids is None:
+        database_indices = {
+            database_name: index
+            for index, database_name in enumerate(database_names)
+        }
+        try:
+            table_database_indices = torch.tensor([
+                database_indices[table_doc["db"]]
+                for table_doc in table_docs
+            ], dtype=torch.long)
+        except KeyError as error:
+            raise ValueError(
+                f"Table document references an unknown database: {error.args[0]}"
+            ) from error
+    else:
+        table_database_indices = torch.as_tensor(table_db_ids, dtype=torch.long)
 
     database_table_counts = torch.bincount(
         table_database_indices,
@@ -301,15 +313,18 @@ def aggregate_table_embedding_scores_memory_efficient(
 
     for table_start in range(
         0,
-        len(table_docs),
+        len(table_database_indices),
         MEMORY_EFFICIENT_TABLE_BATCH_SIZE,
     ):
         table_end = min(
             table_start + MEMORY_EFFICIENT_TABLE_BATCH_SIZE,
-            len(table_docs),
+            len(table_database_indices),
         )
+        rows = slice(table_start, table_end)
+        if text_ids is not None:
+            rows = text_ids[rows]
         table_batch = torch.as_tensor(
-            table_embeddings[table_start:table_end],
+            table_embeddings[rows],
             device=device,
         )
         normalized_tables = util.normalize_embeddings(table_batch)
@@ -424,46 +439,165 @@ def sample_question_id(sample: dict, fallback_question_id: int) -> int:
     return sample.get("question_id", fallback_question_id)
 
 
-def extract_DB(
-    embedder: Embedder,
-    dataset: str,
-    memory_efficient: bool = False,
-):
-    """Retrieve databases, optionally streaming table similarities in batches."""
-    validate_hyperparameters()
-    dataset_paths = get_dataset_paths(dataset)
+@dataclass
+class Catalog:
+    names: list
+    documents: list | None
+    bm25: object
+    table_indices: dict | None
+    descriptions: torch.Tensor
+    tables: torch.Tensor | np.ndarray
+    text_ids: np.ndarray | None = None
 
-    with open(dataset_paths["doc_path"], "r", encoding="utf-8") as f:
-        table_docs = json.load(f)
 
-    with open(dataset_paths["descriptions_path"], "r", encoding="utf-8") as f:
-        descriptions = json.load(f)
+class CorpusBuilder:
+    """Keep compact posting arrays and exact-string deduplicated dense text."""
 
-    with open(dataset_paths["questions_path"], "r", encoding="utf-8") as f:
-        data = json.load(f)
+    def __init__(self, names):
+        if len(set(names)) != len(names):
+            raise ValueError("Duplicate database names in descriptions.")
+        self.names = {name: index for index, name in enumerate(names)}
+        self.vocab = {}
+        self.ids = array("i")
+        self.freqs = array("i")
+        self.ptr = array("q", [0])
+        self.lengths = array("i")
+        self.db = array("i")
+        self.text_ids = {}
+        self.doc_text = array("i")
 
-    if not data:
-        os.makedirs(dataset_paths["results_folder"], exist_ok=True)
-        with open(dataset_paths["result_file_path"], "w", encoding="utf-8") as f:
-            json.dump([], f, ensure_ascii=False, indent=4)
-        return
+    def add(self, doc):
+        if doc["db"] not in self.names:
+            raise ValueError(f"Unknown database in table documents: {doc['db']}")
+        self.db.append(self.names[doc["db"]])
+        tokens = doc.get("bm25_text", "").split()
+        if not BM25_USE_CHAR4:
+            tokens = [token for token in tokens if not token.startswith("char4:")]
+        self.lengths.append(len(tokens))
+        frequencies = Counter(tokens)
+        for token, count in frequencies.items():
+            idx = self.vocab.setdefault(token, len(self.vocab))
+            self.ids.append(idx)
+            self.freqs.append(count)
+        self.ptr.append(len(self.ids))
+        text = build_table_text(doc)
+        self.doc_text.append(self.text_ids.setdefault(text, len(self.text_ids)))
 
-    if not table_docs:
-        raise ValueError("The table document file is empty.")
-    if not descriptions:
-        raise ValueError("The database description file is empty.")
-
-    database_names = [
-        description["name"]
-        for description in descriptions
-    ]
-
-    if memory_efficient and TABLE_EMBEDDING_TABLES_PER_DB != 1:
-        raise ValueError(
-            "memory_efficient=True requires "
-            "TABLE_EMBEDDING_TABLES_PER_DB = 1."
+    def posting_index(self):
+        csr = sp.csr_matrix(
+            (np.asarray(self.freqs), np.asarray(self.ids), np.asarray(self.ptr)),
+            shape=(len(self.db), len(self.vocab)),
         )
+        return csr.tocsc()
 
+
+class ExactBM25:
+    def __init__(self, vocab, lengths, db, postings, database_count):
+        self.vocab, self.lengths, self.db, self.postings = vocab, lengths, db, postings
+        self.database_count = database_count
+        self.counts = np.bincount(self.db, minlength=database_count)
+        if np.any(self.counts == 0):
+            raise ValueError("A database has no indexed table")
+        self.order = np.argsort(self.db, kind="stable")
+        self.sorted_db = self.db[self.order]
+        self.starts = np.concatenate(([0], np.cumsum(self.counts)[:-1]))
+        self.positions = np.arange(len(db))
+        self.divisor = np.minimum(self.counts, BM25_TABLES_PER_DB)
+        self.norm = BM25_K1 * (1 - BM25_B + BM25_B * lengths / lengths.mean())
+        # Match rank_bm25's insertion-order summation and negative-IDF floor.
+        n = len(db)
+        dfs = np.diff(postings.indptr)
+        idf = [math.log(n - int(df) + .5) - math.log(int(df) + .5) for df in dfs]
+        epsilon = 0.25 * sum(idf) / len(idf)
+        self.idf = np.asarray([value if value >= 0 else epsilon for value in idf], dtype=np.float64)
+
+    def table_scores(self, query):
+        normalized = normalize_and_stem_text(query)
+        words = (add_char4_tokens(normalized).split() if BM25_USE_CHAR4
+                 else normalized.split())
+        scores = np.zeros(len(self.db))
+        for token in words:
+            index = self.vocab.get(token)
+            if index is None:
+                continue
+            start, end = self.postings.indptr[index:index + 2]
+            rows = self.postings.indices[start:end]
+            count = self.postings.data[start:end]
+            scores[rows] += self.idf[index] * (
+                count * (BM25_K1 + 1) / (count + self.norm[rows])
+            )
+        return np.maximum(scores, 0)
+
+    def score(self, query):
+        ordered = self.table_scores(query)[self.order]
+        best = np.maximum.reduceat(ordered, self.starts)
+        if BM25_TABLES_PER_DB != 2:
+            raise ValueError("Optimized BM25 requires top-two sparse aggregation")
+        first = np.minimum.reduceat(
+            np.where(ordered == best[self.sorted_db], self.positions, len(ordered)), self.starts
+        )
+        ordered[first] = 0
+        return (best + np.maximum.reduceat(ordered, self.starts)) / self.divisor
+
+
+def build_optimized(embedder, documents, descriptions, memory_efficient=False):
+    names = [row["name"] for row in descriptions]
+    builder = CorpusBuilder(names)
+    for doc in documents:
+        builder.add(doc)
+    if not builder.db:
+        raise ValueError("The table document file is empty.")
+    sparse = ExactBM25(
+        builder.vocab, np.asarray(builder.lengths), np.asarray(builder.db),
+        builder.posting_index(), len(names),
+    )
+    texts = list(builder.text_ids)
+    mapping = np.asarray(builder.doc_text)
+    del builder  # Free the posting buffers before encoding large catalogs.
+    description_vectors = build_description_embeddings(embedder, descriptions)
+    if memory_efficient:
+        # Keep only distinct vectors on the CPU and expand one table batch at a time.
+        unique = embedder.get_sentences_embeddings(texts, as_tensor=False)
+        return Catalog(names, None, sparse, None, description_vectors, unique, mapping), len(texts)
+    unique = embedder.get_sentences_embeddings(texts)
+    table_vectors = unique[torch.as_tensor(mapping, dtype=torch.long, device=embedder.device)]
+    catalog = Catalog(names, documents, sparse, build_table_indices_by_db(documents),
+                      description_vectors, table_vectors)
+    return catalog, len(texts)
+
+
+def optimized_sparse(question, catalog):
+    return dict(zip(catalog.names, catalog.bm25.score(question).tolist(), strict=True))
+
+
+def iter_optimized(embedder, catalog, questions):
+    """Yield the predicted ID and three normalized channels one question at a time."""
+    vectors = embedder.get_sentences_embeddings([QUERY_INSTRUCTION + q for q in questions])
+    descriptions = cosine_score_matrix(vectors, catalog.descriptions, "Description")
+    if catalog.text_ids is not None:
+        tables = aggregate_table_embedding_scores_memory_efficient(
+            vectors, catalog.tables, None, catalog.names,
+            table_db_ids=catalog.bm25.db, text_ids=catalog.text_ids,
+        )
+    else:
+        tables = aggregate_table_embedding_scores(
+            cosine_score_matrix(vectors, catalog.tables, "Table"),
+            catalog.table_indices, catalog.names,
+        )
+    for question, desc, dense in zip(questions, descriptions, tables, strict=True):
+        channels = normalize_database_scores(
+            dict(zip(catalog.names, desc.tolist(), strict=True)),
+            dict(zip(catalog.names, dense.tolist(), strict=True)),
+            optimized_sparse(question, catalog),
+        )
+        yield select_database(catalog.names, *channels), channels
+
+
+def score_optimized(embedder, catalog, questions):
+    return list(iter_optimized(embedder, catalog, questions))
+
+
+def original_predictions(embedder, table_docs, descriptions, data, database_names, memory_efficient):
     bm25 = build_bm25(table_docs)
     description_embeddings = build_description_embeddings(embedder, descriptions)
     table_embeddings = build_table_embeddings(
@@ -499,8 +633,6 @@ def extract_DB(
             database_names,
         )
 
-    result_list = []
-
     for question_id, sample in enumerate(data):
         description_scores = dict(zip(
             database_names,
@@ -520,8 +652,64 @@ def extract_DB(
         normalized_scores = normalize_database_scores(
             description_scores, table_scores, bm25_scores
         )
-        db_result = select_database(database_names, *normalized_scores)
+        yield select_database(database_names, *normalized_scores)
 
+
+def extract_DB(
+    embedder: Embedder,
+    dataset: str,
+    memory_efficient: bool | None = None,
+    *,
+    optimized: bool = True,
+    check_archive: bool = False,
+):
+    """Retrieve databases, optionally streaming table similarities in batches."""
+    validate_hyperparameters()
+    dataset_paths = get_dataset_paths(dataset)
+
+    if memory_efficient is None:
+        memory_efficient = dataset == "SQALE3-ambiguous"
+    # Custom sparse top-k configurations use the general reference implementation.
+    if BM25_TABLES_PER_DB != 2:
+        optimized = False
+    if optimized and memory_efficient:
+        table_docs = iter_array(dataset_paths["doc_path"])
+    else:
+        with open(dataset_paths["doc_path"], "r", encoding="utf-8") as f:
+            table_docs = json.load(f)
+
+    with open(dataset_paths["descriptions_path"], "r", encoding="utf-8") as f:
+        descriptions = json.load(f)
+
+    with open(dataset_paths["questions_path"], "r", encoding="utf-8") as f:
+        data = json.load(f)
+
+    if not data:
+        return finish_retrieval(dataset_paths, [], check_archive)
+
+    if not table_docs:
+        raise ValueError("The table document file is empty.")
+    if not descriptions:
+        raise ValueError("The database description file is empty.")
+
+    if memory_efficient and TABLE_EMBEDDING_TABLES_PER_DB != 1:
+        raise ValueError(
+            "memory_efficient=True requires "
+            "TABLE_EMBEDDING_TABLES_PER_DB = 1."
+        )
+
+    if optimized:
+        catalog, _ = build_optimized(embedder, table_docs, descriptions, memory_efficient)
+        questions = [sample["question"] for sample in data]
+        predictions = (name for name, _ in iter_optimized(embedder, catalog, questions))
+    else:
+        database_names = [row["name"] for row in descriptions]
+        predictions = original_predictions(
+            embedder, table_docs, descriptions, data, database_names, memory_efficient
+        )
+
+    result_list = []
+    for question_id, (sample, db_result) in enumerate(zip(data, predictions, strict=True)):
         item = {
             "question_id": sample_question_id(sample, question_id),
             "db_id": sample["db_id"],
@@ -532,6 +720,24 @@ def extract_DB(
 
         result_list.append(item)
 
+    finish_retrieval(dataset_paths, result_list, check_archive)
+
+
+def finish_retrieval(dataset_paths, result_list, check_archive):
+    if check_archive:
+        root = Path(__file__).resolve().parents[2]
+        reference = (root / "results_DB_retrieval_tune_BIRDtrain" / "DB_retrieval"
+                     / dataset_paths["result_file_path"].name)
+        with reference.open(encoding="utf-8-sig") as file:
+            expected = json.load(file)
+        if len(expected) != len(result_list):
+            raise ValueError(f"{reference.name}: expected {len(expected)} records, got {len(result_list)}")
+        for index, (row, archived) in enumerate(zip(result_list, expected, strict=True)):
+            if row != archived:
+                raise ValueError(f"{reference.name}: record {index} differs from the archive")
+        print(f"{reference.name}: {len(expected)} matching records")
+        return
+
     os.makedirs(dataset_paths["results_folder"], exist_ok=True)
     with open(dataset_paths["result_file_path"], "w", encoding="utf-8") as f:
         json.dump(result_list, f, ensure_ascii=False, indent=4)
@@ -540,69 +746,17 @@ def extract_DB(
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Run Hybrid-DB database localization.")
+    parser.add_argument("--dataset", default="SQALE3-ambiguous", help="Catalog ID, e.g. SPIDERdev1")
+    parser.add_argument("--check-archive", action="store_true",
+                        help="Check all records against the paper archive without writing predictions")
+    parser.add_argument("--original", action="store_true", help="Use the original rank_bm25 implementation")
+    parser.add_argument("--memory-efficient", action="store_true", default=None,
+                        help="Stream table similarities in batches (automatic on SQaLE3)")
+    args = parser.parse_args()
+    get_dataset_paths(args.dataset)
     start = time.perf_counter()
-    embedder = Embedder(
-        model_name=EMBEDDING_MODEL_NAME,
-        device_name=EMBEDDING_DEVICE_NAME,
-    )
-
-    # print(f"\n{CYAN}Processing BIRDdev...{RESET}")
-    # extract_DB(embedder, "BIRDdev")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-
-    # print(f"\n{CYAN}Processing SPIDERdev1...{RESET}")
-    # extract_DB(embedder, "SPIDERdev1")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-
-    # print(f"\n{CYAN}Processing BIRDdev-ambiguous...{RESET}")
-    # extract_DB(embedder, "BIRDdev-ambiguous")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-
-    # print(f"\n{CYAN}Processing SPIDERdev1-ambiguous...{RESET}")
-    # extract_DB(embedder, "SPIDERdev1-ambiguous")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-
-    # print(f"\n{CYAN}Processing BIRDtrain...{RESET}")
-    # extract_DB(embedder, "BIRDtrain")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-
-    # print(f"\n{CYAN}Processing BIRDtrain-ambiguous...{RESET}")
-    # extract_DB(embedder, "BIRDtrain-ambiguous")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-
-    # print(f"\n{CYAN}Processing BEAVER...{RESET}")
-    # extract_DB(embedder, "BEAVER")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-
-    # print(f"\n{CYAN}Processing BEAVER-ambiguous...{RESET}")
-    # extract_DB(embedder, "BEAVER-ambiguous")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-    #Time: 30.20s
-
-
-    # print(f"\n{CYAN}Processing ARCHER...{RESET}")
-    # extract_DB(embedder, "ARCHER")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-    # Time: 6.17s
-
-    # print(f"\n{CYAN}Processing ARCHER-ambiguous...{RESET}")
-    # extract_DB(embedder, "ARCHER-ambiguous")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-    #Time: 6.95s
-    
-    # print(f"\n{CYAN}Processing SPIDERtrain...{RESET}")
-    # extract_DB(embedder, "SPIDERtrain")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-    #Time: 39.83s
-
-    # print(f"\n{CYAN}Processing SPIDERtrain-ambiguous...{RESET}")
-    # extract_DB(embedder, "SPIDERtrain-ambiguous")
-    # print(f"{GREEN}Extraction completed!{RESET}\n")
-    #Time: 10.43s
-
-    print(f"\n{CYAN}Processing SQALE3-ambiguous...{RESET}")
-    extract_DB(embedder, "SQALE3-ambiguous", memory_efficient=True)
-    print(f"{GREEN}Extraction completed!{RESET}\n")
-
-    end = time.perf_counter()
-    print(f"Time: {end - start:.2f}s")
+    embedder = Embedder(EMBEDDING_MODEL_NAME, EMBEDDING_DEVICE_NAME)
+    extract_DB(embedder, args.dataset, memory_efficient=args.memory_efficient,
+               optimized=not args.original, check_archive=args.check_archive)
+    print(f"Time: {time.perf_counter() - start:.2f}s")

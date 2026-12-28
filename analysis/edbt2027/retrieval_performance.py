@@ -12,7 +12,6 @@ import subprocess
 import sys
 from collections import defaultdict
 from contextlib import contextmanager
-from dataclasses import dataclass
 from pathlib import Path
 from threading import Event, Thread
 from time import perf_counter
@@ -24,6 +23,7 @@ import torch
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src" / "DB_retrieval"))
 import DB_extractor as retriever
+from DB_extractor import Catalog
 
 DATASET = "SPIDERtrain"
 CATALOG_SIZES = (20, 50, 100, 140)
@@ -35,16 +35,6 @@ REFERENCE = (
     ROOT / "results_DB_retrieval_tune_BIRDtrain" / "DB_retrieval"
     / "SPIDERtrain_DB_extractor.json"
 )
-
-
-@dataclass
-class Catalog:
-    names: list
-    documents: list
-    bm25: object
-    table_indices: dict
-    descriptions: torch.Tensor
-    tables: torch.Tensor
 
 
 def read_json(path):

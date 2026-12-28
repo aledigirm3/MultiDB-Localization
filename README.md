@@ -20,6 +20,14 @@ query. The [EDBT 2027 revision experiments](analysis/edbt2027/README.md) extend
 the evaluation to SQL generation, robustness, efficiency and additional
 baselines. The definitive results are in [results_EDBT2027](results_EDBT2027/README.md).
 
+The [188-question SQL comparison](results_EDBT2027/downstream/ambiguous_full_check/README.md)
+reports 67 correct executions with the full schema and 74 with the reduced
+schema (R) on the gold clone. The [retrieval replay](results_EDBT2027/downstream/ambiguous_replay/README.md)
+holds R fixed and compares database selectors. To repeat the full-schema
+check locally with the SQLite clones, run
+`python -B analysis/edbt2027/downstream/ambiguous_full_check.py`.
+To verify the versioned archive offline, run `python -B analysis/edbt2027/verify_archive.py`.
+
 ## Hybrid-DB
 
 The hybrid retriever assigns each candidate database three query-dependent
@@ -224,21 +232,43 @@ database.
 
 ### 5. Run and evaluate database retrieval
 
-From `src/DB_retrieval`, either configure the script's `__main__` block or call
-the function directly:
+Run from the repository root. Hybrid-DB uses the optimized implementation by
+default. It indexes BM25 term frequencies by token and encodes identical table
+texts once, retaining every table and database as a candidate. Both paths use
+the same normalization, fusion weights and database-ID tie-break.
 
-```python
-from DB_extractor import extract_DB
-from embedder import Embedder
-
-embedder = Embedder("BAAI/bge-large-en-v1.5", "cuda")
-extract_DB(embedder, "BIRDdev")
+```powershell
+python src/DB_retrieval/DB_extractor.py --dataset BIRDdev
 ```
 
-For the current SQaLE3 content-ambiguous workload,
-`memory_efficient=True` computes the same configured top-1 dense-table score in
-batches instead of materializing the full similarity matrix. Results are saved
-under `results/DB_retrieval/`.
+This writes the usual JSON under `results/DB_retrieval/` and replaces any
+previous run for that dataset. To check the **complete ordered records** against
+the [paper predictions](results_DB_retrieval_tune_BIRDtrain/DB_retrieval/)
+without writing output, use `--check-archive`. A difference in count, question,
+ID, SQL or predicted database causes a nonzero exit. For example:
+
+```powershell
+python src/DB_retrieval/DB_extractor.py --dataset SPIDERdev1-ambiguous --check-archive
+python src/DB_retrieval/DB_extractor.py --dataset SPIDERdev1-ambiguous --original --check-archive
+python src/DB_retrieval/DB_extractor.py --dataset SQALE3-ambiguous --check-archive
+```
+
+`--original` selects the reference BM25 and per-table encoding path. Both paths
+use the same encoder and require the prepared catalog and database descriptions.
+Both Spider commands check the exact clone ID. GPU batching can introduce
+small differences in dense scores. See the
+[paired comparison](results_EDBT2027/sqale/optimization/report.md) and
+[reproduction commands](analysis/edbt2027/README.md#hybrid-db-optimization-comparison).
+
+Omitting `--dataset` selects `SQALE3-ambiguous`. Its batched mode is automatic.
+Use `--memory-efficient` on other catalogs to compute the top dense table score
+in batches. The optimized batched path streams the JSON array, stores distinct
+table embeddings in host memory and expands one batch at a time. The CLI
+builds the index on each invocation. For checkpointed SQaLE3 measurements see
+the [full catalog audit](analysis/edbt2027/README.md#full-sqale3-and-table-description-preparation).
+In Python, call `extract_DB(embedder, "BIRDdev")` from `src/DB_retrieval`.
+The corresponding keyword options are `optimized=False`, `memory_efficient=True`
+and `check_archive=True`.
 
 Evaluate every supported result currently present in that directory with:
 

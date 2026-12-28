@@ -4,11 +4,8 @@ import argparse
 import csv
 import hashlib
 import json
-import math
 import random
 import statistics
-from array import array
-from collections import Counter
 from pathlib import Path
 from time import perf_counter
 
@@ -19,6 +16,7 @@ from sentence_transformers import util
 
 from priority2_data import ROOT, iter_array, read, write_csv
 from retrieval_performance import retriever
+from DB_extractor import CorpusBuilder, ExactBM25
 from DB_extractor_ablation import WEIGHT_CONFIGURATIONS
 
 DATASET = "SQALE3-ambiguous"
@@ -60,92 +58,6 @@ def input_manifest():
         "top_bm25": retriever.BM25_TABLES_PER_DB,
         "char4": retriever.BM25_USE_CHAR4,
     }
-
-
-class CorpusBuilder:
-    """Keep compact posting arrays and exact-string deduplicated dense text."""
-
-    def __init__(self, names):
-        self.names = {name: index for index, name in enumerate(names)}
-        self.vocab = {}
-        self.ids = array("i")
-        self.freqs = array("i")
-        self.ptr = array("q", [0])
-        self.lengths = array("i")
-        self.db = array("i")
-        self.text_ids = {}
-        self.doc_text = array("i")
-
-    def add(self, doc):
-        self.db.append(self.names[doc["db"]])
-        tokens = doc["bm25_text"].split()
-        if not retriever.BM25_USE_CHAR4:
-            tokens = [token for token in tokens if not token.startswith("char4:")]
-        self.lengths.append(len(tokens))
-        frequencies = Counter(tokens)
-        for token, count in frequencies.items():
-            idx = self.vocab.setdefault(token, len(self.vocab))
-            self.ids.append(idx)
-            self.freqs.append(count)
-        self.ptr.append(len(self.ids))
-        text = retriever.build_table_text(doc)
-        self.doc_text.append(self.text_ids.setdefault(text, len(self.text_ids)))
-
-    def posting_index(self):
-        csr = sp.csr_matrix(
-            (np.asarray(self.freqs), np.asarray(self.ids), np.asarray(self.ptr)),
-            shape=(len(self.db), len(self.vocab)),
-        )
-        return csr.tocsc()
-
-
-class ExactBM25:
-    def __init__(self, vocab, lengths, db, postings, database_count):
-        self.vocab, self.lengths, self.db, self.postings = vocab, lengths, db, postings
-        self.database_count = database_count
-        self.counts = np.bincount(self.db, minlength=database_count)
-        if np.any(self.counts == 0):
-            raise ValueError("A database has no indexed table")
-        self.order = np.argsort(self.db, kind="stable")
-        self.sorted_db = self.db[self.order]
-        self.starts = np.concatenate(([0], np.cumsum(self.counts)[:-1]))
-        self.positions = np.arange(len(db))
-        self.divisor = np.minimum(self.counts, retriever.BM25_TABLES_PER_DB)
-        self.norm = retriever.BM25_K1 * (1 - retriever.BM25_B + retriever.BM25_B * lengths / lengths.mean())
-        # Match rank_bm25's insertion-order summation and negative-IDF floor.
-        n = len(db)
-        dfs = np.diff(postings.indptr)
-        idf = [math.log(n - int(df) + .5) - math.log(int(df) + .5) for df in dfs]
-        epsilon = 0.25 * sum(idf) / len(idf)
-        self.idf = np.asarray([value if value >= 0 else epsilon for value in idf], dtype=np.float64)
-
-    def table_scores(self, query):
-        normalized = retriever.normalize_and_stem_text(query)
-        words = (retriever.add_char4_tokens(normalized).split() if retriever.BM25_USE_CHAR4
-                 else normalized.split())
-        scores = np.zeros(len(self.db))
-        for token in words:
-            index = self.vocab.get(token)
-            if index is None:
-                continue
-            start, end = self.postings.indptr[index:index + 2]
-            rows = self.postings.indices[start:end]
-            count = self.postings.data[start:end]
-            scores[rows] += self.idf[index] * (
-                count * (retriever.BM25_K1 + 1) / (count + self.norm[rows])
-            )
-        return np.maximum(scores, 0)
-
-    def score(self, query):
-        ordered = self.table_scores(query)[self.order]
-        best = np.maximum.reduceat(ordered, self.starts)
-        if retriever.BM25_TABLES_PER_DB != 2:
-            raise ValueError("Full audit expects the published top-two sparse aggregation")
-        first = np.minimum.reduceat(
-            np.where(ordered == best[self.sorted_db], self.positions, len(ordered)), self.starts
-        )
-        ordered[first] = 0
-        return (best + np.maximum.reduceat(ordered, self.starts)) / self.divisor
 
 
 def save_array(path, data):

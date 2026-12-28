@@ -455,7 +455,7 @@ checkpointed so a resumed run can reuse completed stages.
 ```powershell
 $env:HF_HUB_OFFLINE = '1'
 $env:TRANSFORMERS_OFFLINE = '1'
-$out = 'results/edbt2027/sqale_full'
+$out = 'results/edbt2027/sqale_full_reproduction'
 python -B analysis/edbt2027/sqale_full_audit.py validate-small
 python -B -u analysis/edbt2027/sqale_full_audit.py run --output-dir $out --latency-questions 24
 python -B analysis/edbt2027/sqale_full_audit.py report --output-dir $out
@@ -487,6 +487,14 @@ the SQLite clones. Its reproduction command and per-question evidence are
 included in the report.
 
 ### Hybrid-DB optimization comparison
+
+The [main retriever](../../src/DB_retrieval/DB_extractor.py) and the paired
+benchmark share the sparse index, exact-text embedding reuse and scoring code.
+The SQaLE3 audit uses the same sparse implementation with disk-backed vectors.
+For prediction checks, run the [retrieval commands](../../README.md#5-run-and-evaluate-database-retrieval)
+with `--check-archive`. To reproduce the timings, use a fresh output directory
+when moving between code revisions. The audit checks the retriever source hash
+before resuming a partial index build.
 
 With the same local CUDA environment, run the paired comparison of the original
 and optimized implementations on the ten smaller catalogs.
