@@ -7,6 +7,11 @@ import statistics
 from collections import Counter
 from pathlib import Path
 
+if __package__:
+    from . import sqale_family_diagnostics
+else:
+    import sqale_family_diagnostics
+
 
 ROOT = Path(__file__).resolve().parents[2]
 ARCHIVE = ROOT / "results_EDBT2027"
@@ -69,6 +74,36 @@ def verify_sqale():
     smaller = read_csv(ARCHIVE / "sqale" / "optimization" / "predictions.csv")
     require(len(smaller) == 14617 and all(row["archive"] == row["original"] == row["optimized"] for row in smaller), "Optimized predictions differ")
     print("Verified 18,898 Hybrid-DB predictions, 2,401 SQaLE3 family errors and seven ablations.")
+
+
+def verify_sqale_family_diagnostics():
+    directory = ARCHIVE / "sqale" / "family_diagnostics"
+    for name, regenerated in sqale_family_diagnostics.reproduce().items():
+        require(regenerated == (directory / name).read_bytes(), f"SQaLE3 diagnostic differs: {name}")
+    stats = read_json(directory / "summary.json")
+    groups = stats["errors"]
+    require(
+        (stats["questions"], stats["correct_family"], stats["exact"]) == (4281, 1880, 1731),
+        "SQaLE3 family or clone accuracy differs",
+    )
+    require(
+        (groups["single_wins"]["n"], groups["table_top10"]["n"], groups["neither_table_top10"]["n"])
+        == (506, 829, 1066),
+        "SQaLE3 error groups differ",
+    )
+    require(groups["neither_table_top10"]["missed_by_all_pairs"] == 1058, "SQaLE3 pair failures differ")
+    require(
+        (groups["all"]["dense_bm25_recovered"], stats["no_description_losses"]) == (318, 130),
+        "SQaLE3 description comparison differs",
+    )
+    require(
+        (groups["all"]["near_schema"], groups["all"]["expected_pct"], groups["all"]["uniform_pct"])
+        == (1213, 15.2278, 9.8664),
+        "SQaLE3 lexical similarity or reference rates differ",
+    )
+    print(
+        "Reproduced 4,281 SQaLE3 diagnostics including 2,401 wrong-family predictions and reference rates."
+    )
 
 
 def verify_paraphrases():
@@ -248,6 +283,7 @@ def verify_ambiguous_replay():
 if __name__ == "__main__":
     verify_hashes()
     verify_sqale()
+    verify_sqale_family_diagnostics()
     verify_paraphrases()
     verify_sql()
     verify_ambiguous_replay()

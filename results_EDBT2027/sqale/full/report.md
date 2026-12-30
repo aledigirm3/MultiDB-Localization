@@ -1,5 +1,9 @@
 # SQaLE3: errori di famiglia ed efficienza sul catalogo completo
 
+L'[analisi degli errori di famiglia](../family_diagnostics/report.md) approfondisce
+i 2.401 errori con i ranghi dei canali, i recuperi e le perdite delle diverse
+combinazioni e la somiglianza lessicale dei nomi delle tabelle.
+
 ## Integrazione del punto 1
 
 Inserire dopo il paragrafo che identifica la localizzazione della famiglia come collo di bottiglia.

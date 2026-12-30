@@ -1549,8 +1549,8 @@
       "sha256": "26edd637cb32bb902375172689e89707ed8dc14d32f6ea6ec72d5e78ffd1b8c0"
     },
     "README.md": {
-      "bytes": 6929,
-      "sha256": "1d7a6d635aa78bb95ba33e03a284a66f55f7ee61e07a425b9881fd918fce0805"
+      "bytes": 7016,
+      "sha256": "935be8dbb655d2fbd0f66c6a95d6234bd434b79d42c97ae1b1e9ef6eebae707a"
     },
     "sensitivity/birdtrain_validation/dataset/ambiguity_metadata.json": {
       "bytes": 408989,
@@ -1792,6 +1792,18 @@
       "bytes": 21083,
       "sha256": "8d440550e19a2c8f4da78079b35a76a35f7dc1f19565566a530c388d55b304ed"
     },
+    "sqale/family_diagnostics/by_question.csv": {
+      "bytes": 624683,
+      "sha256": "b4d820360ab03aa772eb8c5e3852905b38aa7599dcbf8feccc799d610610869b"
+    },
+    "sqale/family_diagnostics/report.md": {
+      "bytes": 5842,
+      "sha256": "a48d68131533a73e4861e834cfdabc8845db4eb531960738dfbeb6aaedc893a0"
+    },
+    "sqale/family_diagnostics/summary.json": {
+      "bytes": 3161,
+      "sha256": "60ab06b02ad5e8659a7bbc51e32eb812f0060d44eb6c3d39d45cdb7e187e3a4d"
+    },
     "sqale/full/channel_ablation.csv": {
       "bytes": 716,
       "sha256": "b9cab532d539bb065ad08deb1a65b29f8487a88d9aa4df1b4ca4386b155952ff"
@@ -1837,8 +1849,8 @@
       "sha256": "dbcb96a5d5559cafb92698b8687fabf763e1796f84a6df2f42b3cbb6b0b7ba05"
     },
     "sqale/full/report.md": {
-      "bytes": 6820,
-      "sha256": "ccb59461ffa9e8ef6849d7ab040d8febd36c3a4f4a4e98c6602f3ec7476f8fcf"
+      "bytes": 7047,
+      "sha256": "7553e8191335e733ab50d988ecfec61c47d1a983847834dd957c84c1719aafb6"
     },
     "sqale/full/run_metadata/bm25_progress.json": {
       "bytes": 60,

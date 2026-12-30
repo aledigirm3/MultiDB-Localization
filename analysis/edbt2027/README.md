@@ -442,6 +442,25 @@ the 150 paired local timings:
 python -B analysis/edbt2027/catalog_hybrid_latency.py --journal "$out/catalog_llm/requests.jsonl" --output-dir $out
 ```
 
+### SQaLE3 family diagnostics
+
+Run this offline analysis from the repository root with Python 3.11 or later.
+It uses only the standard library and the four versioned inputs under
+`results_EDBT2027/sqale/`. It verifies their Git object IDs against the
+revision recorded in the [summary](../../results_EDBT2027/sqale/family_diagnostics/summary.json).
+
+```powershell
+python -B analysis/edbt2027/sqale_family_diagnostics.py --output-dir results/edbt2027/sqale_family_diagnostics
+```
+
+The script joins `full/predictions.csv` and `full/family_errors.csv` by
+`question_id`, checks the gold SQL against the catalog in `inputs/`, and
+recomputes family similarities and both reference rates. The
+[report](../../results_EDBT2027/sqale/family_diagnostics/report.md) defines
+the error groups and links the per-question CSV and aggregate JSON.
+Run `python -B analysis/edbt2027/verify_archive.py` to compare both regenerated
+artifacts with the archive, including the similarity scores.
+
 ### Full SQaLE3 and table-description preparation
 
 The full-catalog audit uses the same dense texts, encoder, query preprocessing,

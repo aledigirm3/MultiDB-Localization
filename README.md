@@ -28,6 +28,12 @@ check locally with the SQLite clones, run
 `python -B analysis/edbt2027/downstream/ambiguous_full_check.py`.
 To verify the versioned archive offline, run `python -B analysis/edbt2027/verify_archive.py`.
 
+The [SQaLE3 family-error analysis](results_EDBT2027/sqale/family_diagnostics/report.md)
+examines the 2,401 wrong-family predictions across 4,281 questions. It compares
+the individual channels, their combinations and the similarity of table names.
+The [offline reproduction script](analysis/edbt2027/sqale_family_diagnostics.py)
+uses four archived inputs and requires only the Python standard library.
+
 ## Hybrid-DB
 
 The hybrid retriever assigns each candidate database three query-dependent

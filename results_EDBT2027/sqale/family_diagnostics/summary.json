@@ -1,0 +1,130 @@
+{
+  "revision": "29baae932fa1656e67e6010897a89ed028034bbc",
+  "questions": 4281,
+  "exact": 1731,
+  "correct_family": 1880,
+  "fusion_only": 148,
+  "no_description_hits": 2068,
+  "no_description_losses": 130,
+  "repairs_with_any_single_or_pair": 645,
+  "errors": {
+    "all": {
+      "n": 2401,
+      "median_fused_rank": 14,
+      "fused_top10": 1071,
+      "median_best_table": 8,
+      "both_table_below_100": 386,
+      "near_schema": 1213,
+      "near_pct": 50.5206,
+      "expected_pct": 15.2278,
+      "uniform_pct": 9.8664,
+      "missed_by_all_pairs": 1933,
+      "dense_bm25_recovered": 318,
+      "all_names": 123,
+      "any_name": 288,
+      "no_name_but_near": 1011
+    },
+    "no_single": {
+      "n": 1895,
+      "median_fused_rank": 26,
+      "fused_top10": 630,
+      "median_best_table": 14,
+      "both_table_below_100": 380,
+      "near_schema": 924,
+      "near_pct": 48.7599,
+      "expected_pct": 15.0094,
+      "uniform_pct": 9.84,
+      "missed_by_all_pairs": 1756,
+      "dense_bm25_recovered": 91,
+      "all_names": 96,
+      "any_name": 225,
+      "no_name_but_near": 772
+    },
+    "single_wins": {
+      "n": 506,
+      "median_fused_rank": 3.0,
+      "fused_top10": 441,
+      "median_best_table": 1.0,
+      "both_table_below_100": 6,
+      "near_schema": 289,
+      "near_pct": 57.1146,
+      "expected_pct": 16.0455,
+      "uniform_pct": 9.9649,
+      "missed_by_all_pairs": 177,
+      "dense_bm25_recovered": 227,
+      "all_names": 27,
+      "any_name": 63,
+      "no_name_but_near": 239
+    },
+    "table_top10": {
+      "n": 829,
+      "median_fused_rank": 7,
+      "fused_top10": 517,
+      "median_best_table": 4,
+      "both_table_below_100": 0,
+      "near_schema": 456,
+      "near_pct": 55.006,
+      "expected_pct": 15.5602,
+      "uniform_pct": 9.8816,
+      "missed_by_all_pairs": 698,
+      "dense_bm25_recovered": 90,
+      "all_names": 60,
+      "any_name": 127,
+      "no_name_but_near": 361
+    },
+    "neither_table_top10": {
+      "n": 1066,
+      "median_fused_rank": 81.0,
+      "fused_top10": 113,
+      "median_best_table": 53.0,
+      "both_table_below_100": 380,
+      "near_schema": 468,
+      "near_pct": 43.9024,
+      "expected_pct": 14.5811,
+      "uniform_pct": 9.8077,
+      "missed_by_all_pairs": 1058,
+      "dense_bm25_recovered": 1,
+      "all_names": 36,
+      "any_name": 98,
+      "no_name_but_near": 411
+    }
+  },
+  "table_coverage": {
+    "all": {
+      "competitor": {
+        "n": 1419,
+        "family_hits": 470,
+        "accuracy_pct": 33.1219
+      },
+      "no_competitor": {
+        "n": 2862,
+        "family_hits": 1410,
+        "accuracy_pct": 49.2662
+      }
+    },
+    "single_table": {
+      "competitor": {
+        "n": 1071,
+        "family_hits": 368,
+        "accuracy_pct": 34.3604
+      },
+      "no_competitor": {
+        "n": 1088,
+        "family_hits": 542,
+        "accuracy_pct": 49.8162
+      }
+    },
+    "multi_table": {
+      "competitor": {
+        "n": 348,
+        "family_hits": 102,
+        "accuracy_pct": 29.3103
+      },
+      "no_competitor": {
+        "n": 1774,
+        "family_hits": 868,
+        "accuracy_pct": 48.929
+      }
+    }
+  }
+}
